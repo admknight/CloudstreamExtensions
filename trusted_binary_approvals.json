@@ -1474,5 +1474,17 @@
     "reviewedAt": "2026-12-12",
     "reason": "GPL-3.0-or-later grant in upstream README at 234e4021e7c20bb599848e91f67068b2ec004f07. Source/module build reviewed; publisher build 48164766050 produced build commit 310368562561ee2cca474df40970d395d0f551e6. Exact commit-pinned package independently downloaded; bytes equal Git blob and index size/hash; ZIP/manifest verified. Public ZDF catalogue and player API; public web client token documented in MediaThekView issue 1039, not a user account token; no credential storage, DRM key extraction or region override. No claim of reproducible build or device playback.",
     "evidenceUrl": "https://github.com/Bnyro/GermanProviders/actions/runs/48164766050"
+  },
+  {
+    "plugin": "RandomEpisode",
+    "sourceId": "ahandro1-random-episode-reviewed",
+    "url": "https://raw.githubusercontent.com/ahandro1/cloudstream-random-episode-plugin/c67da8e932f6782b75d289e81ac194a1c4bd01e4/RandomEpisode.cs3",
+    "version": 1,
+    "fileSize": 23781,
+    "fileHash": "sha256-6bb6c79530d87c81f4cb72c6f120f4fad7ac8b71152e7f2d99dbf7c5494310df",
+    "reviewedBy": "Owner-authorized technical review (Codex)",
+    "reviewedAt": "2026-12-12",
+    "reason": "GPL-3.0 license and all six production Kotlin files, manifest, build descriptors and workflow reviewed at source commit 70587ac97bf676ff1c3879abbe651209202d0ca6. Publisher build 47909120850 succeeded; build commit c67da8e932f6782b75d289e81ac194a1c4bd01e4 references that exact source. Downloaded bytes match index size/SHA-256 and immutable Git blob; ZIP CRC and plugin class/version manifest verified. Utility modifies series-page UI, reads two episode-list fields by reflection and uses the normal CloudStream play event. No network/authentication, secret access or new media source identified in production Kotlin. Reflection and host layout/lifecycle dependencies may break on client changes; no Android runtime, reproducible build or playback claim. No automatic upgrades approved.",
+    "evidenceUrl": "https://github.com/ahandro1/cloudstream-random-episode-plugin/actions/runs/47909120850"
   }
 ]

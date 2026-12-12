@@ -8,7 +8,9 @@ on:
       - 'sources.json'
       - 'local_verified_plugins.json'
       - 'german_verified_plugins.json'
+      - 'random_episode_verified_plugins.json'
       - 'tests/test_german_verified_source.py'
+      - 'tests/test_random_episode_verified_source.py'
       - 'trusted_binary_approvals.json'
       - 'trusted_upstream_policy.json'
       - 'tools/trusted_upstream_candidates.py'
@@ -46,6 +48,7 @@ jobs:
           python3 -m unittest discover -s tests -p 'test_verify_candidate_integrity.py' -v
           python3 -m unittest discover -s tests -p 'test_replay_release_transport.py' -v
           python3 -m unittest discover -s tests -p 'test_german_verified_source.py' -v
+          python3 -m unittest discover -s tests -p 'test_random_episode_verified_source.py' -v
           python3 -m unittest discover -s tests -p 'test_finalize_guarded_release.py' -v
           python3 -m unittest discover -s tests -p 'test_local_verified_source.py' -v
           python3 -m unittest discover -s tests -p 'test_validate_guarded_post_publish.py' -v
@@ -168,6 +171,9 @@ jobs:
           german_config=next((s for s in read("source/sources.json")["sources"] if s["id"]=="bnyro-german-reviewed"),None)
           if german_config:
               assert {n.casefold() for n in german_config["include"]} <= nowkeys, "Reviewed German additions missing"
+          random_config=next((s for s in read("source/sources.json")["sources"] if s["id"]=="ahandro1-random-episode-reviewed"),None)
+          if random_config:
+              assert {n.casefold() for n in random_config["include"]} <= nowkeys, "Reviewed RandomEpisode addition missing"
           assert len(current)==len(nowkeys)==len(sources)
           assert len(current)==report["uniquePlugins"]==diff["catalog"]["plugins"]
           assert report["changes"]["removed"]==0

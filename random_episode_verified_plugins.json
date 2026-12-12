@@ -1,0 +1,21 @@
+[
+  {
+    "fileHash": "sha256-6bb6c79530d87c81f4cb72c6f120f4fad7ac8b71152e7f2d99dbf7c5494310df",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ahandro1/cloudstream-random-episode-plugin",
+    "fileSize": 23781,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "ahandro1"
+    ],
+    "tvTypes": [
+      "Others"
+    ],
+    "version": 1,
+    "internalName": "RandomEpisode",
+    "description": "Adds Random (this season) and Random (all) buttons to every series page to play a random episode.",
+    "url": "https://raw.githubusercontent.com/ahandro1/cloudstream-random-episode-plugin/c67da8e932f6782b75d289e81ac194a1c4bd01e4/RandomEpisode.cs3",
+    "name": "RandomEpisode"
+  }
+]

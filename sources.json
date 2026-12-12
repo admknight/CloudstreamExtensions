@@ -418,6 +418,17 @@
         "C3TV",
         "ZDF"
       ]
+    },
+    {
+      "id": "ahandro1-random-episode-reviewed",
+      "name": "RandomEpisode (reviewed publisher pin)",
+      "repo": "https://github.com/ahandro1/cloudstream-random-episode-plugin",
+      "index": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/master/random_episode_verified_plugins.json",
+      "localFile": "random_episode_verified_plugins.json",
+      "priority": 40,
+      "include": [
+        "RandomEpisode"
+      ]
     }
   ],
   "inactive": [
