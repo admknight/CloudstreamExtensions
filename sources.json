@@ -405,6 +405,19 @@
         "T18",
         "TV5MONDEPlus"
       ]
+    },
+    {
+      "id": "bnyro-german-reviewed",
+      "name": "Bnyro German Providers (reviewed pins)",
+      "repo": "https://github.com/Bnyro/GermanProviders",
+      "index": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/master/german_verified_plugins.json",
+      "localFile": "german_verified_plugins.json",
+      "priority": 40,
+      "include": [
+        "ARD",
+        "C3TV",
+        "ZDF"
+      ]
     }
   ],
   "inactive": [

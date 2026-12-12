@@ -1417,7 +1417,7 @@
           "currentVersion": 5,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "approved_for_guarded_candidate"
         },
         {
           "plugin": "c3tv",
@@ -1426,7 +1426,7 @@
           "currentVersion": 5,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "approved_for_guarded_candidate"
         },
         {
           "plugin": "discovery",
@@ -1435,7 +1435,7 @@
           "currentVersion": 2,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "excluded_pending_service_and_security_review"
         },
         {
           "plugin": "einschaltenin",
@@ -1444,7 +1444,7 @@
           "currentVersion": 6,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "excluded_pending_service_and_security_review"
         },
         {
           "plugin": "filmfrei24",
@@ -1453,7 +1453,7 @@
           "currentVersion": 2,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "excluded_pending_service_and_security_review"
         },
         {
           "plugin": "filmo",
@@ -1462,7 +1462,7 @@
           "currentVersion": 1,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "excluded_pending_service_and_security_review"
         },
         {
           "plugin": "filmpalast",
@@ -1471,7 +1471,7 @@
           "currentVersion": 7,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "excluded_pending_service_and_security_review"
         },
         {
           "plugin": "flixitv",
@@ -1480,7 +1480,7 @@
           "currentVersion": 1,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "excluded_pending_service_and_security_review"
         },
         {
           "plugin": "hdfilme",
@@ -1489,7 +1489,7 @@
           "currentVersion": 7,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "excluded_pending_service_and_security_review"
         },
         {
           "plugin": "huhuto",
@@ -1498,7 +1498,7 @@
           "currentVersion": 2,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "excluded_pending_service_and_security_review"
         },
         {
           "plugin": "iptvorg",
@@ -1507,7 +1507,7 @@
           "currentVersion": 2,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "excluded_pending_service_and_security_review"
         },
         {
           "plugin": "kellerkino",
@@ -1516,7 +1516,7 @@
           "currentVersion": 1,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "excluded_pending_service_and_security_review"
         },
         {
           "plugin": "kinoger",
@@ -1525,7 +1525,7 @@
           "currentVersion": 6,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "excluded_pending_service_and_security_review"
         },
         {
           "plugin": "kinoking",
@@ -1534,7 +1534,7 @@
           "currentVersion": 1,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "excluded_pending_service_and_security_review"
         },
         {
           "plugin": "moflix",
@@ -1543,7 +1543,7 @@
           "currentVersion": 5,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "excluded_pending_service_and_security_review"
         },
         {
           "plugin": "netzkino",
@@ -1552,7 +1552,7 @@
           "currentVersion": 1,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "excluded_pending_service_and_security_review"
         },
         {
           "plugin": "plutotv",
@@ -1561,7 +1561,7 @@
           "currentVersion": 1,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "excluded_pending_service_and_security_review"
         },
         {
           "plugin": "serienstream",
@@ -1570,7 +1570,7 @@
           "currentVersion": 6,
           "status": "changed_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "excluded_pending_service_and_security_review"
         },
         {
           "plugin": "southpark",
@@ -1579,7 +1579,7 @@
           "currentVersion": 1,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "excluded_pending_service_and_security_review"
         },
         {
           "plugin": "spiegeltv",
@@ -1588,7 +1588,7 @@
           "currentVersion": 1,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "excluded_pending_access_level_review"
         },
         {
           "plugin": "welt",
@@ -1597,7 +1597,7 @@
           "currentVersion": 2,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "excluded_pending_service_and_security_review"
         },
         {
           "plugin": "zdf",
@@ -1606,11 +1606,12 @@
           "currentVersion": 1,
           "status": "unchanged_metadata",
           "declaredHashValid": true,
-          "disposition": "excluded_pending_evidence"
+          "disposition": "approved_for_guarded_candidate"
         }
       ],
-      "disposition": "excluded_pending_evidence",
-      "reason": "No verified redistribution license; source/security review incomplete."
+      "disposition": "partially_approved_for_guarded_candidate",
+      "reason": "Correction to original GitHub license-metadata screening: README at 234e4021e7c20bb599848e91f67068b2ec004f07 explicitly grants GPLv3-or-later redistribution. Three exact packages qualify for guarded candidate; other 19 withheld pending individual content/service, security and provenance review.",
+      "licenseEvidenceUrl": "https://github.com/Bnyro/GermanProviders/blob/234e4021e7c20bb599848e91f67068b2ec004f07/README.md#license"
     },
     {
       "source": "IndoStream",

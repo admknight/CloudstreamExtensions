@@ -1438,5 +1438,41 @@
     "reviewedAt": "2026-12-12",
     "reason": "Published stable Beta index and release asset metadata agree; exact bytes independently downloaded and checked for SHA-256, size and archive integrity. MIT license and all three production Kotlin files reviewed at 0291132159785e380b4d58f940b2508222391b9c; matching publisher CI run 39833302693 succeeded. Public or anonymous broadcaster endpoints and normal CDM where required, no saved credentials, no regional or DRM bypass observed. Third-party rights and geographic availability remain service-controlled; no independent device playback or reproducible build claim.",
     "evidenceUrl": "https://github.com/aslafy-z/cloudstream-plugins/actions/runs/39833302693"
+  },
+  {
+    "plugin": "ARD",
+    "sourceId": "bnyro-german-reviewed",
+    "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/310368562561ee2cca474df40970d395d0f551e6/ARD.cs3",
+    "version": 5,
+    "fileSize": 52848,
+    "fileHash": "sha256-7ed6113b0f2cc76977a02db849cce534b702dc76a1712d74a776501ca5d4ea5a",
+    "reviewedBy": "Owner-authorized technical review (Codex)",
+    "reviewedAt": "2026-12-12",
+    "reason": "GPL-3.0-or-later grant in upstream README at 234e4021e7c20bb599848e91f67068b2ec004f07. Source/module build reviewed; publisher build 48164766050 produced build commit 310368562561ee2cca474df40970d395d0f551e6. Exact commit-pinned package independently downloaded; bytes equal Git blob and index size/hash; ZIP/manifest verified. Public ARD catalogue/programme API; standard broadcaster-returned streams, including publicly listed live channels. Three pre-existing hardcoded public live URLs use HTTP (no account secrets); runtime and regional availability not verified. No claim of reproducible build or device playback.",
+    "evidenceUrl": "https://github.com/Bnyro/GermanProviders/actions/runs/48164766050"
+  },
+  {
+    "plugin": "C3TV",
+    "sourceId": "bnyro-german-reviewed",
+    "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/310368562561ee2cca474df40970d395d0f551e6/C3TV.cs3",
+    "version": 5,
+    "fileSize": 18455,
+    "fileHash": "sha256-27e674e42ce8966db09fccb277f727e758a4492a94d044e60ff6bf8f161bb6c4",
+    "reviewedBy": "Owner-authorized technical review (Codex)",
+    "reviewedAt": "2026-12-12",
+    "reason": "GPL-3.0-or-later grant in upstream README at 234e4021e7c20bb599848e91f67068b2ec004f07. Source/module build reviewed; publisher build 48164766050 produced build commit 310368562561ee2cca474df40970d395d0f551e6. Exact commit-pinned package independently downloaded; bytes equal Git blob and index size/hash; ZIP/manifest verified. Public MediaCCC conference recording API; direct publisher-supplied video/subtitle URLs; no account, auth, DRM or region override. No claim of reproducible build or device playback.",
+    "evidenceUrl": "https://github.com/Bnyro/GermanProviders/actions/runs/48164766050"
+  },
+  {
+    "plugin": "ZDF",
+    "sourceId": "bnyro-german-reviewed",
+    "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/310368562561ee2cca474df40970d395d0f551e6/ZDF.cs3",
+    "version": 1,
+    "fileSize": 48219,
+    "fileHash": "sha256-2389355e0229911f3519f63ebb60ffb7049807b20e6d7229072ad7281073f31f",
+    "reviewedBy": "Owner-authorized technical review (Codex)",
+    "reviewedAt": "2026-12-12",
+    "reason": "GPL-3.0-or-later grant in upstream README at 234e4021e7c20bb599848e91f67068b2ec004f07. Source/module build reviewed; publisher build 48164766050 produced build commit 310368562561ee2cca474df40970d395d0f551e6. Exact commit-pinned package independently downloaded; bytes equal Git blob and index size/hash; ZIP/manifest verified. Public ZDF catalogue and player API; public web client token documented in MediaThekView issue 1039, not a user account token; no credential storage, DRM key extraction or region override. No claim of reproducible build or device playback.",
+    "evidenceUrl": "https://github.com/Bnyro/GermanProviders/actions/runs/48164766050"
   }
 ]
