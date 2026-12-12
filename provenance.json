@@ -1214,6 +1214,23 @@
     "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/bbd6dcf1318d7c76bbf8c853ec120b857dd7df22/Anv.cs3"
   },
   {
+    "plugin": "ARD",
+    "originalName": "ARD",
+    "publishedName": "[Live] ARD",
+    "category": "Live",
+    "maintainer": "Adam Knight (Maintainer)",
+    "selectedVersion": 5,
+    "sourceId": "bnyro-german-reviewed",
+    "sourceName": "Bnyro German Providers (reviewed pins)",
+    "sourceRepository": "https://github.com/Bnyro/GermanProviders",
+    "sourceIndex": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/master/german_verified_plugins.json",
+    "originalAuthors": [
+      "Bnyro"
+    ],
+    "originalRepositoryUrl": "https://github.com/Bnyro/GermanProviders",
+    "packageUrl": "https://raw.githubusercontent.com/Bnyro/GermanProviders/310368562561ee2cca474df40970d395d0f551e6/ARD.cs3"
+  },
+  {
     "plugin": "AreaDocumentalProvider",
     "originalName": "AreaDocumentalProvider",
     "publishedName": "[Movies] AreaDocumentalProvider",
@@ -1604,6 +1621,23 @@
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
     "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Bristege.cs3"
+  },
+  {
+    "plugin": "C3TV",
+    "originalName": "C3TV",
+    "publishedName": "[Other] C3TV",
+    "category": "Other",
+    "maintainer": "Adam Knight (Maintainer)",
+    "selectedVersion": 5,
+    "sourceId": "bnyro-german-reviewed",
+    "sourceName": "Bnyro German Providers (reviewed pins)",
+    "sourceRepository": "https://github.com/Bnyro/GermanProviders",
+    "sourceIndex": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/master/german_verified_plugins.json",
+    "originalAuthors": [
+      "Bnyro"
+    ],
+    "originalRepositoryUrl": "https://github.com/Bnyro/GermanProviders",
+    "packageUrl": "https://raw.githubusercontent.com/Bnyro/GermanProviders/310368562561ee2cca474df40970d395d0f551e6/C3TV.cs3"
   },
   {
     "plugin": "CablevisionHdProvider",
@@ -9158,6 +9192,23 @@
     ],
     "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/YTS.cs3"
+  },
+  {
+    "plugin": "ZDF",
+    "originalName": "ZDF",
+    "publishedName": "[Live] ZDF",
+    "category": "Live",
+    "maintainer": "Adam Knight (Maintainer)",
+    "selectedVersion": 1,
+    "sourceId": "bnyro-german-reviewed",
+    "sourceName": "Bnyro German Providers (reviewed pins)",
+    "sourceRepository": "https://github.com/Bnyro/GermanProviders",
+    "sourceIndex": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/master/german_verified_plugins.json",
+    "originalAuthors": [
+      "Bnyro"
+    ],
+    "originalRepositoryUrl": "https://github.com/Bnyro/GermanProviders",
+    "packageUrl": "https://raw.githubusercontent.com/Bnyro/GermanProviders/310368562561ee2cca474df40970d395d0f551e6/ZDF.cs3"
   },
   {
     "plugin": "ZDKSerials",

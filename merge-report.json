@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12 13:48:27 UTC",
+  "generatedAt": "2026-12-12 14:01:27 UTC",
   "maintainer": "Adam Knight",
   "shortcode": "admknight",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
@@ -7,7 +7,7 @@
   "previewPolicy": "compatibility",
   "previewOfCandidateStatus": "READY",
   "sourceHealth": {
-    "ok": 35,
+    "ok": 36,
     "failed": 0
   },
   "sourceStatus": [
@@ -500,6 +500,20 @@
       "duplicateSkipped": 0,
       "integrityExceptions": 0,
       "deferredUnverified": 0
+    },
+    {
+      "id": "bnyro-german-reviewed",
+      "name": "Bnyro German Providers (reviewed pins)",
+      "repo": "https://github.com/Bnyro/GermanProviders",
+      "index": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/master/german_verified_plugins.json",
+      "priority": 40,
+      "ok": true,
+      "rawCount": 3,
+      "includedCount": 3,
+      "packageFailed": 0,
+      "duplicateSkipped": 0,
+      "integrityExceptions": 0,
+      "deferredUnverified": 0
     }
   ],
   "categoryCounts": {
@@ -507,22 +521,22 @@
     "Arabic": 36,
     "Adult": 74,
     "Movies": 136,
-    "Other": 41,
+    "Other": 42,
     "Anime": 64,
     "Asian": 50,
-    "Live": 44,
+    "Live": 46,
     "Sports": 2,
     "Tools": 12
   },
-  "previousPlugins": 535,
-  "uniquePlugins": 539,
+  "previousPlugins": 539,
+  "uniquePlugins": 542,
   "packageHealth": {
-    "reachable": 617,
+    "reachable": 620,
     "failed": 0
   },
   "integrityHealth": {
-    "candidateChecked": 617,
-    "candidateAccepted": 116,
+    "candidateChecked": 620,
+    "candidateAccepted": 119,
     "immutableOldRetained": 412,
     "pinnedPreviousRecovered": 412,
     "unverifiedPreviousCarried": 11,
@@ -3194,44 +3208,36 @@
   ],
   "failedPlugins": [],
   "changes": {
-    "added": 4,
+    "added": 3,
     "updated": 0,
-    "unchanged": 535,
+    "unchanged": 539,
     "removed": 0
   },
   "changeDetails": {
     "added": [
       {
-        "plugin": "FranceTV",
-        "name": "FranceTV",
-        "version": 47,
-        "sourceId": "aslafy-z-replay",
-        "sourceName": "aslafy-z Stable Replay (Beta)",
-        "category": "Movies"
+        "plugin": "ARD",
+        "name": "ARD",
+        "version": 5,
+        "sourceId": "bnyro-german-reviewed",
+        "sourceName": "Bnyro German Providers (reviewed pins)",
+        "category": "Live"
       },
       {
-        "plugin": "Novo19",
-        "name": "Novo19",
-        "version": 50,
-        "sourceId": "aslafy-z-replay",
-        "sourceName": "aslafy-z Stable Replay (Beta)",
-        "category": "Movies"
+        "plugin": "C3TV",
+        "name": "C3TV",
+        "version": 5,
+        "sourceId": "bnyro-german-reviewed",
+        "sourceName": "Bnyro German Providers (reviewed pins)",
+        "category": "Other"
       },
       {
-        "plugin": "T18",
-        "name": "T18",
-        "version": 55,
-        "sourceId": "aslafy-z-replay",
-        "sourceName": "aslafy-z Stable Replay (Beta)",
-        "category": "Movies"
-      },
-      {
-        "plugin": "TV5MONDEPlus",
-        "name": "TV5MONDEPlus",
-        "version": 49,
-        "sourceId": "aslafy-z-replay",
-        "sourceName": "aslafy-z Stable Replay (Beta)",
-        "category": "Movies"
+        "plugin": "ZDF",
+        "name": "ZDF",
+        "version": 1,
+        "sourceId": "bnyro-german-reviewed",
+        "sourceName": "Bnyro German Providers (reviewed pins)",
+        "category": "Live"
       }
     ],
     "recovered": [],
@@ -3241,9 +3247,9 @@
   "sourceChanges": {
     "added": [
       {
-        "id": "aslafy-z-replay",
-        "name": "aslafy-z Stable Replay (Beta)",
-        "repo": "https://github.com/aslafy-z/cloudstream-plugins"
+        "id": "bnyro-german-reviewed",
+        "name": "Bnyro German Providers (reviewed pins)",
+        "repo": "https://github.com/Bnyro/GermanProviders"
       }
     ],
     "removed": [],
@@ -11436,12 +11442,12 @@
       "fallbackAssessment": "candidate removal requires explicit review"
     }
   ],
-  "originalSourceReportDigest": "b4f0e19bc66965c121e82da1b5089ee5ec77297a620d8eed396671e06ef63283",
+  "originalSourceReportDigest": "481981ba36e92ca3a2015970311c9b90b3db504be12b7d746657af5e5865245b",
   "inputSnapshotDigests": {
-    "candidate": "8dca5ec403dc56c6dfd03901735f52544833088a58d4816d2fa6d7f5dafdef48",
-    "previous": "a265b572717d670c918254c84da37c2ab46c0f31031757e6612adf21d384851d",
-    "candidateProvenance": "a01abc8434fd245ae57d0d17dd883ad45ad6cae343459ff0cbe97b652860fd98",
-    "previousProvenance": "31e8292367b81deb64526ff4ad86741b8da1b29b61e72dc446ad8e2bdcaa5417"
+    "candidate": "4c2520465d30cea225f0c25cbeaffc64096120e38dbe208668890185dba388ac",
+    "previous": "506630e86db15fcc35bf33ca9dd88ef38c7d4018d62fd62144d325b0c3bce434",
+    "candidateProvenance": "4d0da82ca15f95628f980b11d66df0b7482fb19c222894accb9bce4b74485e03",
+    "previousProvenance": "d42b83f988598cac4320359b572c70bbf343da35c1cbf13b7ef8c3d1d4a018bf"
   },
   "trustedPolicyUpgrades": [],
   "releaseEligible": true,

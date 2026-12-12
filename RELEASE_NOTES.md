@@ -1,32 +1,31 @@
 # Adam Knight Mega Repo — Production Change Notes
 
-Generated: **2026-12-12 13:48:27 UTC**
+Generated: **2026-12-12 14:01:27 UTC**
 
-Production catalog: **539 reachable plugins** · **35 healthy sources** · **0 package failures**
+Production catalog: **542 reachable plugins** · **36 healthy sources** · **0 package failures**
 
 ## Summary
 
-- Added: **4**
+- Added: **3**
 - Updated: **0**
 - Removed: **0**
-- Unchanged: **535**
+- Unchanged: **539**
 
 ## Added plugins
 
-- **FranceTV** v47 — aslafy-z Stable Replay (Beta)
-- **Novo19** v50 — aslafy-z Stable Replay (Beta)
-- **T18** v55 — aslafy-z Stable Replay (Beta)
-- **TV5MONDEPlus** v49 — aslafy-z Stable Replay (Beta)
+- **ARD** v5 — Bnyro German Providers (reviewed pins)
+- **C3TV** v5 — Bnyro German Providers (reviewed pins)
+- **ZDF** v1 — Bnyro German Providers (reviewed pins)
 
 ## Source changes
 
-- Added source: **aslafy-z Stable Replay (Beta)** (`aslafy-z-replay`)
+- Added source: **Bnyro German Providers (reviewed pins)** (`bnyro-german-reviewed`)
 
 ## Production health
 
-- Reachable packages: **617**
+- Reachable packages: **620**
 - Package failures: **0**
-- Healthy sources: **35**
+- Healthy sources: **36**
 - Failed sources: **0**
 
 > These notes are generated automatically from the production diff. Stable releases still require explicit manual approval.
@@ -34,8 +33,8 @@ Production catalog: **539 reachable plugins** · **35 healthy sources** · **0 p
 
 ## Integrity status — separate from package reachability
 
-- **617 candidate packages** inspected for declared length and SHA-256 when present.
-- **116 candidates** accepted under the published trust rules.
+- **620 candidate packages** inspected for declared length and SHA-256 when present.
+- **119 candidates** accepted under the published trust rules.
 - **11 existing plugin entries** retained with old metadata because newer upstream candidates were rejected.
 - **412 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
 - **0 unchanged legacy entries** have size-only checks without an authenticated SHA-256.

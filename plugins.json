@@ -1494,6 +1494,29 @@
     "fileHash": "sha256-94a1716c3677bc0c2877d89634e7c5da66c39bc306b3dd34758f0e5a06f4c443"
   },
   {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://ardmediathek.de&sz=%size%",
+    "fileHash": "sha256-7ed6113b0f2cc76977a02db849cce534b702dc76a1712d74a776501ca5d4ea5a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+    "fileSize": 52848,
+    "status": 1,
+    "language": "de",
+    "authors": [
+      "Bnyro",
+      "Adam Knight (Maintainer)"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Live"
+    ],
+    "version": 5,
+    "internalName": "ARD",
+    "description": "Öffentlich-rechtliche Rundfunkanstalten",
+    "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/310368562561ee2cca474df40970d395d0f551e6/ARD.cs3",
+    "name": "[Live] ARD"
+  },
+  {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/AreaDocumentalProvider.cs3",
     "status": 1,
     "version": 1,
@@ -1992,6 +2015,27 @@
     "iconUrl": "https://amd.brstej.com/22.png",
     "apiVersion": 1,
     "fileHash": "sha256-17c6074460176b5547d0d242c09727c427bedae8bfe2529693e60f0b0348cb31"
+  },
+  {
+    "iconUrl": "https://media.ccc.de/favicon-96x96.png",
+    "fileHash": "sha256-27e674e42ce8966db09fccb277f727e758a4492a94d044e60ff6bf8f161bb6c4",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+    "fileSize": 18455,
+    "status": 1,
+    "language": "de",
+    "authors": [
+      "Bnyro",
+      "Adam Knight (Maintainer)"
+    ],
+    "tvTypes": [
+      "Others"
+    ],
+    "version": 5,
+    "internalName": "C3TV",
+    "description": "Vorträge von media.ccc.de",
+    "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/310368562561ee2cca474df40970d395d0f551e6/C3TV.cs3",
+    "name": "[Other] C3TV"
   },
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/CablevisionHdProvider.cs3",
@@ -11182,6 +11226,30 @@
     "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/yts.png",
     "apiVersion": 1,
     "fileHash": "sha256-761b33c26eecd239df183944decbeffe05124321bf74476fc12a3e53e35a437a"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://zdf.de&sz=%size%",
+    "fileHash": "sha256-2389355e0229911f3519f63ebb60ffb7049807b20e6d7229072ad7281073f31f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Bnyro/GermanProviders",
+    "fileSize": 48219,
+    "status": 1,
+    "language": "de",
+    "authors": [
+      "Bnyro",
+      "Adam Knight (Maintainer)"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Live",
+      "Documentary"
+    ],
+    "version": 1,
+    "internalName": "ZDF",
+    "description": "Zweites Deutsches Fernsehen",
+    "url": "https://raw.githubusercontent.com/Bnyro/GermanProviders/310368562561ee2cca474df40970d395d0f551e6/ZDF.cs3",
+    "name": "[Live] ZDF"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/ZDKSerials.cs3",
