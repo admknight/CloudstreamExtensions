@@ -56,6 +56,7 @@ def fetch_source_plugins(source):
     local_manifests = {
         "local-pinned-recovery": "local_verified_plugins.json",
         "bnyro-german-reviewed": "german_verified_plugins.json",
+        "ahandro1-random-episode-reviewed": "random_episode_verified_plugins.json",
     }
     expected_file = local_manifests.get(source.get("id"))
     allowed_url = (
@@ -103,6 +104,15 @@ def fetch_source_plugins(source):
                     or plugin.get("repositoryUrl") != "https://github.com/Bnyro/GermanProviders"
                     or "Bnyro" not in original_authors(plugin)):
                 raise ValueError("Invalid German upstream identity/attribution")
+        if source.get("id") == "ahandro1-random-episode-reviewed":
+            repo = "https://github.com/ahandro1/cloudstream-random-episode-plugin"
+            expected_prefix = "https://raw.githubusercontent.com/ahandro1/cloudstream-random-episode-plugin/"
+            if (key != "randomepisode" or plugin.get("internalName") != "RandomEpisode"
+                    or source.get("repo") != repo
+                    or not re.fullmatch(re.escape(expected_prefix) + r"[a-f0-9]{40}/RandomEpisode\.cs3", url)
+                    or plugin.get("repositoryUrl") != repo
+                    or "ahandro1" not in original_authors(plugin)):
+                raise ValueError("Invalid RandomEpisode upstream identity/attribution")
         seen.add(key)
     if not expected or seen != expected:
         raise ValueError("Local source and explicitly included identities differ")
@@ -162,6 +172,9 @@ def classify_plugin(plugin, source_id):
 
     if source_id == "aslafy-z-replay":
         return "Movies"
+
+    if source_id == "ahandro1-random-episode-reviewed":
+        return "Tools"
 
     if source_id == "ayu-games":
         return "Games"
@@ -355,7 +368,7 @@ def branded_plugin(plugin, category, source_id=None):
     result["authors"] = [f"{MAINTAINER} (Maintainer)"]
     result["repositoryUrl"] = AGGREGATOR_REPO
     result["url"] = normalize_package_url(result.get("url"))
-    if source_id in {"aslafy-z-replay", "bnyro-german-reviewed"}:
+    if source_id in {"aslafy-z-replay", "bnyro-german-reviewed", "ahandro1-random-episode-reviewed"}:
         result["authors"] = original_authors(plugin) + [f"{MAINTAINER} (Maintainer)"]
         result["repositoryUrl"] = plugin.get("repositoryUrl")
 
