@@ -1,0 +1,44 @@
+name: Audit Plugin Functionality Coverage
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'tools/audit_plugin_functionality.py'
+      - 'tests/test_audit_plugin_functionality.py'
+      - '.github/workflows/audit-plugin-functionality.yml'
+      - 'docs/PLUGIN_FUNCTIONALITY.md'
+permissions:
+  contents: read
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          ref: builds
+          path: published-catalog
+          persist-credentials: false
+      - name: Regression tests
+        run: python3 -m unittest discover -s tests -p test_audit_plugin_functionality.py -v
+      - name: Read-only catalog and source observations
+        run: |
+          set -euo pipefail
+          mkdir -p functionality-report
+          python3 tools/audit_plugin_functionality.py \
+            --plugins published-catalog/plugins.json \
+            --provenance published-catalog/provenance.json \
+            --root "$GITHUB_WORKSPACE" \
+            --catalog-revision "$(git -C published-catalog rev-parse HEAD)" \
+            --source-revision "$(git rev-parse HEAD)" \
+            --json functionality-report/coverage.json \
+            --markdown functionality-report/COVERAGE.md
+          cat functionality-report/COVERAGE.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plugin-functionality-coverage
+          path: functionality-report/
+          if-no-files-found: error
