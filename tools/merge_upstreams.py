@@ -46,6 +46,11 @@ def fetch_source_plugins(source):
     """Load one explicit, version-controlled local recovery source safely."""
     local_file = source.get("localFile")
     if local_file is None:
+        if source.get("id") == "aslafy-z-replay":
+            from audit_package_integrity import REPLAY_INDEX_URL, fetch_json as guarded_fetch_json
+            if source.get("index") != REPLAY_INDEX_URL:
+                raise ValueError("Unexpected replay source index")
+            return guarded_fetch_json(REPLAY_INDEX_URL)
         return fetch_json(source["index"])
     allowed_url = (
         "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/"
@@ -145,6 +150,9 @@ def classify_plugin(plugin, source_id):
         "nsfw" in types and any(word in haystack for word in adult_keywords)
     ):
         return "Adult"
+
+    if source_id == "aslafy-z-replay":
+        return "Movies"
 
     if source_id == "ayu-games":
         return "Games"
@@ -294,6 +302,14 @@ def check_package_url(url):
 
     url = normalize_package_url(url)
 
+    from audit_package_integrity import replay_release_module, _get_response, MAX_PACKAGE_BYTES
+    if replay_release_module(url):
+        try:
+            _, size, _ = _get_response(url, MAX_PACKAGE_BYTES)
+            return {"ok": size > 0, "status": 200, "error": None if size else "Empty package"}
+        except Exception as exc:
+            return {"ok": False, "status": None, "error": str(exc)}
+
     headers = {
         "User-Agent": "AdamKnight-CloudStream-Aggregator/3.0",
         "Accept": "*/*",
@@ -325,11 +341,14 @@ def check_package_url(url):
     return {"ok": False, "status": None, "error": last_error or "Package check failed"}
 
 
-def branded_plugin(plugin, category):
+def branded_plugin(plugin, category, source_id=None):
     result = dict(plugin)
     result["authors"] = [f"{MAINTAINER} (Maintainer)"]
     result["repositoryUrl"] = AGGREGATOR_REPO
     result["url"] = normalize_package_url(result.get("url"))
+    if source_id == "aslafy-z-replay":
+        result["authors"] = original_authors(plugin) + [f"{MAINTAINER} (Maintainer)"]
+        result["repositoryUrl"] = plugin.get("repositoryUrl")
 
     original_name = base_display_name(result)
     if original_name:
@@ -975,7 +994,7 @@ def main():
 
     for key in sorted(selected, key=str.casefold):
         winner = selected[key]
-        output_plugin = branded_plugin(winner["plugin"], winner["category"])
+        output_plugin = branded_plugin(winner["plugin"], winner["category"], winner["source"]["id"])
         old = previous.get(key)
 
         detail_base = {

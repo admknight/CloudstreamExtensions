@@ -15,6 +15,8 @@ on:
       - 'tools/verify_prepublication_packages.py'
       - 'tests/test_verify_prepublication_packages.py'
       - 'tools/merge_upstreams.py'
+      - 'tools/audit_package_integrity.py'
+      - 'tests/test_replay_release_transport.py'
       - 'tests/test_local_verified_source.py'
       - '.github/workflows/verify-guarded-post-publication.yml'
       - 'tools/validate_guarded_post_publish.py'
@@ -40,6 +42,7 @@ jobs:
           python3 -m unittest discover -s tests -p 'test_verify_prepublication_packages.py' -v
           python3 -m unittest discover -s tests -p 'test_trusted_upstream_candidates.py' -v
           python3 -m unittest discover -s tests -p 'test_verify_candidate_integrity.py' -v
+          python3 -m unittest discover -s tests -p 'test_replay_release_transport.py' -v
           python3 -m unittest discover -s tests -p 'test_finalize_guarded_release.py' -v
           python3 -m unittest discover -s tests -p 'test_local_verified_source.py' -v
           python3 -m unittest discover -s tests -p 'test_validate_guarded_post_publish.py' -v
@@ -156,6 +159,9 @@ jobs:
           oldkeys={key(p) for p in previous}
           nowkeys={key(p) for p in current}
           assert oldkeys<=nowkeys
+          replay_config=next((s for s in read("source/sources.json")["sources"] if s["id"]=="aslafy-z-replay"),None)
+          if replay_config and not {n.casefold() for n in replay_config["include"]} <= oldkeys:
+              assert {n.casefold() for n in replay_config["include"]} <= nowkeys, "Reviewed replay additions missing"
           assert len(current)==len(nowkeys)==len(sources)
           assert len(current)==report["uniquePlugins"]==diff["catalog"]["plugins"]
           assert report["changes"]["removed"]==0

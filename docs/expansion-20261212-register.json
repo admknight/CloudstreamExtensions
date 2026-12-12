@@ -1,0 +1,2306 @@
+{
+  "reviewDate": "2026-12-12",
+  "historicalBaseline": "b71583bb72c6506a977e476add6e9db727fd7af6",
+  "productionBaseline": "60bc50d0efef1c1f53ed5b72278dd8dda2853cb0",
+  "historicalCandidateRows": 237,
+  "historicalUniqueCandidates": 234,
+  "reviewScope": "Historical vs current index metadata, license/provenance screening; exact binary review for seven replay candidates only. Candidate disposition is not publication evidence.",
+  "sources": [
+    {
+      "source": "BigBullApp",
+      "repo": "F0Rextasy/bigbullapp-cs",
+      "historicalRows": 89,
+      "currentRows": 140,
+      "rows": [
+        {
+          "plugin": "aniarsiv",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": 11,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "animeler",
+          "baseOverlapNow": false,
+          "oldVersion": 12,
+          "currentVersion": 17,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "animetr",
+          "baseOverlapNow": false,
+          "oldVersion": 4,
+          "currentVersion": 10,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "anizium",
+          "baseOverlapNow": false,
+          "oldVersion": 8,
+          "currentVersion": null,
+          "status": "absent",
+          "declaredHashValid": false,
+          "disposition": "absent_current_index"
+        },
+        {
+          "plugin": "anizm",
+          "baseOverlapNow": false,
+          "oldVersion": 11,
+          "currentVersion": 15,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "asyaanimeleri",
+          "baseOverlapNow": false,
+          "oldVersion": 15,
+          "currentVersion": 21,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "asyadizi",
+          "baseOverlapNow": false,
+          "oldVersion": 10,
+          "currentVersion": 14,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "asyadizileriizle",
+          "baseOverlapNow": false,
+          "oldVersion": 10,
+          "currentVersion": 17,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "asyafanatikleri",
+          "baseOverlapNow": false,
+          "oldVersion": 4,
+          "currentVersion": 14,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "asyamax",
+          "baseOverlapNow": false,
+          "oldVersion": 3,
+          "currentVersion": 8,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "asyawatch",
+          "baseOverlapNow": false,
+          "oldVersion": 13,
+          "currentVersion": 20,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "atv",
+          "baseOverlapNow": false,
+          "oldVersion": 5,
+          "currentVersion": 8,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "bicaps",
+          "baseOverlapNow": false,
+          "oldVersion": 4,
+          "currentVersion": 7,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "birasyadizi",
+          "baseOverlapNow": false,
+          "oldVersion": 11,
+          "currentVersion": 16,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "canlidizi",
+          "baseOverlapNow": false,
+          "oldVersion": 9,
+          "currentVersion": 12,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "cizgisite",
+          "baseOverlapNow": false,
+          "oldVersion": 11,
+          "currentVersion": 15,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "cizgivedizi",
+          "baseOverlapNow": false,
+          "oldVersion": 5,
+          "currentVersion": 11,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "ddizimag",
+          "baseOverlapNow": false,
+          "oldVersion": 8,
+          "currentVersion": 11,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "deokwave",
+          "baseOverlapNow": false,
+          "oldVersion": 11,
+          "currentVersion": null,
+          "status": "absent",
+          "declaredHashValid": false,
+          "disposition": "absent_current_index"
+        },
+        {
+          "plugin": "diziabi",
+          "baseOverlapNow": false,
+          "oldVersion": 9,
+          "currentVersion": 12,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "diziasia",
+          "baseOverlapNow": false,
+          "oldVersion": 10,
+          "currentVersion": 17,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "dizibaba",
+          "baseOverlapNow": false,
+          "oldVersion": 8,
+          "currentVersion": 14,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "dizibal",
+          "baseOverlapNow": false,
+          "oldVersion": 8,
+          "currentVersion": 12,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "dizibol",
+          "baseOverlapNow": false,
+          "oldVersion": 4,
+          "currentVersion": 8,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "diziboxizle",
+          "baseOverlapNow": false,
+          "oldVersion": 13,
+          "currentVersion": 18,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "diziboxtv",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": null,
+          "status": "absent",
+          "declaredHashValid": false,
+          "disposition": "absent_current_index"
+        },
+        {
+          "plugin": "dizican",
+          "baseOverlapNow": false,
+          "oldVersion": 15,
+          "currentVersion": 20,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "dizifilmizle",
+          "baseOverlapNow": false,
+          "oldVersion": 8,
+          "currentVersion": 11,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "dizifon",
+          "baseOverlapNow": false,
+          "oldVersion": 14,
+          "currentVersion": 18,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "dizigecesi",
+          "baseOverlapNow": false,
+          "oldVersion": 16,
+          "currentVersion": 21,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "dizigom",
+          "baseOverlapNow": false,
+          "oldVersion": 8,
+          "currentVersion": 14,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "diziizle",
+          "baseOverlapNow": false,
+          "oldVersion": 5,
+          "currentVersion": 13,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "dizikorea3",
+          "baseOverlapNow": false,
+          "oldVersion": 10,
+          "currentVersion": 19,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "dizikutusu",
+          "baseOverlapNow": false,
+          "oldVersion": 4,
+          "currentVersion": null,
+          "status": "absent",
+          "declaredHashValid": false,
+          "disposition": "absent_current_index"
+        },
+        {
+          "plugin": "dizilab",
+          "baseOverlapNow": false,
+          "oldVersion": 8,
+          "currentVersion": 12,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "dizilife",
+          "baseOverlapNow": false,
+          "oldVersion": 16,
+          "currentVersion": 24,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "dizimanya",
+          "baseOverlapNow": false,
+          "oldVersion": 4,
+          "currentVersion": 9,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "dizipod",
+          "baseOverlapNow": false,
+          "oldVersion": 11,
+          "currentVersion": 17,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "dizirella",
+          "baseOverlapNow": false,
+          "oldVersion": 8,
+          "currentVersion": 12,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "dizisol",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 5,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "dizist",
+          "baseOverlapNow": false,
+          "oldVersion": 12,
+          "currentVersion": null,
+          "status": "absent",
+          "declaredHashValid": false,
+          "disposition": "absent_current_index"
+        },
+        {
+          "plugin": "dmax",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": 14,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "dramadizilerim",
+          "baseOverlapNow": false,
+          "oldVersion": 11,
+          "currentVersion": 19,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "filmdozu",
+          "baseOverlapNow": false,
+          "oldVersion": 4,
+          "currentVersion": 10,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "filmekseni",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": 11,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "filmgecesi",
+          "baseOverlapNow": false,
+          "oldVersion": 5,
+          "currentVersion": 9,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "filmizyon",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": 11,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "filmkovasi",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": 14,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "hdfilmcehennemi2",
+          "baseOverlapNow": false,
+          "oldVersion": 5,
+          "currentVersion": 11,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "hdfilmdelisi",
+          "baseOverlapNow": false,
+          "oldVersion": 10,
+          "currentVersion": 15,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "hdfilmdiziizle",
+          "baseOverlapNow": false,
+          "oldVersion": 11,
+          "currentVersion": 19,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "hdfilmizle",
+          "baseOverlapNow": false,
+          "oldVersion": 8,
+          "currentVersion": null,
+          "status": "absent",
+          "declaredHashValid": false,
+          "disposition": "absent_current_index"
+        },
+        {
+          "plugin": "hdfilmizlebest",
+          "baseOverlapNow": false,
+          "oldVersion": 8,
+          "currentVersion": 13,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "izle7",
+          "baseOverlapNow": false,
+          "oldVersion": 3,
+          "currentVersion": 7,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "izlefilm",
+          "baseOverlapNow": false,
+          "oldVersion": 6,
+          "currentVersion": 12,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "kanald",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": 12,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "lovefilm",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": 11,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "minikacocuk",
+          "baseOverlapNow": false,
+          "oldVersion": 10,
+          "currentVersion": 13,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "minikago",
+          "baseOverlapNow": false,
+          "oldVersion": 9,
+          "currentVersion": 14,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "netfilmizle",
+          "baseOverlapNow": false,
+          "oldVersion": 6,
+          "currentVersion": 12,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "nowtv",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 6,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "onepacetr",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": 13,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "onlinedizi",
+          "baseOverlapNow": false,
+          "oldVersion": 6,
+          "currentVersion": 13,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "p720pizle",
+          "baseOverlapNow": false,
+          "oldVersion": 4,
+          "currentVersion": 8,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "puhutv",
+          "baseOverlapNow": false,
+          "oldVersion": 5,
+          "currentVersion": 9,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "roketdizi",
+          "baseOverlapNow": false,
+          "oldVersion": 4,
+          "currentVersion": 9,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "selcukflix",
+          "baseOverlapNow": false,
+          "oldVersion": 12,
+          "currentVersion": 17,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "showtv",
+          "baseOverlapNow": false,
+          "oldVersion": 5,
+          "currentVersion": 10,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "sinemakolik",
+          "baseOverlapNow": false,
+          "oldVersion": 4,
+          "currentVersion": 10,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "sinemetrik",
+          "baseOverlapNow": false,
+          "oldVersion": 3,
+          "currentVersion": 12,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "sinezy",
+          "baseOverlapNow": false,
+          "oldVersion": 8,
+          "currentVersion": 12,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "sonanime",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": 12,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "startv",
+          "baseOverlapNow": false,
+          "oldVersion": 9,
+          "currentVersion": 13,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "toruko",
+          "baseOverlapNow": false,
+          "oldVersion": 4,
+          "currentVersion": 8,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "trdiziizle",
+          "baseOverlapNow": false,
+          "oldVersion": 4,
+          "currentVersion": 11,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "trt1",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 7,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "turkanimetv",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 6,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "turkcedizi",
+          "baseOverlapNow": false,
+          "oldVersion": 15,
+          "currentVersion": 19,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "tv2",
+          "baseOverlapNow": false,
+          "oldVersion": 4,
+          "currentVersion": 8,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "tv8",
+          "baseOverlapNow": false,
+          "oldVersion": 10,
+          "currentVersion": 16,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "tvdiziler",
+          "baseOverlapNow": false,
+          "oldVersion": 3,
+          "currentVersion": 6,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "ultrafilmizle",
+          "baseOverlapNow": false,
+          "oldVersion": 10,
+          "currentVersion": 16,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "venusfilmizle",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 6,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "webdramaturkey2",
+          "baseOverlapNow": false,
+          "oldVersion": 9,
+          "currentVersion": 16,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "webfilmizle",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 6,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "weboo",
+          "baseOverlapNow": false,
+          "oldVersion": 6,
+          "currentVersion": 9,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "yabancidizi",
+          "baseOverlapNow": false,
+          "oldVersion": 15,
+          "currentVersion": 20,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "yerlidiziler",
+          "baseOverlapNow": false,
+          "oldVersion": 3,
+          "currentVersion": 10,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "yesilcamtv",
+          "baseOverlapNow": false,
+          "oldVersion": 8,
+          "currentVersion": 11,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        }
+      ],
+      "disposition": "excluded_pending_evidence",
+      "reason": "Current source commit referenced by builds unavailable; no verifiable exact source-to-binary correspondence."
+    },
+    {
+      "source": "PlavioHD",
+      "repo": "kotlinsyd/plaviohd",
+      "historicalRows": 33,
+      "currentRows": 46,
+      "rows": [
+        {
+          "plugin": "4khdhub",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "castle",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "cinecalidad",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "cinejoy",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "cinezo",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "dexter",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "dulo",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "einthusan",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "hackstore",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "hdmovie4",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "lamovie",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "mallumv",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "mapple",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "maxvod",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "movielinkbd",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "moviesbazar",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "movieshunt",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "movy",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "nxsha",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "obejrzyj",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "ondaspanish",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "premiumsmart",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "sorastream",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "spacedom",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "toonworld4all",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "uhdmovies",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "vaplayer",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "vidbolt",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "vidfast",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "vidlink",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "vidnest",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "vidrock",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "way2movies",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        }
+      ],
+      "disposition": "excluded_pending_evidence",
+      "reason": "No verified redistribution license; source/security review incomplete."
+    },
+    {
+      "source": "AllForU",
+      "repo": "RVRBEAST76/allforu-repo",
+      "historicalRows": 30,
+      "currentRows": 48,
+      "rows": [
+        {
+          "plugin": "noirx",
+          "baseOverlapNow": false,
+          "oldVersion": 12,
+          "currentVersion": 12,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "allott",
+          "baseOverlapNow": false,
+          "oldVersion": 11,
+          "currentVersion": 33,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "jiotv",
+          "baseOverlapNow": false,
+          "oldVersion": 52,
+          "currentVersion": 52,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "m3uplayer",
+          "baseOverlapNow": false,
+          "oldVersion": 35,
+          "currentVersion": 35,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "an1me",
+          "baseOverlapNow": false,
+          "oldVersion": 6,
+          "currentVersion": 6,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "smarttube",
+          "baseOverlapNow": false,
+          "oldVersion": 13,
+          "currentVersion": 13,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "simpmusic",
+          "baseOverlapNow": false,
+          "oldVersion": 10,
+          "currentVersion": 10,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "egybest",
+          "baseOverlapNow": false,
+          "oldVersion": 11,
+          "currentVersion": 11,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "animephoenix",
+          "baseOverlapNow": false,
+          "oldVersion": 11,
+          "currentVersion": 11,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "fs27",
+          "baseOverlapNow": false,
+          "oldVersion": 12,
+          "currentVersion": 12,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "movie2k",
+          "baseOverlapNow": false,
+          "oldVersion": 10,
+          "currentVersion": 10,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "samehadaku",
+          "baseOverlapNow": false,
+          "oldVersion": 10,
+          "currentVersion": 10,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "streamunity",
+          "baseOverlapNow": false,
+          "oldVersion": 11,
+          "currentVersion": 11,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "animeodcinki",
+          "baseOverlapNow": false,
+          "oldVersion": 10,
+          "currentVersion": 10,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "kinogo",
+          "baseOverlapNow": false,
+          "oldVersion": 11,
+          "currentVersion": 11,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "yummyani",
+          "baseOverlapNow": false,
+          "oldVersion": 10,
+          "currentVersion": 10,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "kissasian",
+          "baseOverlapNow": false,
+          "oldVersion": 10,
+          "currentVersion": 10,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "lamovie",
+          "baseOverlapNow": false,
+          "oldVersion": 12,
+          "currentVersion": 12,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "tamiltvtoons",
+          "baseOverlapNow": false,
+          "oldVersion": 11,
+          "currentVersion": 11,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "pelishaxpro",
+          "baseOverlapNow": false,
+          "oldVersion": 11,
+          "currentVersion": 11,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "bilibili",
+          "baseOverlapNow": false,
+          "oldVersion": 9,
+          "currentVersion": 9,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "hindidrama",
+          "baseOverlapNow": false,
+          "oldVersion": 8,
+          "currentVersion": 8,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "nextgentv",
+          "baseOverlapNow": false,
+          "oldVersion": 12,
+          "currentVersion": 12,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "hdmozi",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": 7,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "moviesnipipay",
+          "baseOverlapNow": false,
+          "oldVersion": 6,
+          "currentVersion": 6,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "bombuj",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": 7,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "ofc",
+          "baseOverlapNow": false,
+          "oldVersion": 9,
+          "currentVersion": 9,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "animevillage",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": 7,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "watchanimeworld",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": 7,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        },
+        {
+          "plugin": "quickplay",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_license_restriction"
+        }
+      ],
+      "disposition": "excluded_license_restriction",
+      "reason": "Upstream license restricts use to personal use and disallows redistribution."
+    },
+    {
+      "source": "German providers",
+      "repo": "Bnyro/GermanProviders",
+      "historicalRows": 22,
+      "currentRows": 24,
+      "rows": [
+        {
+          "plugin": "ard",
+          "baseOverlapNow": false,
+          "oldVersion": 5,
+          "currentVersion": 5,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "c3tv",
+          "baseOverlapNow": false,
+          "oldVersion": 5,
+          "currentVersion": 5,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "discovery",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "einschaltenin",
+          "baseOverlapNow": false,
+          "oldVersion": 6,
+          "currentVersion": 6,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "filmfrei24",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "filmo",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "filmpalast",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": 7,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "flixitv",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "hdfilme",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": 7,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "huhuto",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "iptvorg",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "kellerkino",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "kinoger",
+          "baseOverlapNow": false,
+          "oldVersion": 6,
+          "currentVersion": 6,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "kinoking",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "moflix",
+          "baseOverlapNow": false,
+          "oldVersion": 5,
+          "currentVersion": 5,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "netzkino",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "plutotv",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "serienstream",
+          "baseOverlapNow": false,
+          "oldVersion": 5,
+          "currentVersion": 6,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "southpark",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "spiegeltv",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "welt",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "zdf",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        }
+      ],
+      "disposition": "excluded_pending_evidence",
+      "reason": "No verified redistribution license; source/security review incomplete."
+    },
+    {
+      "source": "IndoStream",
+      "repo": "TeKuma25/IndoStream",
+      "historicalRows": 12,
+      "currentRows": 27,
+      "rows": [
+        {
+          "plugin": "animesail",
+          "baseOverlapNow": false,
+          "oldVersion": 21,
+          "currentVersion": 21,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "anoboy",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": 7,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "budi",
+          "baseOverlapNow": false,
+          "oldVersion": 3,
+          "currentVersion": 3,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "dramaqu",
+          "baseOverlapNow": false,
+          "oldVersion": 4,
+          "currentVersion": 4,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "gomunime",
+          "baseOverlapNow": false,
+          "oldVersion": 10,
+          "currentVersion": 10,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "indotv",
+          "baseOverlapNow": false,
+          "oldVersion": 10,
+          "currentVersion": 10,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "layaranime",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "minioppai",
+          "baseOverlapNow": false,
+          "oldVersion": 18,
+          "currentVersion": 18,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "nontonanimeid",
+          "baseOverlapNow": false,
+          "oldVersion": 30,
+          "currentVersion": 30,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "nontondrama",
+          "baseOverlapNow": false,
+          "oldVersion": 5,
+          "currentVersion": 5,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "oppadrama",
+          "baseOverlapNow": false,
+          "oldVersion": 3,
+          "currentVersion": 3,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "samehadaku",
+          "baseOverlapNow": false,
+          "oldVersion": 29,
+          "currentVersion": 29,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        }
+      ],
+      "disposition": "excluded_pending_evidence",
+      "reason": "No verified redistribution license; source/security review incomplete."
+    },
+    {
+      "source": "Cartoony Repo",
+      "repo": "med1245/cartoonyrepo",
+      "historicalRows": 11,
+      "rows": [
+        {
+          "plugin": "arabictoons",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "carateen",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "cartoony",
+          "baseOverlapNow": false,
+          "oldVersion": 14,
+          "currentVersion": 14,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "conanaraby",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "drivem3uprovider",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "egibest",
+          "baseOverlapNow": false,
+          "oldVersion": 5,
+          "currentVersion": 5,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "faselhdx",
+          "baseOverlapNow": false,
+          "oldVersion": 22,
+          "currentVersion": 35,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "pgmed",
+          "baseOverlapNow": false,
+          "oldVersion": 11,
+          "currentVersion": 11,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "qfilm",
+          "baseOverlapNow": false,
+          "oldVersion": 16,
+          "currentVersion": 16,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "stardima",
+          "baseOverlapNow": false,
+          "oldVersion": 10,
+          "currentVersion": 10,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "topcima",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        }
+      ],
+      "currentRows": 12,
+      "currentIndex": "plugins.json",
+      "historicalPath": "plugins-6a71bb15.json",
+      "disposition": "excluded_pending_evidence",
+      "reason": "Current canonical index recovered; no verified redistribution license."
+    },
+    {
+      "source": "saimuel repo",
+      "repo": "saimuelbr/saimuelrepo",
+      "historicalRows": 10,
+      "currentRows": 10,
+      "rows": [
+        {
+          "plugin": "netcine",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": 7,
+          "status": "unchanged_metadata",
+          "declaredHashValid": false,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "pobreflix",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": 7,
+          "status": "unchanged_metadata",
+          "declaredHashValid": false,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "topfilmes",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": false,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "animescloud",
+          "baseOverlapNow": false,
+          "oldVersion": 4,
+          "currentVersion": 4,
+          "status": "unchanged_metadata",
+          "declaredHashValid": false,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "megaflix",
+          "baseOverlapNow": false,
+          "oldVersion": 4,
+          "currentVersion": 4,
+          "status": "unchanged_metadata",
+          "declaredHashValid": false,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "ultracine",
+          "baseOverlapNow": false,
+          "oldVersion": 4,
+          "currentVersion": 4,
+          "status": "unchanged_metadata",
+          "declaredHashValid": false,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "donghuanosekai",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": false,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "doramas",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": false,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "animesdigital",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": false,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "overflix",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": false,
+          "disposition": "excluded_pending_evidence"
+        }
+      ],
+      "disposition": "excluded_pending_evidence",
+      "reason": "No verified redistribution license and checksum evidence incomplete."
+    },
+    {
+      "source": "SM-ARB",
+      "repo": "sagemoon1996/cloudstream-repo",
+      "historicalRows": 7,
+      "currentRows": 7,
+      "rows": [
+        {
+          "plugin": "arabdrama",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "aradrama",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "asiashow",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "fivetv",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "hayyashoot",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "ourdrama",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "takkiadrama",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        }
+      ],
+      "disposition": "excluded_pending_evidence",
+      "reason": "No verified redistribution license; source/security review incomplete."
+    },
+    {
+      "source": "AMSC French",
+      "repo": "mouradchaouche/cloudstream-frenchrepo",
+      "historicalRows": 6,
+      "currentRows": 7,
+      "rows": [
+        {
+          "plugin": "wiflixprovider",
+          "baseOverlapNow": false,
+          "oldVersion": 7,
+          "currentVersion": 7,
+          "status": "unchanged_metadata",
+          "declaredHashValid": false,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "frenchanime",
+          "baseOverlapNow": false,
+          "oldVersion": 5,
+          "currentVersion": 5,
+          "status": "unchanged_metadata",
+          "declaredHashValid": false,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "fsmirrorlol",
+          "baseOverlapNow": false,
+          "oldVersion": 5,
+          "currentVersion": 5,
+          "status": "unchanged_metadata",
+          "declaredHashValid": false,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "1jour1film",
+          "baseOverlapNow": false,
+          "oldVersion": 6,
+          "currentVersion": 6,
+          "status": "unchanged_metadata",
+          "declaredHashValid": false,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "frembed",
+          "baseOverlapNow": false,
+          "oldVersion": 4,
+          "currentVersion": 4,
+          "status": "unchanged_metadata",
+          "declaredHashValid": false,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "witv",
+          "baseOverlapNow": false,
+          "oldVersion": 2,
+          "currentVersion": 2,
+          "status": "unchanged_metadata",
+          "declaredHashValid": false,
+          "disposition": "excluded_pending_evidence"
+        }
+      ],
+      "disposition": "excluded_pending_evidence",
+      "reason": "No verified redistribution license and checksum evidence incomplete."
+    },
+    {
+      "source": "French providers repository",
+      "repo": "yorik100/Cloudstream",
+      "historicalRows": 4,
+      "currentRows": 4,
+      "rows": [
+        {
+          "plugin": "afterdark",
+          "baseOverlapNow": false,
+          "oldVersion": 110,
+          "currentVersion": 112,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "flemmix",
+          "baseOverlapNow": false,
+          "oldVersion": 35,
+          "currentVersion": 36,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "frembed",
+          "baseOverlapNow": false,
+          "oldVersion": 29,
+          "currentVersion": 71,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "xalaflix",
+          "baseOverlapNow": false,
+          "oldVersion": 32,
+          "currentVersion": 32,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        }
+      ],
+      "disposition": "excluded_pending_evidence",
+      "reason": "No verified redistribution license; Beta status retained in review."
+    },
+    {
+      "source": "Mamun015 BDIX",
+      "repo": "Mamun015/mamun015-cloudstream-bdix",
+      "historicalRows": 2,
+      "currentRows": 6,
+      "rows": [
+        {
+          "plugin": "anirexto",
+          "baseOverlapNow": false,
+          "oldVersion": 5,
+          "currentVersion": 5,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        },
+        {
+          "plugin": "movienestbd",
+          "baseOverlapNow": false,
+          "oldVersion": 3,
+          "currentVersion": 3,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        }
+      ],
+      "disposition": "excluded_pending_evidence",
+      "reason": "GPL-3.0 metadata; exact source, service rights and binary review incomplete."
+    },
+    {
+      "source": "SkillShare-Repo",
+      "repo": "techtanic/SkillShare-Repo",
+      "historicalRows": 1,
+      "currentRows": 1,
+      "rows": [
+        {
+          "plugin": "skillshareprovider",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 1,
+          "status": "unchanged_metadata",
+          "declaredHashValid": false,
+          "disposition": "excluded_pending_evidence"
+        }
+      ],
+      "disposition": "excluded_pending_evidence",
+      "reason": "GPL metadata; checksum and exact source review incomplete."
+    },
+    {
+      "source": "Indflix",
+      "repo": "dipender98/Indflix",
+      "historicalRows": 1,
+      "currentRows": 2,
+      "rows": [
+        {
+          "plugin": "indstream",
+          "baseOverlapNow": false,
+          "oldVersion": 124,
+          "currentVersion": 144,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        }
+      ],
+      "disposition": "excluded_pending_evidence",
+      "reason": "GPL-3.0 metadata; changed package needs exact source and service rights review."
+    },
+    {
+      "source": "North",
+      "repo": "sealinwater/north",
+      "historicalRows": 1,
+      "currentRows": 1,
+      "rows": [
+        {
+          "plugin": "north",
+          "baseOverlapNow": false,
+          "oldVersion": 39,
+          "currentVersion": 54,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        }
+      ],
+      "disposition": "excluded_pending_evidence",
+      "reason": "No verified redistribution license; account-dependent security review incomplete."
+    },
+    {
+      "source": "AnimesFHD",
+      "repo": "animesfhd/cloudstream-extensions",
+      "historicalRows": 1,
+      "currentRows": 1,
+      "rows": [
+        {
+          "plugin": "animesfhd",
+          "baseOverlapNow": false,
+          "oldVersion": 1,
+          "currentVersion": 2,
+          "status": "changed_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_evidence"
+        }
+      ],
+      "disposition": "excluded_pending_evidence",
+      "reason": "MIT metadata; changed binary source and service rights review incomplete."
+    },
+    {
+      "source": "Luna712",
+      "repo": "Luna712/Luna712-CloudStream-Extensions",
+      "historicalRows": 0,
+      "currentRows": 2,
+      "rows": [],
+      "disposition": "excluded_pending_evidence",
+      "reason": "No historical incremental identities."
+    },
+    {
+      "source": "aslafy-z replay",
+      "repo": "aslafy-z/cloudstream-plugins",
+      "historicalRows": 7,
+      "currentRows": 8,
+      "rows": [
+        {
+          "plugin": "francetv",
+          "baseOverlapNow": false,
+          "currentVersion": 47,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "approved_for_guarded_candidate"
+        },
+        {
+          "plugin": "m6plus",
+          "baseOverlapNow": false,
+          "currentVersion": 85,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_account_security_review"
+        },
+        {
+          "plugin": "novo19",
+          "baseOverlapNow": false,
+          "currentVersion": 50,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "approved_for_guarded_candidate"
+        },
+        {
+          "plugin": "rmcplus",
+          "baseOverlapNow": false,
+          "currentVersion": 85,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_account_security_review"
+        },
+        {
+          "plugin": "t18",
+          "baseOverlapNow": false,
+          "currentVersion": 55,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "approved_for_guarded_candidate"
+        },
+        {
+          "plugin": "tf1plus",
+          "baseOverlapNow": false,
+          "currentVersion": 85,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "excluded_pending_account_security_review"
+        },
+        {
+          "plugin": "tv5mondeplus",
+          "baseOverlapNow": false,
+          "currentVersion": 49,
+          "status": "unchanged_metadata",
+          "declaredHashValid": true,
+          "disposition": "approved_for_guarded_candidate"
+        }
+      ],
+      "reason": "Four exact public broadcaster Beta releases are approved; three account/relay providers remain excluded. Existing Arte identity is not replaced."
+    }
+  ]
+}
