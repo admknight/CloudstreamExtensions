@@ -78,11 +78,11 @@ This shortcode and manifest load the **entire published catalog**, not a persona
 
 ## 📊 Current dashboard
 
-Last successful refresh: **2026-12-12 14:01:27 UTC**
+Last successful refresh: **2026-12-12 14:45:37 UTC**
 
 | Available | Package failures | Active sources | Failed sources | Added | Updated | Removed |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 542 | 0 | 36 | 0 | 3 | 0 | 0 |
+| 542 | 0 | 36 | 0 | 0 | 0 | 0 |
 
 ## Integrity status — separate from package reachability
 
@@ -570,7 +570,7 @@ CloudStream display prefix: `[Live]`
 
 | # | Plugin | Ver. | Lang | Types | Source | Change |
 | ---: | --- | ---: | --- | --- | --- | --- |
-| 1 | **ARD** | 5 | de | Movie, TvSeries, Live | Bnyro German Providers (reviewed pins) | New (verified by candidate policy) |
+| 1 | **ARD** | 5 | de | Movie, TvSeries, Live | Bnyro German Providers (reviewed pins) | Unchanged |
 | 2 | **BasketballReplays** | 6 | en | Live | cs-karma | Unchanged |
 | 3 | **BdixBdipTV** | 10 | bn | Live | Redowan CloudStream | Unchanged |
 | 4 | **BdixCloudTV** | 6 | bn | Live | Redowan CloudStream | Unchanged |
@@ -615,7 +615,7 @@ CloudStream display prefix: `[Live]`
 | 43 | **XtreamIPTVProvider** | 1 |  | Live | MegaRepo Verified Immutable Recovery | Unchanged |
 | 44 | **Yacintv** | 1 | ar | TvSeries, Live, Movie | Re-3arabi | Unchanged |
 | 45 | **YoutubeProvider** | 1 |  | Other, Live, TvSeries | ReCloudStream Official Extensions | Unchanged |
-| 46 | **ZDF** | 1 | de | Movie, TvSeries, Live, Documentary | Bnyro German Providers (reviewed pins) | New (verified by candidate policy) |
+| 46 | **ZDF** | 1 | de | Movie, TvSeries, Live, Documentary | Bnyro German Providers (reviewed pins) | Unchanged |
 
 ### 🏟️ Sports — 2 plugins
 
@@ -736,7 +736,7 @@ CloudStream display prefix: `[Other]`
 | 2 | **AniyomiProvider** | 8 |  | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 3 | **AriaOfSorrow** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 4 | **AvatarAirbender** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 5 | **C3TV** | 5 | de | Others | Bnyro German Providers (reviewed pins) | New (verified by candidate policy) |
+| 5 | **C3TV** | 5 | de | Others | Bnyro German Providers (reviewed pins) | Unchanged |
 | 6 | **Castlevania** | 8 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 7 | **Contra** | 10 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 8 | **Cross-Device Sync** | 9 |  |  | MegaRepo Verified Immutable Recovery | Unchanged |
