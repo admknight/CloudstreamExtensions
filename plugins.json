@@ -8211,6 +8211,26 @@
     "fileHash": "sha256-dae3d3fb3dd147b55bb75ed1fbd210d7b1f538a8906a454ff44e7ebbd9d96d44"
   },
   {
+    "fileHash": "sha256-6bb6c79530d87c81f4cb72c6f120f4fad7ac8b71152e7f2d99dbf7c5494310df",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ahandro1/cloudstream-random-episode-plugin",
+    "fileSize": 23781,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "ahandro1",
+      "Adam Knight (Maintainer)"
+    ],
+    "tvTypes": [
+      "Others"
+    ],
+    "version": 1,
+    "internalName": "RandomEpisode",
+    "description": "Adds Random (this season) and Random (all) buttons to every series page to play a random episode.",
+    "url": "https://raw.githubusercontent.com/ahandro1/cloudstream-random-episode-plugin/c67da8e932f6782b75d289e81ac194a1c4bd01e4/RandomEpisode.cs3",
+    "name": "[Tools] RandomEpisode"
+  },
+  {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/5a286a8f8f569a5a2a5aaf522eaa9575c329f157/RareAnimesIndia.cs3",
     "status": 1,
     "version": 12,

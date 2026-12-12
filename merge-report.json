@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12 14:45:37 UTC",
+  "generatedAt": "2026-12-12 23:49:49 UTC",
   "maintainer": "Adam Knight",
   "shortcode": "admknight",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
@@ -7,7 +7,7 @@
   "previewPolicy": "compatibility",
   "previewOfCandidateStatus": "READY",
   "sourceHealth": {
-    "ok": 36,
+    "ok": 37,
     "failed": 0
   },
   "sourceStatus": [
@@ -130,11 +130,11 @@
       "index": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/plugins.json",
       "priority": 25,
       "ok": true,
-      "rawCount": 26,
+      "rawCount": 28,
       "includedCount": 15,
       "packageFailed": 0,
-      "duplicateSkipped": 3,
-      "integrityExceptions": 23,
+      "duplicateSkipped": 4,
+      "integrityExceptions": 24,
       "deferredUnverified": 0
     },
     {
@@ -514,6 +514,20 @@
       "duplicateSkipped": 0,
       "integrityExceptions": 0,
       "deferredUnverified": 0
+    },
+    {
+      "id": "ahandro1-random-episode-reviewed",
+      "name": "RandomEpisode (reviewed publisher pin)",
+      "repo": "https://github.com/ahandro1/cloudstream-random-episode-plugin",
+      "index": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/master/random_episode_verified_plugins.json",
+      "priority": 40,
+      "ok": true,
+      "rawCount": 1,
+      "includedCount": 1,
+      "packageFailed": 0,
+      "duplicateSkipped": 0,
+      "integrityExceptions": 0,
+      "deferredUnverified": 0
     }
   ],
   "categoryCounts": {
@@ -526,22 +540,22 @@
     "Asian": 50,
     "Live": 46,
     "Sports": 2,
-    "Tools": 12
+    "Tools": 13
   },
   "previousPlugins": 542,
-  "uniquePlugins": 542,
+  "uniquePlugins": 543,
   "packageHealth": {
-    "reachable": 620,
+    "reachable": 622,
     "failed": 0
   },
   "integrityHealth": {
-    "candidateChecked": 620,
-    "candidateAccepted": 119,
+    "candidateChecked": 622,
+    "candidateAccepted": 120,
     "immutableOldRetained": 412,
     "pinnedPreviousRecovered": 412,
     "unverifiedPreviousCarried": 11,
     "quarantinedNotInProposal": 0,
-    "changedOrFailedCandidates": 501,
+    "changedOrFailedCandidates": 502,
     "sizeOnlyLegacyCandidateAccepted": 0,
     "previewPolicy": "compatibility",
     "releaseEligibleWithWarnings": true
@@ -1368,6 +1382,14 @@
       "selectedSource": "MegaRepo Verified Immutable Recovery",
       "selectedVersion": 1,
       "skippedSource": "Desi Extensions",
+      "skippedVersion": 1,
+      "reason": "lower source priority"
+    },
+    {
+      "plugin": "Ngefilm",
+      "selectedSource": "MegaRepo Verified Immutable Recovery",
+      "selectedVersion": 1,
+      "skippedSource": "Nonton Indo",
       "skippedVersion": 1,
       "reason": "lower source priority"
     },
@@ -2705,6 +2727,14 @@
       "plugin": "Ngefilm",
       "selectedSource": "MegaRepo Verified Immutable Recovery",
       "selectedVersion": 1,
+      "skippedSource": "Nonton Indo",
+      "skippedVersion": 1,
+      "reason": "lower source priority"
+    },
+    {
+      "plugin": "Ngefilm",
+      "selectedSource": "MegaRepo Verified Immutable Recovery",
+      "selectedVersion": 1,
       "skippedSource": "CloudX-V2",
       "skippedVersion": 1,
       "reason": "lower source priority"
@@ -3208,19 +3238,34 @@
   ],
   "failedPlugins": [],
   "changes": {
-    "added": 0,
+    "added": 1,
     "updated": 0,
     "unchanged": 542,
     "removed": 0
   },
   "changeDetails": {
-    "added": [],
+    "added": [
+      {
+        "plugin": "RandomEpisode",
+        "name": "RandomEpisode",
+        "version": 1,
+        "sourceId": "ahandro1-random-episode-reviewed",
+        "sourceName": "RandomEpisode (reviewed publisher pin)",
+        "category": "Tools"
+      }
+    ],
     "recovered": [],
     "updated": [],
     "removed": []
   },
   "sourceChanges": {
-    "added": [],
+    "added": [
+      {
+        "id": "ahandro1-random-episode-reviewed",
+        "name": "RandomEpisode (reviewed publisher pin)",
+        "repo": "https://github.com/ahandro1/cloudstream-random-episode-plugin"
+      }
+    ],
     "removed": [],
     "healthChanged": []
   },
@@ -8598,6 +8643,22 @@
       "fallbackThroughRecoveryLock": true
     },
     {
+      "plugin": "oppadrama",
+      "disposition": "withheld_new",
+      "candidateSourceId": "nontonindo",
+      "previousSourceId": null,
+      "candidateUrl": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Oppadrama.cs3",
+      "previousUrl": null,
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 35826,
+      "observedActualSHA256": "sha256-b62f7216448de525f6f1862437f85f6db2e72f4283c4bdd025c0d7846a816374",
+      "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
+      "fallbackVerified": false,
+      "fallbackPin": null,
+      "fallbackThroughRecoveryLock": false
+    },
+    {
       "plugin": "oscartv",
       "disposition": "withheld_new",
       "candidateSourceId": "rearabi",
@@ -9182,8 +9243,8 @@
       "previousUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/5a286a8f8f569a5a2a5aaf522eaa9575c329f157/RaghavAnime.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 724600,
-      "observedActualSHA256": "sha256-6df3177750d9d0e6bffb8a039746e214c2c85d029fd3aa064aaf803e7d024e51",
+      "observedActualSize": 757645,
+      "observedActualSHA256": "sha256-3ab7686908998900ebac4729b940c6fb1e0794c6a33f3e5535b044947cd7b860",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/5a286a8f8f569a5a2a5aaf522eaa9575c329f157/RaghavAnime.cs3",
@@ -9198,8 +9259,8 @@
       "previousUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/5a286a8f8f569a5a2a5aaf522eaa9575c329f157/RaghavAnimeKitsu.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 712247,
-      "observedActualSHA256": "sha256-dae3d3fb3dd147b55bb75ed1fbd210d7b1f538a8906a454ff44e7ebbd9d96d44",
+      "observedActualSize": 743908,
+      "observedActualSHA256": "sha256-0872a0113df329fdf996dfa3a052c3b84ec7e4386866ac9acc9d47d58ec2d250",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/5a286a8f8f569a5a2a5aaf522eaa9575c329f157/RaghavAnimeKitsu.cs3",
@@ -9262,8 +9323,8 @@
       "previousUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/ReAnime.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 61466,
-      "observedActualSHA256": "sha256-ec072c5b9cae8c04cc58b429074b4b55f7a51c5440fcf36f41f19b5897d228a1",
+      "observedActualSize": 97118,
+      "observedActualSHA256": "sha256-0a3b4a70e92d08fa12ad765201d37f9bbfe3b13097c6afda8eda6d73a696f720",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/ReAnime.cs3",
@@ -11411,11 +11472,11 @@
       "fallbackAssessment": "candidate removal requires explicit review"
     }
   ],
-  "originalSourceReportDigest": "78eafc9c5def9182df8daadccfbe552b25937eb6f27e2629be303f30d3ddd749",
+  "originalSourceReportDigest": "3d96307a72968759b64071f8df41688776f6b31a4ee0fc19145bdb01bbd72121",
   "inputSnapshotDigests": {
-    "candidate": "4c2520465d30cea225f0c25cbeaffc64096120e38dbe208668890185dba388ac",
+    "candidate": "afb175c08d4d22b57a2dca69171d2305188d306bab74b4118decb8803a27c02a",
     "previous": "650c120f37a27df74ffa5fdc7efee61a5141a375a1b1dba03a5cdc612dfc65bb",
-    "candidateProvenance": "4d0da82ca15f95628f980b11d66df0b7482fb19c222894accb9bce4b74485e03",
+    "candidateProvenance": "159b202527f6a288ee02fecab9fcb2c80a299ed07df870fdef8f7a275c34e91f",
     "previousProvenance": "105675e211b9df060e4cb00f41cacd327ec93c4e2af7ca017e246381afc33304"
   },
   "trustedPolicyUpgrades": [],

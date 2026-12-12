@@ -6735,6 +6735,23 @@
     "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/5a286a8f8f569a5a2a5aaf522eaa9575c329f157/RaghavAnimeKitsu.cs3"
   },
   {
+    "plugin": "RandomEpisode",
+    "originalName": "RandomEpisode",
+    "publishedName": "[Tools] RandomEpisode",
+    "category": "Tools",
+    "maintainer": "Adam Knight (Maintainer)",
+    "selectedVersion": 1,
+    "sourceId": "ahandro1-random-episode-reviewed",
+    "sourceName": "RandomEpisode (reviewed publisher pin)",
+    "sourceRepository": "https://github.com/ahandro1/cloudstream-random-episode-plugin",
+    "sourceIndex": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/master/random_episode_verified_plugins.json",
+    "originalAuthors": [
+      "ahandro1"
+    ],
+    "originalRepositoryUrl": "https://github.com/ahandro1/cloudstream-random-episode-plugin",
+    "packageUrl": "https://raw.githubusercontent.com/ahandro1/cloudstream-random-episode-plugin/c67da8e932f6782b75d289e81ac194a1c4bd01e4/RandomEpisode.cs3"
+  },
+  {
     "plugin": "RareAnimesIndia",
     "originalName": "RareAnimesIndia",
     "publishedName": "[Indian] RareAnimesIndia",

@@ -11,8 +11,8 @@
   <a href="https://github.com/admknight/CloudstreamExtensions/actions/workflows/health.yml">
     <img src="https://github.com/admknight/CloudstreamExtensions/actions/workflows/health.yml/badge.svg?branch=master" alt="Custom Provider Health">
   </a>
-  <img src="https://img.shields.io/badge/plugins-542-2ea44f?style=flat-square" alt="542 plugins">
-  <img src="https://img.shields.io/badge/sources-36-blue?style=flat-square" alt="36 active sources">
+  <img src="https://img.shields.io/badge/plugins-543-2ea44f?style=flat-square" alt="543 plugins">
+  <img src="https://img.shields.io/badge/sources-37-blue?style=flat-square" alt="37 active sources">
   <img src="https://img.shields.io/badge/package%20failures-0-brightgreen?style=flat-square" alt="0 package failures">
   <a href="https://github.com/admknight/CloudstreamExtensions/stargazers">
     <img src="https://img.shields.io/github/stars/admknight/CloudstreamExtensions?style=flat-square" alt="GitHub stars">
@@ -78,16 +78,16 @@ This shortcode and manifest load the **entire published catalog**, not a persona
 
 ## 📊 Current dashboard
 
-Last successful refresh: **2026-12-12 14:45:37 UTC**
+Last successful refresh: **2026-12-12 23:49:49 UTC**
 
 | Available | Package failures | Active sources | Failed sources | Added | Updated | Removed |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 542 | 0 | 36 | 0 | 0 | 0 | 0 |
+| 543 | 0 | 37 | 0 | 1 | 0 | 0 |
 
 ## Integrity status — separate from package reachability
 
-- **620 candidate packages** inspected for declared length and SHA-256 when present.
-- **119 candidates** accepted under the published trust rules.
+- **622 candidate packages** inspected for declared length and SHA-256 when present.
+- **120 candidates** accepted under the published trust rules.
 - **11 existing plugin entries** retained with old metadata because newer upstream candidates were rejected.
 - **412 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
 - **0 unchanged legacy entries** have size-only checks without an authenticated SHA-256.
@@ -106,7 +106,7 @@ Plugins are grouped with a display-name prefix in CloudStream. The prefix change
 | 🌏 **Asian** | `[Asian]` | 50 |
 | 📡 **Live** | `[Live]` | 46 |
 | 🏟️ **Sports** | `[Sports]` | 2 |
-| 🛠️ **Tools** | `[Tools]` | 12 |
+| 🛠️ **Tools** | `[Tools]` | 13 |
 | 🔞 **Adult** | `[Adult]` | 74 |
 | 📦 **Other** | `[Other]` | 42 |
 
@@ -122,7 +122,7 @@ Plugins are grouped with a display-name prefix in CloudStream. The prefix change
 | [ReCloudStream Official Extensions](https://github.com/recloudstream/extensions) | ✅ OK | 5 | 5 | 0 | 0 |
 | [Redowan CloudStream](https://github.com/redowan99/Redowan-CloudStream) | ✅ OK | 14 | 14 | 0 | 3 |
 | [Vietnamese CloudStream Index](https://github.com/t23-02/cloudstream) | ✅ OK | 16 | 0 | 0 | 14 |
-| [Nonton Indo](https://github.com/ExtremeBoyGG/nonton-indo) | ✅ OK | 26 | 15 | 0 | 3 |
+| [Nonton Indo](https://github.com/ExtremeBoyGG/nonton-indo) | ✅ OK | 28 | 15 | 0 | 4 |
 | [Re-3arabi](https://github.com/Abodabodd/re-3arabi) | ✅ OK | 46 | 37 | 0 | 3 |
 | [TheAlyss Repo](https://github.com/TheAlyss/cloudstream-AlyssRepo) | ✅ OK | 3 | 2 | 0 | 1 |
 | [CakesTwix UK/UA](https://github.com/CakesTwix/cloudstream-extensions-uk) | ✅ OK | 22 | 21 | 0 | 0 |
@@ -150,6 +150,7 @@ Plugins are grouped with a display-name prefix in CloudStream. The prefix change
 | [Tearrs Vietnamese Extension](https://gitlab.com/tearrs/cloudstream-vietnamese) | ✅ OK | 7 | 1 | 0 | 6 |
 | [aslafy-z Stable Replay (Beta)](https://github.com/aslafy-z/cloudstream-plugins) | ✅ OK | 8 | 4 | 0 | 0 |
 | [Bnyro German Providers (reviewed pins)](https://github.com/Bnyro/GermanProviders) | ✅ OK | 3 | 3 | 0 | 0 |
+| [RandomEpisode (reviewed publisher pin)](https://github.com/ahandro1/cloudstream-random-episode-plugin) | ✅ OK | 1 | 1 | 0 | 0 |
 
 ### Package failures
 
@@ -161,7 +162,7 @@ A package is considered reachable when its published .cs3 URL responds successfu
 
 ## 📦 Plugins by section
 
-**542 plugins are currently published and package-reachable.**
+**543 plugins are currently published and package-reachable.**
 
 ### 🎬 Movies — 136 plugins
 
@@ -626,7 +627,7 @@ CloudStream display prefix: `[Sports]`
 | 1 | **FootReplays** | 6 | en | Others | Redowan CloudStream | Unchanged |
 | 2 | **FullReplays** | 6 | en | Others | Redowan CloudStream | Deferred: previous metadata, unverified upstream bytes |
 
-### 🛠️ Tools — 12 plugins
+### 🛠️ Tools — 13 plugins
 
 CloudStream display prefix: `[Tools]`
 
@@ -634,16 +635,17 @@ CloudStream display prefix: `[Tools]`
 | ---: | --- | ---: | --- | --- | --- | --- |
 | 1 | **Jellyfin** | 7 | en | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Unchanged |
 | 2 | **M3UPlaylistPlayerProvider** | 22 | en | Live | CNC Repo (All Language) | Unchanged |
-| 3 | **SectionOrganizer** | 4 |  | All | DieGon Repository | Unchanged |
-| 4 | **Stremio** | 14 | it | TvSeries, Movie | DieGon Repository | Unchanged |
-| 5 | **StremioAddon** | 16 | en | TvSeries, Movie, Torrent | Phisher Repo | Unchanged |
-| 6 | **StremioProvider** | 7 |  | TvSeries, Anime, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 7 | **StremioX** | 27 | en | TvSeries, Movie | Phisher Repo | Unchanged |
-| 8 | **SubscriptionManager** | 18 |  | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
-| 9 | **SyncPlugin** | 5 | uk | Others | CakesTwix UK/UA | Unchanged |
-| 10 | **SyncStream** | 11 |  | Others | DieGon Repository | Unchanged |
-| 11 | **Torrentio** | 9 | it | Movie, TvSeries, Torrent, Documentary | DieGon Repository | Unchanged |
-| 12 | **WatchParty** | 5 |  | Others | DieGon Repository | Unchanged |
+| 3 | **RandomEpisode** | 1 | en | Others | RandomEpisode (reviewed publisher pin) | New (verified by candidate policy) |
+| 4 | **SectionOrganizer** | 4 |  | All | DieGon Repository | Unchanged |
+| 5 | **Stremio** | 14 | it | TvSeries, Movie | DieGon Repository | Unchanged |
+| 6 | **StremioAddon** | 16 | en | TvSeries, Movie, Torrent | Phisher Repo | Unchanged |
+| 7 | **StremioProvider** | 7 |  | TvSeries, Anime, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
+| 8 | **StremioX** | 27 | en | TvSeries, Movie | Phisher Repo | Unchanged |
+| 9 | **SubscriptionManager** | 18 |  | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
+| 10 | **SyncPlugin** | 5 | uk | Others | CakesTwix UK/UA | Unchanged |
+| 11 | **SyncStream** | 11 |  | Others | DieGon Repository | Unchanged |
+| 12 | **Torrentio** | 9 | it | Movie, TvSeries, Torrent, Documentary | DieGon Repository | Unchanged |
+| 13 | **WatchParty** | 5 |  | Others | DieGon Repository | Unchanged |
 
 ### 🔞 Adult — 74 plugins
 
@@ -887,6 +889,7 @@ When the same plugin is published by more than one source, the highest version i
 | NetflixMirror | MegaRepo Verified Immutable Recovery v32 | Turkish Providers Repository \| @KekikAkademi v32 (lower source priority) |
 | NetflixMirrorProvider | MegaRepo Verified Immutable Recovery v44 | StreamPlay Recovery Builds v44 (lower source priority) |
 | NetMovie | MegaRepo Verified Immutable Recovery v1 | Desi Extensions v1 (lower source priority) |
+| Ngefilm | MegaRepo Verified Immutable Recovery v1 | Nonton Indo v1 (lower source priority) |
 | Ngefilm | MegaRepo Verified Immutable Recovery v1 | CloudX-V2 v1 (lower source priority) |
 | Nomat | MegaRepo Verified Immutable Recovery v1 | CloudX-V2 v1 (lower source priority) |
 | OHiTVProvider | MegaRepo Verified Immutable Recovery v2 | Vietnamese CloudStream Index v2 (lower source priority) |
