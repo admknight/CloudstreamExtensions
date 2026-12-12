@@ -11,7 +11,7 @@
   <a href="https://github.com/admknight/CloudstreamExtensions/actions/workflows/health.yml">
     <img src="https://github.com/admknight/CloudstreamExtensions/actions/workflows/health.yml/badge.svg?branch=master" alt="Custom Provider Health">
   </a>
-  <img src="https://img.shields.io/badge/plugins-544-2ea44f?style=flat-square" alt="544 plugins">
+  <img src="https://img.shields.io/badge/plugins-535-2ea44f?style=flat-square" alt="535 plugins">
   <img src="https://img.shields.io/badge/sources-34-blue?style=flat-square" alt="34 active sources">
   <img src="https://img.shields.io/badge/package%20failures-0-brightgreen?style=flat-square" alt="0 package failures">
   <a href="https://github.com/admknight/CloudstreamExtensions/stargazers">
@@ -78,18 +78,18 @@ This shortcode and manifest load the **entire published catalog**, not a persona
 
 ## 📊 Current dashboard
 
-Last successful refresh: **2026-12-12 12:23:21 UTC**
+Last successful refresh: **2026-12-12 12:27:56 UTC**
 
 | Available | Package failures | Active sources | Failed sources | Added | Updated | Removed |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 544 | 0 | 34 | 0 | 0 | 60 | 0 |
+| 535 | 0 | 34 | 0 | 0 | 0 | 0 |
 
 ## Integrity status — separate from package reachability
 
 - **613 candidate packages** inspected for declared length and SHA-256 when present.
-- **172 candidates** accepted under the published trust rules.
-- **20 existing plugin entries** retained with old metadata because newer upstream candidates were rejected.
-- **352 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
+- **112 candidates** accepted under the published trust rules.
+- **11 existing plugin entries** retained with old metadata because newer upstream candidates were rejected.
+- **412 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
 - **0 unchanged legacy entries** have size-only checks without an authenticated SHA-256.
 
 Unverified deferred plugin URLs are still mutable upstream links. Keeping an old manifest entry does **not** freeze the bytes it serves, and does not approve a changed binary. Unresolved incidents remain open for upstream correction and independent release verification.
@@ -99,12 +99,12 @@ Plugins are grouped with a display-name prefix in CloudStream. The prefix change
 
 | Section | CloudStream prefix | Plugins |
 | --- | --- | ---: |
-| 🎬 **Movies** | `[Movies]` | 133 |
-| 🎌 **Anime** | `[Anime]` | 66 |
-| 🇮🇳 **Indian** | `[Indian]` | 83 |
+| 🎬 **Movies** | `[Movies]` | 132 |
+| 🎌 **Anime** | `[Anime]` | 64 |
+| 🇮🇳 **Indian** | `[Indian]` | 80 |
 | 🌙 **Arabic** | `[Arabic]` | 36 |
 | 🌏 **Asian** | `[Asian]` | 50 |
-| 📡 **Live** | `[Live]` | 47 |
+| 📡 **Live** | `[Live]` | 44 |
 | 🏟️ **Sports** | `[Sports]` | 2 |
 | 🛠️ **Tools** | `[Tools]` | 12 |
 | 🔞 **Adult** | `[Adult]` | 74 |
@@ -115,23 +115,23 @@ Plugins are grouped with a display-name prefix in CloudStream. The prefix change
 | Source | Index | Raw | Published | Package failed | Duplicate-skipped |
 | --- | --- | ---: | ---: | ---: | ---: |
 | [MegaRepo Verified Immutable Recovery](https://github.com/admknight/CloudstreamExtensions) | ✅ OK | 116 | 116 | 0 | 5 |
-| [Phisher Repo](https://github.com/phisher98/cloudstream-extensions-phisher) | ✅ OK | 93 | 81 | 0 | 7 |
+| [Phisher Repo](https://github.com/phisher98/cloudstream-extensions-phisher) | ✅ OK | 93 | 79 | 0 | 7 |
 | [Cinephile](https://github.com/rockhero1234/cinephile) | ✅ OK | 5 | 0 | 0 | 3 |
 | [CSX](https://github.com/SaurabhKaperwan/CSX) | ✅ OK | 5 | 5 | 0 | 3 |
 | [NetMirror Extension](https://github.com/Sushan64/NetMirror-Extension) | ✅ OK | 1 | 1 | 0 | 0 |
 | [ReCloudStream Official Extensions](https://github.com/recloudstream/extensions) | ✅ OK | 5 | 5 | 0 | 0 |
-| [Redowan CloudStream](https://github.com/redowan99/Redowan-CloudStream) | ✅ OK | 14 | 16 | 0 | 3 |
+| [Redowan CloudStream](https://github.com/redowan99/Redowan-CloudStream) | ✅ OK | 14 | 14 | 0 | 3 |
 | [Vietnamese CloudStream Index](https://github.com/t23-02/cloudstream) | ✅ OK | 16 | 0 | 0 | 14 |
 | [Nonton Indo](https://github.com/ExtremeBoyGG/nonton-indo) | ✅ OK | 26 | 15 | 0 | 3 |
 | [Re-3arabi](https://github.com/Abodabodd/re-3arabi) | ✅ OK | 46 | 37 | 0 | 3 |
 | [TheAlyss Repo](https://github.com/TheAlyss/cloudstream-AlyssRepo) | ✅ OK | 3 | 2 | 0 | 1 |
 | [CakesTwix UK/UA](https://github.com/CakesTwix/cloudstream-extensions-uk) | ✅ OK | 22 | 21 | 0 | 0 |
 | [CloudX-V2](https://github.com/Asm0d3usX/CloudX-V2) | ✅ OK | 18 | 0 | 0 | 18 |
-| [Storm-ext Fork by redblacker8](https://github.com/redblacker8/storm-ext) | ✅ OK | 39 | 36 | 0 | 0 |
-| [Desi Extensions](https://github.com/Faisal0786/Desi) | ✅ OK | 35 | 11 | 0 | 8 |
+| [Storm-ext Fork by redblacker8](https://github.com/redblacker8/storm-ext) | ✅ OK | 39 | 34 | 0 | 0 |
+| [Desi Extensions](https://github.com/Faisal0786/Desi) | ✅ OK | 35 | 10 | 0 | 8 |
 | [FLUMMOX Repo](https://github.com/FlummoxGamer/FLUMMOX-Repo) | ✅ OK | 2 | 2 | 0 | 0 |
 | [Ayu CloudStream Games](https://github.com/errorcode26/Ayu-CloudStream-Games) | ✅ OK | 21 | 0 | 0 | 21 |
-| [raghav repo](https://github.com/KSHITIJ8473/raghav) | ✅ OK | 38 | 28 | 0 | 3 |
+| [raghav repo](https://github.com/KSHITIJ8473/raghav) | ✅ OK | 38 | 26 | 0 | 3 |
 | [DieGon Repository](https://github.com/DieGon7771/ItaliaInStreaming) | ✅ OK | 25 | 17 | 0 | 2 |
 | [Reflex Repo](https://github.com/Reflex755/ReflexRepo) | ✅ OK | 2 | 2 | 0 | 0 |
 | [cs-karma](https://github.com/Kraptor123/cs-Karma) | ✅ OK | 34 | 30 | 0 | 2 |
@@ -159,9 +159,9 @@ A package is considered reachable when its published .cs3 URL responds successfu
 
 ## 📦 Plugins by section
 
-**544 plugins are currently published and package-reachable.**
+**535 plugins are currently published and package-reachable.**
 
-### 🎬 Movies — 133 plugins
+### 🎬 Movies — 132 plugins
 
 CloudStream display prefix: `[Movies]`
 
@@ -176,10 +176,10 @@ CloudStream display prefix: `[Movies]`
 | 7 | **BingeCloud** | 218 | en | Movies, TV Series, Anime | FLUMMOX Repo | Unchanged |
 | 8 | **BingedReview** | 3 |  | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 9 | **BluPhimProvider** | 16 |  | TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 10 | **CatalogoGeneral** | 3 | mx | Movie, TvSeries | Storm-ext Fork by redblacker8 | Updated (verified by candidate policy) |
-| 11 | **CatalogoHboMax** | 3 | mx | Movie, TvSeries | Storm-ext Fork by redblacker8 | Updated (verified by candidate policy) |
-| 12 | **CatalogoInfantil** | 8 | mx | Movie, TvSeries | Storm-ext Fork by redblacker8 | Updated (verified by candidate policy) |
-| 13 | **CatalogoNetflix** | 7 | mx | Movie, TvSeries | Storm-ext Fork by redblacker8 | Updated (verified by candidate policy) |
+| 10 | **CatalogoGeneral** | 3 | mx | Movie, TvSeries | Storm-ext Fork by redblacker8 | Unchanged |
+| 11 | **CatalogoHboMax** | 3 | mx | Movie, TvSeries | Storm-ext Fork by redblacker8 | Unchanged |
+| 12 | **CatalogoInfantil** | 8 | mx | Movie, TvSeries | Storm-ext Fork by redblacker8 | Unchanged |
+| 13 | **CatalogoNetflix** | 7 | mx | Movie, TvSeries | Storm-ext Fork by redblacker8 | Unchanged |
 | 14 | **CB01** | 26 | it | Movie, TvSeries, Cartoon | DieGon Repository | Unchanged |
 | 15 | **CikavaIdeyaProvider** | 5 | uk | Cartoon, TvSeries, Movie | CakesTwix UK/UA | Unchanged |
 | 16 | **CinecalidadProvider** | 8 | mx | TvSeries, Movie | Storm-ext Fork by redblacker8 | Unchanged |
@@ -187,7 +187,7 @@ CloudStream display prefix: `[Movies]`
 | 18 | **Cinemacity** | 27 | en | Movie, TvSeries | Phisher Repo | Unchanged |
 | 19 | **CineStream** | 487 | en | TvSeries, Movie, AsianDrama, Anime, Torrent | CSX | Unchanged |
 | 20 | **CizgiMax** | 8 | tr | Cartoon | MegaRepo Verified Immutable Recovery | Unchanged |
-| 21 | **CoaninetProvider** | 3 | uk | TvSeries | CakesTwix UK/UA | Updated (verified by candidate policy) |
+| 21 | **CoaninetProvider** | 3 | uk | TvSeries | CakesTwix UK/UA | Unchanged |
 | 22 | **Coflix** | 19 | fr | Movie, TvSeries | Phisher Repo | Unchanged |
 | 23 | **CorsaroNero** | 4 | it | Movie, Torrent | doGior's Had Enough | Unchanged |
 | 24 | **CuevanaProvider** | 15 | mx | TvSeries, Movie | Storm-ext Fork by redblacker8 | Unchanged |
@@ -200,7 +200,7 @@ CloudStream display prefix: `[Movies]`
 | 31 | **DiziYou** | 23 | tr | TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 32 | **DocumaniaTVProvider** | 2 | es | Documentary, Movie | Storm-ext Fork by redblacker8 | Unchanged |
 | 33 | **DocumentaryArea** | 2 | en | Documentary | cs-karma | Unchanged |
-| 34 | **DoramyWorldProvider** | 4 | uk | AsianDrama, Movie | CakesTwix UK/UA | Updated (verified by candidate policy) |
+| 34 | **DoramyWorldProvider** | 4 | uk | AsianDrama, Movie | CakesTwix UK/UA | Unchanged |
 | 35 | **DramaDrip** | 3 | en | Movie, TvSeries, AsianDrama | MegaRepo Verified Immutable Recovery | Unchanged |
 | 36 | **DramaFull** | 1 | en | AsianDrama, TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 37 | **EneyidaProvider** | 20 | uk | Anime, TvSeries, Movie | CakesTwix UK/UA | Unchanged |
@@ -208,100 +208,99 @@ CloudStream display prefix: `[Movies]`
 | 39 | **FilmBip** | 11 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 40 | **FilmMakinesi** | 40 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 41 | **FilmModu** | 15 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 42 | **Flixlatam** | 11 | mx | Movie | cs-karma | Updated (verified by candidate policy) |
+| 42 | **Flixlatam** | 11 | mx | Movie | cs-karma | Unchanged |
 | 43 | **FourKHDHub** | 41 | en | Movie, TvSeries | Phisher Repo | Unchanged |
 | 44 | **FshareProvider** | 35 |  | Anime, TvSeries, Movie | Tearrs Vietnamese Extension | Unchanged |
 | 45 | **FullHDFilm** | 35 | tr | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 46 | **FullHDFilmizlesene** | 27 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 47 | **FullyMaza** | 7 | en | Movie, TvSeries, AnimeMovie, Cartoon | Redowan CloudStream | Deferred: previous metadata, unverified upstream bytes |
-| 48 | **Gnulahd** | 13 | mx | Movie, Anime, TvSeries | cs-karma | Updated (verified by candidate policy) |
-| 49 | **Goojara** | 5 | en | Movie, TvSeries | Phisher Repo | Unchanged |
-| 50 | **GuardaPlay** | 1 | it | Movie, Cartoon, Documentary | DieGon Repository | Unchanged |
-| 51 | **GuardaSerie** | 7 | it | TvSeries, Cartoon | DieGon Repository | Unchanged |
-| 52 | **GuardaSerieProvider** | 1 | it | TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
-| 53 | **HDFilmCehennemi** | 23 | tr | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
-| 54 | **HDFullProvider** | 5 | es | Movie, TvSeries | Storm-ext Fork by redblacker8 | Unchanged |
-| 55 | **HDrezkaProvider** | 39 | ru | AsianDrama, Anime, TvSeries, Movie | CNC Repo (All Language) | Unchanged |
-| 56 | **IlCorsaroViola** | 1 | it | Movie, TvSeries, Torrent, Documentary | doGior's Had Enough | Unchanged |
-| 57 | **Iwatchtheoffice** | 3 | en | Movie | cs-karma | Unchanged |
-| 58 | **JetFilmizle** | 41 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 59 | **JustPlay** | 12 | en | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
-| 60 | **Kdesa** | 12 | en | Movie, TvSeries, Anime | raghav repo | Unchanged |
-| 61 | **KinostrainProvider** | 3 | uk | TvSeries, Cartoon, Movie, Anime | CakesTwix UK/UA | Updated (verified by candidate policy) |
-| 62 | **KinoTronProvider** | 20 | uk | Cartoon, TvSeries, Movie, Anime | CakesTwix UK/UA | Updated (verified by candidate policy) |
-| 63 | **KinoVezhaProvider** | 14 | uk | Cartoon, TvSeries, Movie | CakesTwix UK/UA | Unchanged |
-| 64 | **KisskhProvider** | 22 | en | AsianDrama, TvSeries, Anime, Movie | Phisher Repo | Unchanged |
-| 65 | **KKPhimProvider** | 10 |  | Anime, TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 66 | **KlonTVProvider** | 25 | uk | Anime, TvSeries, Cartoon, Movie | CakesTwix UK/UA | Unchanged |
-| 67 | **KultFilmler** | 14 | tr | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
-| 68 | **LACartoonsProvider** | 6 | es | Cartoons, TvSeries | Storm-ext Fork by redblacker8 | Unchanged |
-| 69 | **LaMovieProvider** | 2 | mx | TvSeries, Movie, Anime | Storm-ext Fork by redblacker8 | Unchanged |
-| 70 | **Latanime** | 9 | mx | Movie | cs-karma | Unchanged |
-| 71 | **LibraryOfLadev** | 3 | en | Movie | Reflex Repo | Unchanged |
-| 72 | **Moviesmod** | 33 |  | TvSeries, Movie, AsianDrama, Anime | CSX | Unchanged |
-| 73 | **MoviPK** | 4 | en | Movie, TvSeries | Redowan CloudStream | Unchanged |
-| 74 | **Movix** | 34 | fr | Movie, TvSeries, Anime | cs-karma | Updated (verified by candidate policy) |
-| 75 | **Multimovies** | 15 | en | Movie, TvSeries, Anime | raghav repo | Unchanged |
-| 76 | **Netcinez** | 5 | pt-br | Movie, TvSeries | Phisher Repo | Unchanged |
-| 77 | **NetflixMirrorProvider** | 44 |  | Movie, TvSeries, AsianDrama, Anime | MegaRepo Verified Immutable Recovery | Unchanged |
-| 78 | **NetNaija** | 23 | en | Movie, TvSeries, Anime, AnimeMovie, OVA | raghav repo | Updated (verified by candidate policy) |
-| 79 | **ObejrzyjTo** | 3 | pl | Movie, TvSeries | Phisher Repo | Unchanged |
-| 80 | **OHiTVProvider** | 2 |  | TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 81 | **OK** | 9 | ru | Movie, TvSeries | cs-karma | Unchanged |
-| 82 | **OneTouchTV** | 5 | en | AsianDrama, TvSeries | Phisher Repo | Unchanged |
-| 83 | **OnlineSerieTV** | 5 | it | Movie, TvSeries, Cartoon, Anime, Documentary | DieGon Repository | Unchanged |
-| 84 | **OPhimProvider** | 10 |  | Anime, TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 85 | **PeliculasFlixProvider** | 3 | es | Movie | Storm-ext Fork by redblacker8 | Unchanged |
-| 86 | **PelispediaProvider** | 7 | mx | TvSeries, Movie | Storm-ext Fork by redblacker8 | Unchanged |
-| 87 | **Pelisplus4KProvider** | 13 | mx | Movie, TvSeries, AsianDrama, Anime | Storm-ext Fork by redblacker8 | Unchanged |
-| 88 | **PelisplusHDProvider** | 14 | mx | TvSeries, Movie | Storm-ext Fork by redblacker8 | Unchanged |
-| 89 | **PhimLongTiengProvider** | 12 |  | TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 90 | **PhimMoiProvider** | 9 |  | TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 91 | **PhimTuoiThoProvider** | 5 |  | Anime, TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 92 | **RareFilmm** | 15 | en | Movie | CloudStreamHub Recovery Builds | Unchanged |
-| 93 | **Rowdy** | 21 | en | Movie, TvSeries, Anime | MegaRepo Verified Immutable Recovery | Unchanged |
-| 94 | **SerialnoProvider** | 13 | uk | Cartoon, TvSeries | CakesTwix UK/UA | Unchanged |
-| 95 | **SeriesflixProvider** | 4 | es | TvSeries, Movie | Storm-ext Fork by redblacker8 | Unchanged |
-| 96 | **SeriesMetroProvider** | 4 | mx | TvSeries, Movie | Storm-ext Fork by redblacker8 | Unchanged |
-| 97 | **SetFilmIzle** | 24 | tr | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
-| 98 | **SezonlukDizi** | 6 | tr | TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
-| 99 | **ShowBox** | 10 | en | AsianDrama, Anime, TvSeries, Movie | Phisher Repo | Unchanged |
-| 100 | **SimklProvider** | 2 | en | AnimeMovie, Anime, OVA, TvSeries, Movie, Documentary, Cartoon | doGior's Had Enough | Unchanged |
-| 101 | **SimpsonsUATvProvider** | 10 | uk | Cartoon, TvSeries | CakesTwix UK/UA | Updated (verified by candidate policy) |
-| 102 | **SinemaCX** | 18 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 103 | **SkymoviesHD** | 1 | en | Movie, TvSeries, NSFW | MegaRepo Verified Immutable Recovery | Unchanged |
-| 104 | **SoloLatinoProvider** | 12 | mx | Movie, TvSeries, Anime, Cartoon | Storm-ext Fork by redblacker8 | Unchanged |
-| 105 | **StreamingCommunity** | 54 | it | TvSeries, Movie, Documentary, Cartoon | DieGon Repository | Unchanged |
-| 106 | **StreamPlay** | 687 | en | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Unchanged |
-| 107 | **Supercartoons** | 2 | en | Cartoon | cs-karma | Unchanged |
-| 108 | **SuperFilmGeldi** | 22 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 109 | **SuperStream** | 38 | en | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Unchanged |
-| 110 | **TheMoviesFlix** | 28 | en | Movie, TvSeries | raghav repo | Unchanged |
-| 111 | **TLCtr** | 19 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 112 | **Topstreamfilm** | 9 | de | Movie, TvSeries | Phisher Repo | Unchanged |
-| 113 | **TorraStream** | 97 | en | Movie, Torrent, AsianDrama, TvSeries, Anime | Phisher Repo | Unchanged |
-| 114 | **TorrentsV1** | 22 | en | Anime, AnimeMovie, OVA, Movie, TvSeries, Torrent | MegaRepo Verified Immutable Recovery | Unchanged |
-| 115 | **TRasyalog** | 52 | tr | TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
-| 116 | **TvPhimProvider** | 11 |  | Anime, TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 117 | **UAFlixProvider** | 27 | uk | Anime, Cartoon, Movie, TvSeries | CakesTwix UK/UA | Updated (verified by candidate policy) |
-| 118 | **UakinoProvider** | 39 | uk | Anime, TvSeries, Movie, AsianDrama | CakesTwix UK/UA | Updated (verified by candidate policy) |
-| 119 | **UASerialsProProvider** | 37 | uk | Anime, Cartoon, Movie, TvSeries | CakesTwix UK/UA | Updated (verified by candidate policy) |
-| 120 | **UFDubProvider** | 15 | uk | Anime, AnimeMovie, AsianDrama, Cartoon, TvSeries, Movie | CakesTwix UK/UA | Updated (verified by candidate policy) |
-| 121 | **UgurFilm** | 13 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 122 | **UHDmoviesProvider** | 41 | en | Movie, TvSeries | Phisher Repo | Unchanged |
-| 123 | **VipPhimProvider** | 9 |  | TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 124 | **ViStreamProvider** | 35 |  | TvSeries, Anime, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 125 | **Watch2Movies** | 5 | en | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 126 | **Watch32** | 37 | en | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
-| 127 | **WatchDrama** | 1 | en | TvSeries, Anime, Movie | Desi Extensions | Unchanged |
-| 128 | **Wcoflix** | 10 | en | Anime, Cartoon | cs-karma | Unchanged |
-| 129 | **WebteIzle** | 15 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 130 | **XDMovies** | 26 | en | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Unchanged |
-| 131 | **Yablom** | 7 | fr | Movie, TvSeries, Documentary | cs-karma | Updated (verified by candidate policy) |
-| 132 | **YoTurkish** | 5 | en | TvSeries | cs-karma | Unchanged |
-| 133 | **YTS** | 11 | en | Movie, Torrent | Phisher Repo | Unchanged |
+| 47 | **Gnulahd** | 13 | mx | Movie, Anime, TvSeries | cs-karma | Unchanged |
+| 48 | **Goojara** | 5 | en | Movie, TvSeries | Phisher Repo | Unchanged |
+| 49 | **GuardaPlay** | 1 | it | Movie, Cartoon, Documentary | DieGon Repository | Unchanged |
+| 50 | **GuardaSerie** | 7 | it | TvSeries, Cartoon | DieGon Repository | Unchanged |
+| 51 | **GuardaSerieProvider** | 1 | it | TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
+| 52 | **HDFilmCehennemi** | 23 | tr | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
+| 53 | **HDFullProvider** | 5 | es | Movie, TvSeries | Storm-ext Fork by redblacker8 | Unchanged |
+| 54 | **HDrezkaProvider** | 39 | ru | AsianDrama, Anime, TvSeries, Movie | CNC Repo (All Language) | Unchanged |
+| 55 | **IlCorsaroViola** | 1 | it | Movie, TvSeries, Torrent, Documentary | doGior's Had Enough | Unchanged |
+| 56 | **Iwatchtheoffice** | 3 | en | Movie | cs-karma | Unchanged |
+| 57 | **JetFilmizle** | 41 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
+| 58 | **JustPlay** | 12 | en | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
+| 59 | **Kdesa** | 12 | en | Movie, TvSeries, Anime | raghav repo | Unchanged |
+| 60 | **KinostrainProvider** | 3 | uk | TvSeries, Cartoon, Movie, Anime | CakesTwix UK/UA | Unchanged |
+| 61 | **KinoTronProvider** | 20 | uk | Cartoon, TvSeries, Movie, Anime | CakesTwix UK/UA | Unchanged |
+| 62 | **KinoVezhaProvider** | 14 | uk | Cartoon, TvSeries, Movie | CakesTwix UK/UA | Unchanged |
+| 63 | **KisskhProvider** | 22 | en | AsianDrama, TvSeries, Anime, Movie | Phisher Repo | Unchanged |
+| 64 | **KKPhimProvider** | 10 |  | Anime, TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
+| 65 | **KlonTVProvider** | 25 | uk | Anime, TvSeries, Cartoon, Movie | CakesTwix UK/UA | Unchanged |
+| 66 | **KultFilmler** | 14 | tr | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
+| 67 | **LACartoonsProvider** | 6 | es | Cartoons, TvSeries | Storm-ext Fork by redblacker8 | Unchanged |
+| 68 | **LaMovieProvider** | 2 | mx | TvSeries, Movie, Anime | Storm-ext Fork by redblacker8 | Unchanged |
+| 69 | **Latanime** | 9 | mx | Movie | cs-karma | Unchanged |
+| 70 | **LibraryOfLadev** | 3 | en | Movie | Reflex Repo | Unchanged |
+| 71 | **Moviesmod** | 33 |  | TvSeries, Movie, AsianDrama, Anime | CSX | Unchanged |
+| 72 | **MoviPK** | 4 | en | Movie, TvSeries | Redowan CloudStream | Unchanged |
+| 73 | **Movix** | 34 | fr | Movie, TvSeries, Anime | cs-karma | Unchanged |
+| 74 | **Multimovies** | 15 | en | Movie, TvSeries, Anime | raghav repo | Unchanged |
+| 75 | **Netcinez** | 5 | pt-br | Movie, TvSeries | Phisher Repo | Unchanged |
+| 76 | **NetflixMirrorProvider** | 44 |  | Movie, TvSeries, AsianDrama, Anime | MegaRepo Verified Immutable Recovery | Unchanged |
+| 77 | **NetNaija** | 23 | en | Movie, TvSeries, Anime, AnimeMovie, OVA | raghav repo | Unchanged |
+| 78 | **ObejrzyjTo** | 3 | pl | Movie, TvSeries | Phisher Repo | Unchanged |
+| 79 | **OHiTVProvider** | 2 |  | TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
+| 80 | **OK** | 9 | ru | Movie, TvSeries | cs-karma | Unchanged |
+| 81 | **OneTouchTV** | 5 | en | AsianDrama, TvSeries | Phisher Repo | Unchanged |
+| 82 | **OnlineSerieTV** | 5 | it | Movie, TvSeries, Cartoon, Anime, Documentary | DieGon Repository | Unchanged |
+| 83 | **OPhimProvider** | 10 |  | Anime, TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
+| 84 | **PeliculasFlixProvider** | 3 | es | Movie | Storm-ext Fork by redblacker8 | Unchanged |
+| 85 | **PelispediaProvider** | 7 | mx | TvSeries, Movie | Storm-ext Fork by redblacker8 | Unchanged |
+| 86 | **Pelisplus4KProvider** | 13 | mx | Movie, TvSeries, AsianDrama, Anime | Storm-ext Fork by redblacker8 | Unchanged |
+| 87 | **PelisplusHDProvider** | 14 | mx | TvSeries, Movie | Storm-ext Fork by redblacker8 | Unchanged |
+| 88 | **PhimLongTiengProvider** | 12 |  | TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
+| 89 | **PhimMoiProvider** | 9 |  | TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
+| 90 | **PhimTuoiThoProvider** | 5 |  | Anime, TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
+| 91 | **RareFilmm** | 15 | en | Movie | CloudStreamHub Recovery Builds | Unchanged |
+| 92 | **Rowdy** | 21 | en | Movie, TvSeries, Anime | MegaRepo Verified Immutable Recovery | Unchanged |
+| 93 | **SerialnoProvider** | 13 | uk | Cartoon, TvSeries | CakesTwix UK/UA | Unchanged |
+| 94 | **SeriesflixProvider** | 4 | es | TvSeries, Movie | Storm-ext Fork by redblacker8 | Unchanged |
+| 95 | **SeriesMetroProvider** | 4 | mx | TvSeries, Movie | Storm-ext Fork by redblacker8 | Unchanged |
+| 96 | **SetFilmIzle** | 24 | tr | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
+| 97 | **SezonlukDizi** | 6 | tr | TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
+| 98 | **ShowBox** | 10 | en | AsianDrama, Anime, TvSeries, Movie | Phisher Repo | Unchanged |
+| 99 | **SimklProvider** | 2 | en | AnimeMovie, Anime, OVA, TvSeries, Movie, Documentary, Cartoon | doGior's Had Enough | Unchanged |
+| 100 | **SimpsonsUATvProvider** | 10 | uk | Cartoon, TvSeries | CakesTwix UK/UA | Unchanged |
+| 101 | **SinemaCX** | 18 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
+| 102 | **SkymoviesHD** | 1 | en | Movie, TvSeries, NSFW | MegaRepo Verified Immutable Recovery | Unchanged |
+| 103 | **SoloLatinoProvider** | 12 | mx | Movie, TvSeries, Anime, Cartoon | Storm-ext Fork by redblacker8 | Unchanged |
+| 104 | **StreamingCommunity** | 54 | it | TvSeries, Movie, Documentary, Cartoon | DieGon Repository | Unchanged |
+| 105 | **StreamPlay** | 687 | en | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Unchanged |
+| 106 | **Supercartoons** | 2 | en | Cartoon | cs-karma | Unchanged |
+| 107 | **SuperFilmGeldi** | 22 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
+| 108 | **SuperStream** | 38 | en | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Unchanged |
+| 109 | **TheMoviesFlix** | 28 | en | Movie, TvSeries | raghav repo | Unchanged |
+| 110 | **TLCtr** | 19 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
+| 111 | **Topstreamfilm** | 9 | de | Movie, TvSeries | Phisher Repo | Unchanged |
+| 112 | **TorraStream** | 97 | en | Movie, Torrent, AsianDrama, TvSeries, Anime | Phisher Repo | Unchanged |
+| 113 | **TorrentsV1** | 22 | en | Anime, AnimeMovie, OVA, Movie, TvSeries, Torrent | MegaRepo Verified Immutable Recovery | Unchanged |
+| 114 | **TRasyalog** | 52 | tr | TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
+| 115 | **TvPhimProvider** | 11 |  | Anime, TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
+| 116 | **UAFlixProvider** | 27 | uk | Anime, Cartoon, Movie, TvSeries | CakesTwix UK/UA | Unchanged |
+| 117 | **UakinoProvider** | 39 | uk | Anime, TvSeries, Movie, AsianDrama | CakesTwix UK/UA | Unchanged |
+| 118 | **UASerialsProProvider** | 37 | uk | Anime, Cartoon, Movie, TvSeries | CakesTwix UK/UA | Unchanged |
+| 119 | **UFDubProvider** | 15 | uk | Anime, AnimeMovie, AsianDrama, Cartoon, TvSeries, Movie | CakesTwix UK/UA | Unchanged |
+| 120 | **UgurFilm** | 13 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
+| 121 | **UHDmoviesProvider** | 41 | en | Movie, TvSeries | Phisher Repo | Unchanged |
+| 122 | **VipPhimProvider** | 9 |  | TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
+| 123 | **ViStreamProvider** | 35 |  | TvSeries, Anime, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
+| 124 | **Watch2Movies** | 5 | en | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
+| 125 | **Watch32** | 37 | en | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
+| 126 | **WatchDrama** | 1 | en | TvSeries, Anime, Movie | Desi Extensions | Unchanged |
+| 127 | **Wcoflix** | 10 | en | Anime, Cartoon | cs-karma | Unchanged |
+| 128 | **WebteIzle** | 15 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
+| 129 | **XDMovies** | 26 | en | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Unchanged |
+| 130 | **Yablom** | 7 | fr | Movie, TvSeries, Documentary | cs-karma | Unchanged |
+| 131 | **YoTurkish** | 5 | en | TvSeries | cs-karma | Unchanged |
+| 132 | **YTS** | 11 | en | Movie, Torrent | Phisher Repo | Unchanged |
 
-### 🎌 Anime — 66 plugins
+### 🎌 Anime — 64 plugins
 
 CloudStream display prefix: `[Anime]`
 
@@ -324,7 +323,7 @@ CloudStream display prefix: `[Anime]`
 | 15 | **Animejara** | 4 | mx | Anime, AnimeMovie | cs-karma | Unchanged |
 | 16 | **AnimeJlProvider** | 5 | mx | Anime | Storm-ext Fork by redblacker8 | Unchanged |
 | 17 | **Animenosub** | 11 | en | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
-| 18 | **AnimeONProvider** | 49 | uk | Anime, AnimeMovie, OVA | CakesTwix UK/UA | Updated (verified by candidate policy) |
+| 18 | **AnimeONProvider** | 49 | uk | Anime, AnimeMovie, OVA | CakesTwix UK/UA | Unchanged |
 | 19 | **AnimePahe** | 43 | en | AnimeMovie, Anime, OVA | Phisher Repo | Unchanged |
 | 20 | **AnimeSaturn** | 4 | it | AnimeMovie, Anime, OVA | DieGon Repository | Unchanged |
 | 21 | **AnimeSuge** | 12 | en | Anime, AnimeMovie, OVA | CNC Repo (All Language) | Unchanged |
@@ -334,7 +333,7 @@ CloudStream display prefix: `[Anime]`
 | 25 | **AnimeVietsubProvider** | 14 |  | Anime | MegaRepo Verified Immutable Recovery | Unchanged |
 | 26 | **AnimeWorld** | 20 | it | AnimeMovie, Anime, OVA | DieGon Repository | Unchanged |
 | 27 | **Animexin** | 16 | en | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
-| 28 | **AnimeYTX** | 12 | mx | Anime | cs-karma | Updated (verified by candidate policy) |
+| 28 | **AnimeYTX** | 12 | mx | Anime | cs-karma | Unchanged |
 | 29 | **Animo** | 6 | en | Anime, AnimeMovie, OVA | raghav repo | Deferred: previous metadata, unverified upstream bytes |
 | 30 | **AniPM** | 11 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
 | 31 | **AniSnatch** | 2 | en | Anime, AnimeMovie, OVA | Phisher Repo | Unchanged |
@@ -345,36 +344,34 @@ CloudStream display prefix: `[Anime]`
 | 36 | **Aniworld** | 15 | de | AnimeMovie, Anime, OVA | Phisher Repo | Unchanged |
 | 37 | **Anizone** | 10 | en | Anime | Phisher Repo | Unchanged |
 | 38 | **Anv** | 1 | en | Anime, AnimeMovie, OVA | MegaRepo Verified Immutable Recovery | Unchanged |
-| 39 | **BambooUAProvider** | 14 | uk | Anime, AsianDrama | CakesTwix UK/UA | Updated (verified by candidate policy) |
-| 40 | **Comix** | 2 | en | Others, Anime | Phisher Repo | Deferred: previous metadata, unverified upstream bytes |
-| 41 | **GoTaku** | 14 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
-| 42 | **HHkungfuProvider** | 5 |  | Anime, AnimeMovie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 43 | **HHPandaProvider** | 12 |  | Anime | MegaRepo Verified Immutable Recovery | Unchanged |
-| 44 | **HiAnime** | 2 | en | Anime, OVA | Phisher Repo | Unchanged |
-| 45 | **JKAnimeProvider** | 9 | mx | Anime, OVA | Storm-ext Fork by redblacker8 | Unchanged |
-| 46 | **Kickassanime** | 27 | en | AnimeMovie, Anime, OVA | Phisher Repo | Unchanged |
-| 47 | **LatAnimeProvider** | 5 | mx | Anime, OVA | Storm-ext Fork by redblacker8 | Unchanged |
-| 48 | **Miruro** | 7 | en | Anime, AnimeMovie, OVA | raghav repo | Deferred: previous metadata, unverified upstream bytes |
-| 49 | **MonoschinosProvider** | 9 | mx | Anime, AnimeMovie, OVA | Storm-ext Fork by redblacker8 | Unchanged |
-| 50 | **MundoDonghuaProvider** | 4 | es | Anime, OVA, AnimeMovie | Storm-ext Fork by redblacker8 | Unchanged |
-| 51 | **NineAnime** | 11 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
-| 52 | **OnePace** | 23 | en | Anime | Phisher Repo | Unchanged |
-| 53 | **Otakutsu** | 4 | en | Anime, AnimeMovie | FLUMMOX Repo | Unchanged |
-| 54 | **RaghavAnime** | 98 | en | Anime, AnimeMovie, OVA | raghav repo | Updated (verified by candidate policy) |
-| 55 | **RaghavAnimeKitsu** | 49 | en | Anime, AnimeMovie, OVA | raghav repo | Updated (verified by candidate policy) |
-| 56 | **ReAnime** | 10 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
-| 57 | **ReyDonghuaProvider** | 2 | mx | Anime | Storm-ext Fork by redblacker8 | Unchanged |
-| 58 | **Senshi** | 15 | en | Anime, AnimeMovie, OVA | raghav repo | Deferred: previous metadata, unverified upstream bytes |
-| 59 | **Subsplease** | 4 | en | Anime | cs-karma | Unchanged |
-| 60 | **TioAnimeProvider** | 4 | es | Anime, OVA | Storm-ext Fork by redblacker8 | Unchanged |
-| 61 | **TRanimaci** | 17 | tr | Anime | MegaRepo Verified Immutable Recovery | Unchanged |
-| 62 | **TurkAnime** | 14 | tr | Anime | MegaRepo Verified Immutable Recovery | Unchanged |
-| 63 | **TwoDHive** | 22 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
-| 64 | **UnimayProvider** | 13 | uk | Anime, AnimeMovie | CakesTwix UK/UA | Unchanged |
-| 65 | **Xanime** | 6 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
-| 66 | **YanHH3DProvider** | 16 |  | Anime, AnimeMovie | MegaRepo Verified Immutable Recovery | Unchanged |
+| 39 | **BambooUAProvider** | 14 | uk | Anime, AsianDrama | CakesTwix UK/UA | Unchanged |
+| 40 | **GoTaku** | 14 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
+| 41 | **HHkungfuProvider** | 5 |  | Anime, AnimeMovie | MegaRepo Verified Immutable Recovery | Unchanged |
+| 42 | **HHPandaProvider** | 12 |  | Anime | MegaRepo Verified Immutable Recovery | Unchanged |
+| 43 | **HiAnime** | 2 | en | Anime, OVA | Phisher Repo | Unchanged |
+| 44 | **JKAnimeProvider** | 9 | mx | Anime, OVA | Storm-ext Fork by redblacker8 | Unchanged |
+| 45 | **Kickassanime** | 27 | en | AnimeMovie, Anime, OVA | Phisher Repo | Unchanged |
+| 46 | **LatAnimeProvider** | 5 | mx | Anime, OVA | Storm-ext Fork by redblacker8 | Unchanged |
+| 47 | **Miruro** | 7 | en | Anime, AnimeMovie, OVA | raghav repo | Deferred: previous metadata, unverified upstream bytes |
+| 48 | **MonoschinosProvider** | 9 | mx | Anime, AnimeMovie, OVA | Storm-ext Fork by redblacker8 | Unchanged |
+| 49 | **MundoDonghuaProvider** | 4 | es | Anime, OVA, AnimeMovie | Storm-ext Fork by redblacker8 | Unchanged |
+| 50 | **NineAnime** | 11 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
+| 51 | **OnePace** | 23 | en | Anime | Phisher Repo | Unchanged |
+| 52 | **Otakutsu** | 4 | en | Anime, AnimeMovie | FLUMMOX Repo | Unchanged |
+| 53 | **RaghavAnime** | 98 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
+| 54 | **RaghavAnimeKitsu** | 49 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
+| 55 | **ReAnime** | 10 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
+| 56 | **ReyDonghuaProvider** | 2 | mx | Anime | Storm-ext Fork by redblacker8 | Unchanged |
+| 57 | **Subsplease** | 4 | en | Anime | cs-karma | Unchanged |
+| 58 | **TioAnimeProvider** | 4 | es | Anime, OVA | Storm-ext Fork by redblacker8 | Unchanged |
+| 59 | **TRanimaci** | 17 | tr | Anime | MegaRepo Verified Immutable Recovery | Unchanged |
+| 60 | **TurkAnime** | 14 | tr | Anime | MegaRepo Verified Immutable Recovery | Unchanged |
+| 61 | **TwoDHive** | 22 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
+| 62 | **UnimayProvider** | 13 | uk | Anime, AnimeMovie | CakesTwix UK/UA | Unchanged |
+| 63 | **Xanime** | 6 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
+| 64 | **YanHH3DProvider** | 16 |  | Anime, AnimeMovie | MegaRepo Verified Immutable Recovery | Unchanged |
 
-### 🇮🇳 Indian — 83 plugins
+### 🇮🇳 Indian — 80 plugins
 
 CloudStream display prefix: `[Indian]`
 
@@ -386,7 +383,7 @@ CloudStream display prefix: `[Indian]`
 | 4 | **AnimeDekhoProvider** | 71 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
 | 5 | **Animedubhindi** | 9 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
 | 6 | **Animesalt** | 18 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
-| 7 | **AnimeVilla** | 4 | hi | Movie, TvSeries, Anime | Desi Extensions | Updated (verified by candidate policy) |
+| 7 | **AnimeVilla** | 4 | hi | Movie, TvSeries, Anime | Desi Extensions | Unchanged |
 | 8 | **AnimeWorldIndia** | 14 | hi | Anime, AnimeMovie, Cartoon | raghav repo | Unchanged |
 | 9 | **AniVortex** | 10 | hi | Anime, AnimeMovie, OVA, TvSeries, Movie | Phisher Repo | Unchanged |
 | 10 | **BanglaPlex** | 8 | bn | Movie, TvSeries | Phisher Repo | Unchanged |
@@ -402,8 +399,8 @@ CloudStream display prefix: `[Indian]`
 | 20 | **Cinemaluxe** | 36 | hi | Movie, TvSeries | Adam Knight Custom Providers | Unchanged |
 | 21 | **CineTvProvider** | 37 | ta | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
 | 22 | **CinevezProvider** | 1 | hi | Movie, TvSeries | Adam Knight Custom Providers | Unchanged |
-| 23 | **CNC Verse** | 117 | ta | Movie, TvSeries | CNC Repo (All Language) | Updated (verified by candidate policy) |
-| 24 | **CNC Verse Mobile** | 15 | ta | Movie, TvSeries | CNC Repo (All Language) | Updated (verified by candidate policy) |
+| 23 | **CNC Verse** | 117 | ta | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
+| 24 | **CNC Verse Mobile** | 15 | ta | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
 | 25 | **Desicinemas** | 19 | hi | Movie, TvSeries | Phisher Repo | Unchanged |
 | 26 | **DesiSerialsProvider** | 35 | hi | TvSeries | CNC Repo (All Language) | Unchanged |
 | 27 | **DoFlixProvider** | 35 | ta | TvSeries, Movie | CNC Repo (All Language) | Unchanged |
@@ -412,57 +409,54 @@ CloudStream display prefix: `[Indian]`
 | 30 | **EinthusanProvider** | 39 | ta | Movie | CNC Repo (All Language) | Unchanged |
 | 31 | **EmwBD** | 16 | bn | Movie, TvSeries, AnimeMovie, AsianDrama, NSFW | Redowan CloudStream | Unchanged |
 | 32 | **Fibwatch** | 12 | bn | Movie, TvSeries | Phisher Repo | Unchanged |
-| 33 | **FilmFly** | 27 | hi | Movie, TvSeries, Anime | Desi Extensions | Deferred: previous metadata, unverified upstream bytes |
-| 34 | **Fivemovierulz** | 8 | hi | TvSeries, Movie | Phisher Repo | Unchanged |
-| 35 | **Full4Movies** | 17 | hi | Movie, TvSeries | Adam Knight Custom Providers | Unchanged |
-| 36 | **HDhub4u** | 57 | hi | Movie, TvSeries, Anime | Phisher Repo | Unchanged |
-| 37 | **Hdmovie2** | 6 | hi | TvSeries, Movie | Phisher Repo | Unchanged |
-| 38 | **HDOProvider** | 37 | ta | Movies, TvSeries | CNC Repo (All Language) | Unchanged |
-| 39 | **Hindmoviez** | 17 | hi | Movie, TvSeries | Phisher Repo | Unchanged |
-| 40 | **India4Movies** | 1 | hi | Movie, TvSeries | Adam Knight Custom Providers | Unchanged |
-| 41 | **IStreamFlare** | 6 | hi | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Unchanged |
-| 42 | **Kartoons** | 5 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
-| 43 | **KmMovies** | 5 | hi | Movie, TvSeries, Anime | Desi Extensions | Updated (verified by candidate policy) |
-| 44 | **MassTamilanProvider** | 9 | ta | Music, Movie | Phisher Repo | Unchanged |
-| 45 | **Microtv** | 3 | hi | Movie, TvSeries | Phisher Repo | Unchanged |
-| 46 | **MLSBDProvider** | 37 | bn | Movie, TvSeries, AnimeMovie, AsianDrama | CNC Repo (All Language) | Unchanged |
-| 47 | **MovieBox** | 14 | hi | Movie, TvSeries, Anime | Desi Extensions | Updated (verified by candidate policy) |
-| 48 | **MovieBoxProvider** | 56 | ta | Movie, TvSeries | CNC Repo (All Language) | Updated (verified by candidate policy) |
-| 49 | **MovieBoxProviderIN** | 58 | ta | Movie, TvSeries | CNC Repo (All Language) | Updated (verified by candidate policy) |
-| 50 | **MovieLinkBDProvider** | 29 | bn | Movie, TvSeries, AnimeMovie, AsianDrama | CNC Repo (All Language) | Updated (verified by candidate policy) |
-| 51 | **Movies4u** | 18 | hi | Movie, TvSeries | Phisher Repo | Unchanged |
-| 52 | **MoviesDrive** | 33 | hi | TvSeries, Movie, AsianDrama, Anime | CSX | Unchanged |
-| 53 | **MoviezwapProvider** | 34 | te | Movie | CNC Repo (All Language) | Unchanged |
-| 54 | **Mp4Moviez** | 3 | hi | Movie, TvSeries, NSFW | Redowan CloudStream | Unchanged |
-| 55 | **MPlayerProvider** | 9 | hi | AsianDrama, TvSeries, Movie | Phisher Repo | Deferred: previous metadata, unverified upstream bytes |
-| 56 | **MultiMoviesProvider** | 55 | hi | Movie, TvSeries, Anime | Phisher Repo | Unchanged |
-| 57 | **NetflixMirror** | 32 | hi | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
-| 58 | **Netmirror** | 47 | hi | Movie, TvSeries | NetMirror Extension | Updated (verified by candidate policy) |
-| 59 | **NetMovie** | 1 | hi | Movie, TvSeries, Anime | MegaRepo Verified Immutable Recovery | Unchanged |
-| 60 | **OttSource** | 10 | hi | Movie, TvSeries | Desi Extensions | Updated (verified by candidate policy) |
-| 61 | **PikashowProvider** | 34 | ta | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
-| 62 | **Piratexplay** | 5 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
-| 63 | **RareAnimesIndia** | 12 | hi | Anime, Cartoon, TvSeries, Movie | raghav repo | Updated (verified by candidate policy) |
-| 64 | **RingZ** | 12 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
-| 65 | **Rtally** | 54 | ta | Movie, TvSeries, Anime, AnimeMovie, AsianDrama | CNC Repo (All Language) | Unchanged |
-| 66 | **SDmovies** | 4 | hi | TvSeries, Movie, AsianDrama, Anime, Torrent | Desi Extensions | Unchanged |
-| 67 | **StreamFlixProvider** | 36 | ta | Movie, TvSeries, Anime | CNC Repo (All Language) | Unchanged |
-| 68 | **StreamHubOne** | 63 | hi | Movie, TvSeries, Anime, AnimeMovie, AsianDrama | MegaRepo Verified Immutable Recovery | Unchanged |
-| 69 | **Tamilblasters** | 12 | ta | Movie, TvSeries | Phisher Repo | Unchanged |
-| 70 | **TamilDhoolProvider** | 42 | ta | TvSeries | CNC Repo (All Language) | Unchanged |
-| 71 | **Tamilian** | 34 | ta | Movies | CNC Repo (All Language) | Unchanged |
-| 72 | **TamilToon** | 9 | hi | Movie, TvSeries, Anime, AsianDrama | Desi Extensions | Updated (verified by candidate policy) |
-| 73 | **The Movie Flix** | 30 | hi | TvSeries, Movie, Anime | Desi Extensions | Updated (verified by candidate policy) |
-| 74 | **ToonHub** | 12 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
-| 75 | **Toonstream** | 10 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
-| 76 | **ToonTales** | 5 | hi | Cartoon | Phisher Repo | Unchanged |
-| 77 | **Topcartoons** | 5 | hi | Cartoon | Phisher Repo | Unchanged |
-| 78 | **VegaMovies** | 82 | hi | TvSeries, Movie, AsianDrama, Anime | CSX | Unchanged |
-| 79 | **WatchMoviesPk** | 3 | hi | TvSeries, Movie | Redowan CloudStream | Deferred: previous metadata, unverified upstream bytes |
-| 80 | **World4uFree** | 14 | hi | Movie, TvSeries | Adam Knight Custom Providers | Unchanged |
-| 81 | **XonProvider** | 37 | ta | TvSeries, Movie, Anime | CNC Repo (All Language) | Unchanged |
-| 82 | **ZDKSerials** | 1 | hi | TvSeries | Phisher Repo | Unchanged |
-| 83 | **Zinkmovies** | 12 | hi | Movie, TvSeries, Anime | Phisher Repo | Unchanged |
+| 33 | **Fivemovierulz** | 8 | hi | TvSeries, Movie | Phisher Repo | Unchanged |
+| 34 | **Full4Movies** | 17 | hi | Movie, TvSeries | Adam Knight Custom Providers | Unchanged |
+| 35 | **HDhub4u** | 57 | hi | Movie, TvSeries, Anime | Phisher Repo | Unchanged |
+| 36 | **Hdmovie2** | 6 | hi | TvSeries, Movie | Phisher Repo | Unchanged |
+| 37 | **HDOProvider** | 37 | ta | Movies, TvSeries | CNC Repo (All Language) | Unchanged |
+| 38 | **Hindmoviez** | 17 | hi | Movie, TvSeries | Phisher Repo | Unchanged |
+| 39 | **India4Movies** | 1 | hi | Movie, TvSeries | Adam Knight Custom Providers | Unchanged |
+| 40 | **IStreamFlare** | 6 | hi | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Unchanged |
+| 41 | **Kartoons** | 5 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
+| 42 | **KmMovies** | 5 | hi | Movie, TvSeries, Anime | Desi Extensions | Unchanged |
+| 43 | **MassTamilanProvider** | 9 | ta | Music, Movie | Phisher Repo | Unchanged |
+| 44 | **Microtv** | 3 | hi | Movie, TvSeries | Phisher Repo | Unchanged |
+| 45 | **MLSBDProvider** | 37 | bn | Movie, TvSeries, AnimeMovie, AsianDrama | CNC Repo (All Language) | Unchanged |
+| 46 | **MovieBox** | 14 | hi | Movie, TvSeries, Anime | Desi Extensions | Unchanged |
+| 47 | **MovieBoxProvider** | 56 | ta | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
+| 48 | **MovieBoxProviderIN** | 58 | ta | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
+| 49 | **MovieLinkBDProvider** | 29 | bn | Movie, TvSeries, AnimeMovie, AsianDrama | CNC Repo (All Language) | Unchanged |
+| 50 | **Movies4u** | 18 | hi | Movie, TvSeries | Phisher Repo | Unchanged |
+| 51 | **MoviesDrive** | 33 | hi | TvSeries, Movie, AsianDrama, Anime | CSX | Unchanged |
+| 52 | **MoviezwapProvider** | 34 | te | Movie | CNC Repo (All Language) | Unchanged |
+| 53 | **Mp4Moviez** | 3 | hi | Movie, TvSeries, NSFW | Redowan CloudStream | Unchanged |
+| 54 | **MultiMoviesProvider** | 55 | hi | Movie, TvSeries, Anime | Phisher Repo | Unchanged |
+| 55 | **NetflixMirror** | 32 | hi | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
+| 56 | **Netmirror** | 47 | hi | Movie, TvSeries | NetMirror Extension | Unchanged |
+| 57 | **NetMovie** | 1 | hi | Movie, TvSeries, Anime | MegaRepo Verified Immutable Recovery | Unchanged |
+| 58 | **OttSource** | 10 | hi | Movie, TvSeries | Desi Extensions | Unchanged |
+| 59 | **PikashowProvider** | 34 | ta | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
+| 60 | **Piratexplay** | 5 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
+| 61 | **RareAnimesIndia** | 12 | hi | Anime, Cartoon, TvSeries, Movie | raghav repo | Unchanged |
+| 62 | **RingZ** | 12 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
+| 63 | **Rtally** | 54 | ta | Movie, TvSeries, Anime, AnimeMovie, AsianDrama | CNC Repo (All Language) | Unchanged |
+| 64 | **SDmovies** | 4 | hi | TvSeries, Movie, AsianDrama, Anime, Torrent | Desi Extensions | Unchanged |
+| 65 | **StreamFlixProvider** | 36 | ta | Movie, TvSeries, Anime | CNC Repo (All Language) | Unchanged |
+| 66 | **StreamHubOne** | 63 | hi | Movie, TvSeries, Anime, AnimeMovie, AsianDrama | MegaRepo Verified Immutable Recovery | Unchanged |
+| 67 | **Tamilblasters** | 12 | ta | Movie, TvSeries | Phisher Repo | Unchanged |
+| 68 | **TamilDhoolProvider** | 42 | ta | TvSeries | CNC Repo (All Language) | Unchanged |
+| 69 | **Tamilian** | 34 | ta | Movies | CNC Repo (All Language) | Unchanged |
+| 70 | **TamilToon** | 9 | hi | Movie, TvSeries, Anime, AsianDrama | Desi Extensions | Unchanged |
+| 71 | **The Movie Flix** | 30 | hi | TvSeries, Movie, Anime | Desi Extensions | Unchanged |
+| 72 | **ToonHub** | 12 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
+| 73 | **Toonstream** | 10 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
+| 74 | **ToonTales** | 5 | hi | Cartoon | Phisher Repo | Unchanged |
+| 75 | **Topcartoons** | 5 | hi | Cartoon | Phisher Repo | Unchanged |
+| 76 | **VegaMovies** | 82 | hi | TvSeries, Movie, AsianDrama, Anime | CSX | Unchanged |
+| 77 | **World4uFree** | 14 | hi | Movie, TvSeries | Adam Knight Custom Providers | Unchanged |
+| 78 | **XonProvider** | 37 | ta | TvSeries, Movie, Anime | CNC Repo (All Language) | Unchanged |
+| 79 | **ZDKSerials** | 1 | hi | TvSeries | Phisher Repo | Unchanged |
+| 80 | **Zinkmovies** | 12 | hi | Movie, TvSeries, Anime | Phisher Repo | Unchanged |
 
 ### 🌙 Arabic — 36 plugins
 
@@ -490,7 +484,7 @@ CloudStream display prefix: `[Arabic]`
 | 18 | **Dima toon** | 1 | ar | TvSeries, Anime | Re-3arabi | Unchanged |
 | 19 | **Egydead** | 1 | ar | Movie, TvSeries, Anime, AsianDrama | Re-3arabi | Unchanged |
 | 20 | **Elif** | 1 | ar | TvSeries, Anime, Movie | Re-3arabi | Unchanged |
-| 21 | **Esheaq** | 27 | ar | Movie, TvSeries | cs-karma | Updated (verified by candidate policy) |
+| 21 | **Esheaq** | 27 | ar | Movie, TvSeries | cs-karma | Unchanged |
 | 22 | **Eshek** | 3 | ar | TvSeries, Movie | Re-3arabi | Unchanged |
 | 23 | **Faselhd** | 3 | ar | TvSeries, Movie | Re-3arabi | Unchanged |
 | 24 | **Krmzy** | 2 | ar | TvSeries | cs-karma | Unchanged |
@@ -516,14 +510,14 @@ CloudStream display prefix: `[Asian]`
 | 1 | **Anichin** | 2 | id | Anime, AnimeMovie | Nonton Indo | Unchanged |
 | 2 | **Animasu** | 2 | id | AnimeMovie, OVA, Anime | Nonton Indo | Unchanged |
 | 3 | **AnimeIndo** | 2 | id | AnimeMovie, OVA, Anime, Movie | Nonton Indo | Unchanged |
-| 4 | **AnimeInWeb** | 12 | id | Anime, AnimeMovie, OVA, TvSeries | raghav repo | Updated (verified by candidate policy) |
+| 4 | **AnimeInWeb** | 12 | id | Anime, AnimeMovie, OVA, TvSeries | raghav repo | Unchanged |
 | 5 | **Animekhor** | 13 | zh | AnimeMovie, Anime | Phisher Repo | Unchanged |
 | 6 | **Chikianimation** | 2 | zh | AnimeMovie, Anime | Phisher Repo | Unchanged |
 | 7 | **DiziKorea** | 29 | tr | AsianDrama | MegaRepo Verified Immutable Recovery | Unchanged |
 | 8 | **Donghuastream** | 22 | zh | Anime | Phisher Repo | Unchanged |
 | 9 | **Donghub** | 4 | id | Anime, AnimeMovie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 10 | **DoramasFlixProvider** | 8 | mx | AsianDrama | Storm-ext Fork by redblacker8 | Unchanged |
-| 11 | **DoramasLatinoX** | 9 | mx | AsianDrama | cs-karma | Updated (verified by candidate policy) |
+| 11 | **DoramasLatinoX** | 9 | mx | AsianDrama | cs-karma | Unchanged |
 | 12 | **DoramasYTProvider** | 7 | mx | AsianDrama | Storm-ext Fork by redblacker8 | Unchanged |
 | 13 | **Dubbindo** | 2 | id | AsianDrama | cs-karma | Unchanged |
 | 14 | **Dutamovie** | 1 | id | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
@@ -538,7 +532,7 @@ CloudStream display prefix: `[Asian]`
 | 23 | **KoreanTurk** | 7 | tr | AsianDrama | MegaRepo Verified Immutable Recovery | Unchanged |
 | 24 | **Kuramanime** | 5 | id | AnimeMovie, OVA, Anime | Nonton Indo | Unchanged |
 | 25 | **Kuronime** | 2 | id | AnimeMovie, OVA, Anime | Nonton Indo | Unchanged |
-| 26 | **LayarKaca** | 17 | id | Movie, TvSeries | cs-karma | Updated (verified by candidate policy) |
+| 26 | **LayarKaca** | 17 | id | Movie, TvSeries | cs-karma | Unchanged |
 | 27 | **LayarKacaProvider** | 10 | id | AsianDrama, TvSeries, Movie | Phisher Repo | Unchanged |
 | 28 | **LayarWarna** | 1 | id | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 29 | **LK21** | 4 | id | Movie | Nonton Indo | Unchanged |
@@ -564,13 +558,13 @@ CloudStream display prefix: `[Asian]`
 | 49 | **WGFilm21** | 1 | id | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 50 | **YlnimeProvider** | 6 | id | Anime, TvSeries, Movie | TheAlyss Repo | Unchanged |
 
-### 📡 Live — 47 plugins
+### 📡 Live — 44 plugins
 
 CloudStream display prefix: `[Live]`
 
 | # | Plugin | Ver. | Lang | Types | Source | Change |
 | ---: | --- | ---: | --- | --- | --- | --- |
-| 1 | **BasketballReplays** | 6 | en | Live | cs-karma | Updated (verified by candidate policy) |
+| 1 | **BasketballReplays** | 6 | en | Live | cs-karma | Unchanged |
 | 2 | **BdixBdipTV** | 10 | bn | Live | Redowan CloudStream | Unchanged |
 | 3 | **BdixCloudTV** | 6 | bn | Live | Redowan CloudStream | Unchanged |
 | 4 | **BdixMyMovieBazarTV** | 6 | bn | Live | Redowan CloudStream | Deferred: previous metadata, unverified upstream bytes |
@@ -580,43 +574,40 @@ CloudStream display prefix: `[Live]`
 | 8 | **CanliTV** | 10 | tr | Live | MegaRepo Verified Immutable Recovery | Unchanged |
 | 9 | **CricifyProvider** | 78 | ta | Live | CNC Repo (All Language) | Unchanged |
 | 10 | **DamiTVProvider** | 32 | en | Live | raghav repo | Unchanged |
-| 11 | **DeporTVProvider** | 33 | mx | Live | Storm-ext Fork by redblacker8 | Deferred: previous metadata, unverified upstream bytes |
-| 12 | **Footballia** | 9 | en | Live | cs-karma | Unchanged |
-| 13 | **FullMatchShows** | 2 | en | Movie, Others, live | Re-3arabi | Unchanged |
-| 14 | **FullRaces** | 16 | en | Live, Others | cs-karma | Unchanged |
-| 15 | **Huhu** | 7 |  | Live | DieGon Repository | Unchanged |
-| 16 | **InatBox** | 24 | tr | Movie, TvSeries, Live | MegaRepo Verified Immutable Recovery | Unchanged |
-| 17 | **IndianTVProvider** | 6 |  | Live | MegaRepo Verified Immutable Recovery | Unchanged |
-| 18 | **IPTV** | 1 |  | Live | doGior's Had Enough | Unchanged |
-| 19 | **IPTVPlayer** | 9 | hi | Live | Phisher Repo | Unchanged |
-| 20 | **IPTVProvider** | 9 |  | Live | MegaRepo Verified Immutable Recovery | Unchanged |
-| 21 | **IzziGoProvider** | 18 | mx | Movie, TvSeries, Live | Storm-ext Fork by redblacker8 | Updated (verified by candidate policy) |
-| 22 | **LIVETVProvider** | 47 | en | Live | raghav repo | Updated (verified by candidate policy) |
-| 23 | **LivXowProvider** | 27 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 24 | **NetNaija-box** | 8 | en | Movie, TvSeries, Live | raghav repo | Unchanged |
-| 25 | **PlayFyProvider** | 21 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 26 | **PlayZTVProvider** | 49 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 27 | **PublicSportsIPTV** | 5 | en | Live | Phisher Repo | Unchanged |
-| 28 | **QuickIPTV** | 8 | en | Live | Phisher Repo | Unchanged |
-| 29 | **RadioIndiaProvider** | 35 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 30 | **RecTV** | 97 | tr | Movie, Live, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
-| 31 | **ReplayZone** | 4 | en | Live | raghav repo | Deferred: previous metadata, unverified upstream bytes |
-| 32 | **SKTechProvider** | 65 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 33 | **SportzxProvider** | 33 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 34 | **StreamCenter** | 14 | it | TvSeries, Movie, AsianDrama, Anime, Torrent, Live, Others | doGior's Had Enough | Unchanged |
-| 35 | **Streamed** | 31 | en | Live | cs-karma | Updated (verified by candidate policy) |
-| 36 | **StreamedPk** | 12 | en | Live | raghav repo | Deferred: previous metadata, unverified upstream bytes |
-| 37 | **StreamedProvider** | 2 | en | Live | Storm-ext Fork by redblacker8 | Deferred: previous metadata, unverified upstream bytes |
-| 38 | **Syrialive** | 1 | ar | TvSeries, Live | Re-3arabi | Unchanged |
-| 39 | **TamilUltraProvider** | 42 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 40 | **TV** | 5 |  | Live | DieGon Repository | Unchanged |
-| 41 | **TVGarden** | 12 | en | Live | cs-karma | Updated (verified by candidate policy) |
-| 42 | **TwitchProvider** | 2 |  | Live | ReCloudStream Official Extensions | Unchanged |
-| 43 | **Vavoo** | 7 |  | Live | doGior's Had Enough | Unchanged |
-| 44 | **WatchWrestling** | 20 | en | Live | cs-karma | Updated (verified by candidate policy) |
-| 45 | **XtreamIPTVProvider** | 1 |  | Live | MegaRepo Verified Immutable Recovery | Unchanged |
-| 46 | **Yacintv** | 1 | ar | TvSeries, Live, Movie | Re-3arabi | Unchanged |
-| 47 | **YoutubeProvider** | 1 |  | Other, Live, TvSeries | ReCloudStream Official Extensions | Unchanged |
+| 11 | **Footballia** | 9 | en | Live | cs-karma | Unchanged |
+| 12 | **FullMatchShows** | 2 | en | Movie, Others, live | Re-3arabi | Unchanged |
+| 13 | **FullRaces** | 16 | en | Live, Others | cs-karma | Unchanged |
+| 14 | **Huhu** | 7 |  | Live | DieGon Repository | Unchanged |
+| 15 | **InatBox** | 24 | tr | Movie, TvSeries, Live | MegaRepo Verified Immutable Recovery | Unchanged |
+| 16 | **IndianTVProvider** | 6 |  | Live | MegaRepo Verified Immutable Recovery | Unchanged |
+| 17 | **IPTV** | 1 |  | Live | doGior's Had Enough | Unchanged |
+| 18 | **IPTVPlayer** | 9 | hi | Live | Phisher Repo | Unchanged |
+| 19 | **IPTVProvider** | 9 |  | Live | MegaRepo Verified Immutable Recovery | Unchanged |
+| 20 | **IzziGoProvider** | 18 | mx | Movie, TvSeries, Live | Storm-ext Fork by redblacker8 | Unchanged |
+| 21 | **LIVETVProvider** | 47 | en | Live | raghav repo | Unchanged |
+| 22 | **LivXowProvider** | 27 | ta | Live | CNC Repo (All Language) | Unchanged |
+| 23 | **NetNaija-box** | 8 | en | Movie, TvSeries, Live | raghav repo | Unchanged |
+| 24 | **PlayFyProvider** | 21 | ta | Live | CNC Repo (All Language) | Unchanged |
+| 25 | **PlayZTVProvider** | 49 | ta | Live | CNC Repo (All Language) | Unchanged |
+| 26 | **PublicSportsIPTV** | 5 | en | Live | Phisher Repo | Unchanged |
+| 27 | **QuickIPTV** | 8 | en | Live | Phisher Repo | Unchanged |
+| 28 | **RadioIndiaProvider** | 35 | ta | Live | CNC Repo (All Language) | Unchanged |
+| 29 | **RecTV** | 97 | tr | Movie, Live, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
+| 30 | **ReplayZone** | 4 | en | Live | raghav repo | Deferred: previous metadata, unverified upstream bytes |
+| 31 | **SKTechProvider** | 65 | ta | Live | CNC Repo (All Language) | Unchanged |
+| 32 | **SportzxProvider** | 33 | ta | Live | CNC Repo (All Language) | Unchanged |
+| 33 | **StreamCenter** | 14 | it | TvSeries, Movie, AsianDrama, Anime, Torrent, Live, Others | doGior's Had Enough | Unchanged |
+| 34 | **Streamed** | 31 | en | Live | cs-karma | Unchanged |
+| 35 | **Syrialive** | 1 | ar | TvSeries, Live | Re-3arabi | Unchanged |
+| 36 | **TamilUltraProvider** | 42 | ta | Live | CNC Repo (All Language) | Unchanged |
+| 37 | **TV** | 5 |  | Live | DieGon Repository | Unchanged |
+| 38 | **TVGarden** | 12 | en | Live | cs-karma | Unchanged |
+| 39 | **TwitchProvider** | 2 |  | Live | ReCloudStream Official Extensions | Unchanged |
+| 40 | **Vavoo** | 7 |  | Live | doGior's Had Enough | Unchanged |
+| 41 | **WatchWrestling** | 20 | en | Live | cs-karma | Unchanged |
+| 42 | **XtreamIPTVProvider** | 1 |  | Live | MegaRepo Verified Immutable Recovery | Unchanged |
+| 43 | **Yacintv** | 1 | ar | TvSeries, Live, Movie | Re-3arabi | Unchanged |
+| 44 | **YoutubeProvider** | 1 |  | Other, Live, TvSeries | ReCloudStream Official Extensions | Unchanged |
 
 ### 🏟️ Sports — 2 plugins
 
@@ -641,7 +632,7 @@ CloudStream display prefix: `[Tools]`
 | 6 | **StremioProvider** | 7 |  | TvSeries, Anime, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 7 | **StremioX** | 27 | en | TvSeries, Movie | Phisher Repo | Unchanged |
 | 8 | **SubscriptionManager** | 18 |  | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
-| 9 | **SyncPlugin** | 5 | uk | Others | CakesTwix UK/UA | Updated (verified by candidate policy) |
+| 9 | **SyncPlugin** | 5 | uk | Others | CakesTwix UK/UA | Unchanged |
 | 10 | **SyncStream** | 11 |  | Others | DieGon Repository | Unchanged |
 | 11 | **Torrentio** | 9 | it | Movie, TvSeries, Torrent, Documentary | DieGon Repository | Unchanged |
 | 12 | **WatchParty** | 5 |  | Others | DieGon Repository | Unchanged |
@@ -653,7 +644,7 @@ CloudStream display prefix: `[Adult]`
 | # | Plugin | Ver. | Lang | Types | Source | Change |
 | ---: | --- | ---: | --- | --- | --- | --- |
 | 1 | **actionviewphotography** | 12 | en | NSFW | CXXX | Unchanged |
-| 2 | **AllPornStream** | 7 | en | NSFW | CXXX | Updated (verified by candidate policy) |
+| 2 | **AllPornStream** | 7 | en | NSFW | CXXX | Unchanged |
 | 3 | **AnimeIdHentai** | 2 | en | NSFW | CXXX | Unchanged |
 | 4 | **Asianpinay** | 3 | en | NSFW | CXXX | Unchanged |
 | 5 | **Cam4** | 1 | en | NSFW | CXXX | Unchanged |
@@ -666,7 +657,7 @@ CloudStream display prefix: `[Adult]`
 | 12 | **FullPorner** | 2 | en | NSFW | MegaRepo Verified Immutable Recovery | Unchanged |
 | 13 | **FXPrnHD** | 3 | en | NSFW | CXXX | Unchanged |
 | 14 | **Hahomoe** | 8 | en | NSFW | CXXX | Unchanged |
-| 15 | **Hanime** | 9 | en | NSFW | CXXX | Updated (verified by candidate policy) |
+| 15 | **Hanime** | 9 | en | NSFW | CXXX | Unchanged |
 | 16 | **Happy2hub** | 2 | en | NSFW | CXXX | Unchanged |
 | 17 | **HdAbla** | 2 | tr | NSFW | MegaRepo Verified Immutable Recovery | Unchanged |
 | 18 | **HentaiCity** | 1 | en | NSFW | CXXX | Unchanged |
@@ -675,11 +666,11 @@ CloudStream display prefix: `[Adult]`
 | 21 | **HentaiUkrProvider** | 6 | uk | NSFW | CakesTwix UK/UA | Unchanged |
 | 22 | **Hqporner** | 4 | en | NSFW | MegaRepo Verified Immutable Recovery | Unchanged |
 | 23 | **HStream** | 2 | en | NSFW | CXXX | Unchanged |
-| 24 | **IncestFlix** | 2 | en | NSFW | CXXX | Updated (verified by candidate policy) |
+| 24 | **IncestFlix** | 2 | en | NSFW | CXXX | Unchanged |
 | 25 | **InternetChicks** | 5 | en | NSFW | CXXX | Unchanged |
 | 26 | **ixiporn** | 17 | en | NSFW | CXXX | Unchanged |
 | 27 | **JavFreeProvider** | 9 | en | NSFW | CXXX | Deferred: previous metadata, unverified upstream bytes |
-| 28 | **JavGuru** | 8 | en | NSFW | CXXX | Updated (verified by candidate policy) |
+| 28 | **JavGuru** | 8 | en | NSFW | CXXX | Unchanged |
 | 29 | **JAVHd** | 9 | en | NSFW | CXXX | Unchanged |
 | 30 | **JavMost** | 6 | en | NSFW | CXXX | Unchanged |
 | 31 | **JAVPoint** | 14 | en | NSFW | CXXX | Unchanged |
@@ -689,7 +680,7 @@ CloudStream display prefix: `[Adult]`
 | 35 | **KRX18** | 2 | en | NSFW | CXXX | Unchanged |
 | 36 | **Longvideos** | 3 | en | NSFW | CXXX | Unchanged |
 | 37 | **Mangoporn** | 3 | en | NSFW | CXXX | Unchanged |
-| 38 | **MissAV** | 11 | en | NSFW | CXXX | Updated (verified by candidate policy) |
+| 38 | **MissAV** | 11 | en | NSFW | CXXX | Unchanged |
 | 39 | **NetflavProvider** | 3 |  | NSFW | CXXX | Unchanged |
 | 40 | **NoodleMagazineProvider** | 14 | en | NSFW | CXXX | Unchanged |
 | 41 | **Onlyjerk** | 10 | en | NSFW | CXXX | Unchanged |
@@ -701,27 +692,27 @@ CloudStream display prefix: `[Adult]`
 | 47 | **PornHits** | 9 | en | NSFW | CXXX | Unchanged |
 | 48 | **Pornhoarder** | 8 | en | NSFW | CXXX | Unchanged |
 | 49 | **Pornken** | 5 | en | NSFW | CXXX | Unchanged |
-| 50 | **Pornmz** | 3 | en | NSFW | CXXX | Updated (verified by candidate policy) |
+| 50 | **Pornmz** | 3 | en | NSFW | CXXX | Unchanged |
 | 51 | **PornoAnne** | 3 | tr | NSFW | MegaRepo Verified Immutable Recovery | Unchanged |
-| 52 | **Pornobae** | 3 | en | NSFW | CXXX | Updated (verified by candidate policy) |
+| 52 | **Pornobae** | 3 | en | NSFW | CXXX | Unchanged |
 | 53 | **PornOne** | 3 | en | NSFW | CXXX | Unchanged |
 | 54 | **Porntrex** | 4 | en | NSFW | CXXX | Unchanged |
 | 55 | **Sextb** | 3 | en | NSFW | CXXX | Unchanged |
-| 56 | **spankbang** | 14 | en | NSFW | CXXX | Updated (verified by candidate policy) |
+| 56 | **spankbang** | 14 | en | NSFW | CXXX | Unchanged |
 | 57 | **SuperJav** | 7 | en | NSFW | CXXX | Unchanged |
-| 58 | **SxyPrn** | 8 | en | NSFW | CXXX | Updated (verified by candidate policy) |
+| 58 | **SxyPrn** | 8 | en | NSFW | CXXX | Unchanged |
 | 59 | **TollyPro** | 26 | hi | NSFW | CXXX | Unchanged |
 | 60 | **TrendyPorn** | 4 | en | NSFW | CXXX | Unchanged |
 | 61 | **Uncut99** | 2 | hi | NSFW | CXXX | Unchanged |
 | 62 | **UncutMaza** | 8 | hi | NSFW | CXXX | Unchanged |
 | 63 | **Vlxx** | 7 | en | NSFW | CXXX | Unchanged |
-| 64 | **Whoreshub** | 3 | en | NSFW | CXXX | Updated (verified by candidate policy) |
+| 64 | **Whoreshub** | 3 | en | NSFW | CXXX | Unchanged |
 | 65 | **Xhamster** | 1 | vi | NSFW | MegaRepo Verified Immutable Recovery | Unchanged |
 | 66 | **Xmaza** | 16 | en | NSFW | CXXX | Unchanged |
 | 67 | **Xmovies4u** | 2 | en | NSFW | CXXX | Unchanged |
 | 68 | **Xnhau** | 1 | vi | NSFW | CXXX | Unchanged |
 | 69 | **XNXX** | 2 | en | NSFW | MegaRepo Verified Immutable Recovery | Unchanged |
-| 70 | **XPrimeHub** | 7 | hi | NSFW | CXXX | Updated (verified by candidate policy) |
+| 70 | **XPrimeHub** | 7 | hi | NSFW | CXXX | Unchanged |
 | 71 | **Xtapes** | 7 | en | NSFW | CXXX | Unchanged |
 | 72 | **Xvideos** | 2 | en | NSFW | CXXX | Unchanged |
 | 73 | **YesPornPlease** | 7 | en | NSFW | CXXX | Unchanged |
@@ -751,7 +742,7 @@ CloudStream display prefix: `[Other]`
 | 16 | **InternetArchiveProvider** | 1 |  | Others | ReCloudStream Official Extensions | Unchanged |
 | 17 | **InvidiousProvider** | 9 |  | Others | ReCloudStream Official Extensions | Unchanged |
 | 18 | **JackieChan** | 4 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 19 | **JPFilms** | 10 | en | AsianDrama | cs-karma | Updated (verified by candidate policy) |
+| 19 | **JPFilms** | 10 | en | AsianDrama | cs-karma | Unchanged |
 | 20 | **KissKH** | 5 | en | AsianDrama | cs-karma | Unchanged |
 | 21 | **LibriVoxAudiobook** | 36 | en | Others | CNC Repo (All Language) | Unchanged |
 | 22 | **LittleMermaid** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
@@ -763,7 +754,7 @@ CloudStream display prefix: `[Other]`
 | 28 | **MonPlayerProvider** | 9 |  | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 29 | **Nebula** | 1 | en | Others | doGior's Had Enough | Unchanged |
 | 30 | **OnePiece** | 16 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 31 | **OnShort** | 4 | en | AsianDrama | cs-karma | Updated (verified by candidate policy) |
+| 31 | **OnShort** | 4 | en | AsianDrama | cs-karma | Unchanged |
 | 32 | **Pokemon** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 33 | **PrinceOfPersia** | 10 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 34 | **SeriousSam** | 4 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |

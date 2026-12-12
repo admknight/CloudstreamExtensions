@@ -2691,27 +2691,6 @@
     "fileHash": "sha256-1b42daab2b448e389abcfa83701e764da94fa4051970b54d811e8677906669aa"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Comix.cs3",
-    "status": 1,
-    "version": 2,
-    "name": "[Anime] Comix",
-    "internalName": "Comix",
-    "authors": [
-      "Adam Knight (Maintainer)"
-    ],
-    "description": "Comix — Read Manga, Manhwa, and Comics directly in CloudStream with custom reader.",
-    "fileSize": 64269,
-    "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "language": "en",
-    "tvTypes": [
-      "Others",
-      "Anime"
-    ],
-    "iconUrl": "https://comix.to/assets/uploads/35595e3de3c99889c1bd2c56f3e3714fc0c457.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-776aa9994e55a3d17f6ca552a4358d442ae8f3649ea38070e0237b3f18a1bc92"
-  },
-  {
     "name": "[Other] Contra",
     "internalName": "Contra",
     "description": "Play Contra.",
@@ -2874,26 +2853,6 @@
     "url": "https://raw.githubusercontent.com/maarrem/cs-Kekik/51034df969e134e1347f4a3abe1e57063474a95f/Ddizi.cs3",
     "name": "[Movies] Ddizi",
     "fileHash": "sha256-6bccedfdf8d45d209a8f452d76058815b1d5ee5fee502371754b69b749b84876"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/7e1ca485fc5b412a614d6fd9ba9b8ff7df45cb41/DeporTVProvider.cs3",
-    "status": 1,
-    "version": 33,
-    "name": "[Live] DeporTVProvider",
-    "internalName": "DeporTVProvider",
-    "authors": [
-      "Adam Knight (Maintainer)"
-    ],
-    "description": "Deportes eventos en vivo. Sports live events. Futbol. Soccer.",
-    "fileSize": 118099,
-    "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "language": "mx",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://yt3.googleusercontent.com/T_d2j2xZMjAxPCehiFR6hAv7jE3swcUzfgV8wCXzv1IL7rCEDv3cgQtIxjdmLVyP6ZrSgIu0nw=s900-c-k-c0x00ffffff-no-rj",
-    "apiVersion": 1,
-    "fileHash": "sha256-032a4871294de9ec1fcf21187d7dd7fb934eaa5e233c54b5ab71a666a2accc5c"
   },
   {
     "name": "[Other] DesertStrike",
@@ -3764,28 +3723,6 @@
     "fileHash": "sha256-57e5811ca991f4fe6c27c66f4472456adc08e04c77abda5b819624eae77db789"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/8c6579fd1b029a2b4f80e2ca035efdfa279458d3/FilmFly.cs3",
-    "status": 1,
-    "version": 27,
-    "name": "[Indian] FilmFly",
-    "internalName": "FilmFly",
-    "authors": [
-      "Adam Knight (Maintainer)"
-    ],
-    "description": "FilmyFly Provider for Bollywood, South Hindi Dubbed, Hollywood Movies & Web Series",
-    "fileSize": 29907,
-    "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "language": "hi",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://img.iwebp.store/images/files/afaa901b76bc48d57a346319423035dd384208.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-f1ec51af3aa384e16db9bfb1ab947397778234fe857e9a1e97e1e9be31a1daca"
-  },
-  {
     "iconUrl": "https://i.ibb.co.com/Jjzsxm9F/cropped-lk21-1.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
@@ -4155,28 +4092,6 @@
     "iconUrl": "https://www.fullreplays.com/wp-content/uploads/2023/05/logo-ball-150x150.png",
     "apiVersion": 1,
     "fileHash": "sha256-162230f11f5d95232e35d172e4fb985839217d2563963a718349741d776b0f8b"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/6b0289627011f5a397255bae7b13db8d689e01a5/FullyMaza.cs3",
-    "status": 0,
-    "version": 7,
-    "name": "[Movies] FullyMaza",
-    "internalName": "FullyMaza",
-    "authors": [
-      "Adam Knight (Maintainer)"
-    ],
-    "fileSize": 11826,
-    "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "AnimeMovie",
-      "Cartoon"
-    ],
-    "iconUrl": "https://fibwatch.online/themes/default/img/fibwatch-logo-new.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-a7b89b264d96fc938eb7c5db91d8fa957131e476ea0b7dc357594e6c47ec9380"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/CXXX/9ed02f794ba7a0981e5f9038fe308c70b156a232/FXPrnHD.cs3",
@@ -6743,28 +6658,6 @@
     "fileHash": "sha256-3b2254838b38792f54f0b014fc8a4401a7e83f90d3d8ca12043a36b1c9c8c9b1"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/MPlayerProvider.cs3",
-    "status": 1,
-    "version": 9,
-    "name": "[Indian] MPlayerProvider",
-    "internalName": "MPlayerProvider",
-    "authors": [
-      "Adam Knight (Maintainer)"
-    ],
-    "description": "Indian Movies/Series/Kdrama(Hindi Dubbed)",
-    "fileSize": 121446,
-    "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "language": "hi",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.mxplayer.in&sz=%size%",
-    "apiVersion": 1,
-    "fileHash": "sha256-e863e5d8d88ee0c76003a9907cc4e3f268f340f260debbfea943bc200b809ace"
-  },
-  {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/Multimovies.cs3",
     "status": 1,
     "version": 15,
@@ -8591,28 +8484,6 @@
     "name": "[Asian] SemiRebahin"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/Senshi.cs3",
-    "status": 1,
-    "version": 15,
-    "name": "[Anime] Senshi",
-    "internalName": "Senshi",
-    "authors": [
-      "Adam Knight (Maintainer)"
-    ],
-    "description": "Anime with sub & dub, multi-language subtitles",
-    "fileSize": 114378,
-    "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "language": "en",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
-    ],
-    "iconUrl": "https://senshi.to/assets/Senshi_Logo-D4bDbCzd.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-c7015a11f1f6dd8afd9bbe086271807ee517e3fc928e7896c87203b3a57c7a13"
-  },
-  {
     "iconUrl": "https://www.google.com/s2/favicons?domain=serialno.tv&sz=%size%",
     "fileHash": "sha256-62576c1e8d18a095f8eb41bb792a50c4a95f5f038114de3625022290d58c1784",
     "apiVersion": 1,
@@ -9055,46 +8926,6 @@
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://streamed.pk/&size=128",
     "apiVersion": 1,
     "fileHash": "sha256-95e760b2bc6fb879495782aeb31b50bcbd1497a0ec433c143e7465fad9d32973"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/bbd6dcf1318d7c76bbf8c853ec120b857dd7df22/StreamedPk.cs3",
-    "status": 1,
-    "version": 12,
-    "name": "[Live] StreamedPk",
-    "internalName": "StreamedPk",
-    "authors": [
-      "Adam Knight (Maintainer)"
-    ],
-    "description": "ALL LIVE SPORTS WITH MULTIPLE SERVER",
-    "fileSize": 51492,
-    "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "language": "en",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://streamed.pk/favicon.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-a52a83c09e69df3f65e25791e202903982d532da3be41900b3c8024174112f29"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/7e1ca485fc5b412a614d6fd9ba9b8ff7df45cb41/StreamedProvider.cs3",
-    "status": 1,
-    "version": 2,
-    "name": "[Live] StreamedProvider",
-    "internalName": "StreamedProvider",
-    "authors": [
-      "Adam Knight (Maintainer)"
-    ],
-    "description": "Multilang live sports",
-    "fileSize": 33288,
-    "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "language": "en",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://streamed.pk/favicon.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-d785b4ad7cad4fc68fea23cfdc03a3ae43748947527d52cb7bf81f35692c7161"
   },
   {
     "iconUrl": "https://play-lh.googleusercontent.com/7geBQBtW_yN70BU81Oi2SoZvYsj5VoYrI4FmUNdqWQlchtExJb7XE_1BQysGzgJ6mBU",
@@ -10626,27 +10457,6 @@
     "iconUrl": "https://watchdrama.app/icon.png?utm_source=chatgpt.com",
     "apiVersion": 1,
     "fileHash": "sha256-e55eed26721dd2b1f342cd54c4829fa85579857720a36a53f55c5ae98b881a6d"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/6b0289627011f5a397255bae7b13db8d689e01a5/WatchMoviesPk.cs3",
-    "status": 0,
-    "version": 3,
-    "name": "[Indian] WatchMoviesPk",
-    "internalName": "WatchMoviesPk",
-    "authors": [
-      "Adam Knight (Maintainer)"
-    ],
-    "description": "Watch Online Movies in HD Print Quality Free Download,Watch Full Movies Online Bollywood Movies Download Latest Hollywood Movies in DVD Print Quality Free",
-    "fileSize": 12297,
-    "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "language": "hi",
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://www.watch-movies.com.pk/wp-content/uploads/2022/05/logo.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-0f93211265df4f50eb787705c5c22f457e0db08c11cdf3fd332a26cf0aca1ad1"
   },
   {
     "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/543c33667352605244e0d419cc09bd9e5b88660c/WatchParty.cs3",

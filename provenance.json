@@ -2171,23 +2171,6 @@
     "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Coflix.cs3"
   },
   {
-    "plugin": "Comix",
-    "originalName": "Comix",
-    "publishedName": "[Anime] Comix",
-    "category": "Anime",
-    "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 2,
-    "sourceId": "phisher",
-    "sourceName": "Phisher Repo",
-    "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "sourceIndex": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/plugins.json",
-    "originalAuthors": [
-      "phisher98"
-    ],
-    "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Comix.cs3"
-  },
-  {
     "plugin": "Contra",
     "originalName": "Contra",
     "publishedName": "[Other] Contra",
@@ -2326,23 +2309,6 @@
     ],
     "originalRepositoryUrl": "https://github.com/maarrem/cs-Kekik",
     "packageUrl": "https://raw.githubusercontent.com/maarrem/cs-Kekik/51034df969e134e1347f4a3abe1e57063474a95f/Ddizi.cs3"
-  },
-  {
-    "plugin": "DeporTVProvider",
-    "originalName": "DeporTVProvider",
-    "publishedName": "[Live] DeporTVProvider",
-    "category": "Live",
-    "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 33,
-    "sourceId": "storm-redblacker8",
-    "sourceName": "Storm-ext Fork by redblacker8",
-    "sourceRepository": "https://github.com/redblacker8/storm-ext",
-    "sourceIndex": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/plugins.json",
-    "originalAuthors": [
-      "redblacker8"
-    ],
-    "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/7e1ca485fc5b412a614d6fd9ba9b8ff7df45cb41/DeporTVProvider.cs3"
   },
   {
     "plugin": "DesertStrike",
@@ -3062,23 +3028,6 @@
     "packageUrl": "https://raw.githubusercontent.com/maarrem/cs-Kekik/51034df969e134e1347f4a3abe1e57063474a95f/FilmBip.cs3"
   },
   {
-    "plugin": "FilmFly",
-    "originalName": "FilmFly",
-    "publishedName": "[Indian] FilmFly",
-    "category": "Indian",
-    "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 27,
-    "sourceId": "desi",
-    "sourceName": "Desi Extensions",
-    "sourceRepository": "https://github.com/Faisal0786/Desi",
-    "sourceIndex": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/plugins.json",
-    "originalAuthors": [
-      "Faisal"
-    ],
-    "originalRepositoryUrl": "https://github.com/Faisal0786/Desi",
-    "packageUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/8c6579fd1b029a2b4f80e2ca035efdfa279458d3/FilmFly.cs3"
-  },
-  {
     "plugin": "Filmkita",
     "originalName": "Filmkita",
     "publishedName": "[Asian] Filmkita",
@@ -3387,23 +3336,6 @@
     ],
     "originalRepositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
     "packageUrl": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/6b0289627011f5a397255bae7b13db8d689e01a5/FullReplays.cs3"
-  },
-  {
-    "plugin": "FullyMaza",
-    "originalName": "FullyMaza",
-    "publishedName": "[Movies] FullyMaza",
-    "category": "Movies",
-    "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 7,
-    "sourceId": "redowan",
-    "sourceName": "Redowan CloudStream",
-    "sourceRepository": "https://github.com/redowan99/Redowan-CloudStream",
-    "sourceIndex": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/plugins.json",
-    "originalAuthors": [
-      "Redowan"
-    ],
-    "originalRepositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
-    "packageUrl": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/6b0289627011f5a397255bae7b13db8d689e01a5/FullyMaza.cs3"
   },
   {
     "plugin": "FXPrnHD",
@@ -5527,23 +5459,6 @@
     "packageUrl": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/6b0289627011f5a397255bae7b13db8d689e01a5/Mp4Moviez.cs3"
   },
   {
-    "plugin": "MPlayerProvider",
-    "originalName": "MPlayerProvider",
-    "publishedName": "[Indian] MPlayerProvider",
-    "category": "Indian",
-    "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 9,
-    "sourceId": "phisher",
-    "sourceName": "Phisher Repo",
-    "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "sourceIndex": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/plugins.json",
-    "originalAuthors": [
-      "Phisher98"
-    ],
-    "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/MPlayerProvider.cs3"
-  },
-  {
     "plugin": "Multimovies",
     "originalName": "Multimovies",
     "publishedName": "[Movies] Multimovies",
@@ -7045,23 +6960,6 @@
     "packageUrl": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/650c5059fb79afd8c0cf256ba6efcecdbf909c36/SemiRebahin.cs3"
   },
   {
-    "plugin": "Senshi",
-    "originalName": "Senshi",
-    "publishedName": "[Anime] Senshi",
-    "category": "Anime",
-    "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 15,
-    "sourceId": "raghav",
-    "sourceName": "raghav repo",
-    "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
-    "sourceIndex": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/plugins.json",
-    "originalAuthors": [
-      "raghav"
-    ],
-    "originalRepositoryUrl": "https://github.com/KSHITIJ8473/raghav",
-    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/Senshi.cs3"
-  },
-  {
     "plugin": "SerialnoProvider",
     "originalName": "SerialnoProvider",
     "publishedName": "[Movies] SerialnoProvider",
@@ -7418,40 +7316,6 @@
     ],
     "originalRepositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
     "packageUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/Streamed.cs3"
-  },
-  {
-    "plugin": "StreamedPk",
-    "originalName": "StreamedPk",
-    "publishedName": "[Live] StreamedPk",
-    "category": "Live",
-    "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 12,
-    "sourceId": "raghav",
-    "sourceName": "raghav repo",
-    "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
-    "sourceIndex": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/plugins.json",
-    "originalAuthors": [
-      "RAGHAV"
-    ],
-    "originalRepositoryUrl": "https://github.com/KSHITIJ8473/raghav",
-    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/bbd6dcf1318d7c76bbf8c853ec120b857dd7df22/StreamedPk.cs3"
-  },
-  {
-    "plugin": "StreamedProvider",
-    "originalName": "StreamedProvider",
-    "publishedName": "[Live] StreamedProvider",
-    "category": "Live",
-    "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 2,
-    "sourceId": "storm-redblacker8",
-    "sourceName": "Storm-ext Fork by redblacker8",
-    "sourceRepository": "https://github.com/redblacker8/storm-ext",
-    "sourceIndex": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/plugins.json",
-    "originalAuthors": [
-      "redblacker8"
-    ],
-    "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/7e1ca485fc5b412a614d6fd9ba9b8ff7df45cb41/StreamedProvider.cs3"
   },
   {
     "plugin": "StreamFlixProvider",
@@ -8698,23 +8562,6 @@
     ],
     "originalRepositoryUrl": "https://github.com/Faisal0786/Desi",
     "packageUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/ca668ada8a92f25956169adee67e9058779e06b4/WatchDrama.cs3"
-  },
-  {
-    "plugin": "WatchMoviesPk",
-    "originalName": "WatchMoviesPk",
-    "publishedName": "[Indian] WatchMoviesPk",
-    "category": "Indian",
-    "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 3,
-    "sourceId": "redowan",
-    "sourceName": "Redowan CloudStream",
-    "sourceRepository": "https://github.com/redowan99/Redowan-CloudStream",
-    "sourceIndex": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/plugins.json",
-    "originalAuthors": [
-      "salman731"
-    ],
-    "originalRepositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
-    "packageUrl": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/6b0289627011f5a397255bae7b13db8d689e01a5/WatchMoviesPk.cs3"
   },
   {
     "plugin": "WatchParty",
