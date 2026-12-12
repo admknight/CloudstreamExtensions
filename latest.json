@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-25 10:10:26 UTC",
+  "generatedAt": "2026-12-12 11:07:27 UTC",
   "providerCount": 6,
   "summary": {
     "ok": 5,
     "restricted": 0,
     "failed": 1,
-    "redirected": 2,
-    "hostChanged": 2,
+    "redirected": 3,
+    "hostChanged": 3,
     "dnsErrors": 1,
     "timeouts": 0
   },
@@ -17,14 +17,14 @@
       "url": "https://cinedoze.tv",
       "state": "ok",
       "httpStatus": 200,
-      "finalUrl": "https://cinedoze.tv",
+      "finalUrl": "https://cinedoze.me/",
       "error": "",
       "attempts": 1,
       "outcome": "ok",
-      "redirected": false,
-      "hostChanged": false,
+      "redirected": true,
+      "hostChanged": true,
       "configuredHost": "cinedoze.tv",
-      "finalHost": "cinedoze.tv"
+      "finalHost": "cinedoze.me"
     },
     {
       "module": "Cinemaluxe",
@@ -32,14 +32,14 @@
       "url": "https://cinemalux.baby",
       "state": "ok",
       "httpStatus": 200,
-      "finalUrl": "https://cinemalux.motorcycles/",
+      "finalUrl": "https://cinemalux.courses/",
       "error": "",
       "attempts": 1,
       "outcome": "ok",
       "redirected": true,
       "hostChanged": true,
       "configuredHost": "cinemalux.baby",
-      "finalHost": "cinemalux.motorcycles"
+      "finalHost": "cinemalux.courses"
     },
     {
       "module": "CinevezProvider",
@@ -92,14 +92,14 @@
       "url": "https://worldfree4u.blog",
       "state": "ok",
       "httpStatus": 200,
-      "finalUrl": "https://worldfree4u.you/",
+      "finalUrl": "https://worldfree4u.talk/",
       "error": "",
       "attempts": 1,
       "outcome": "ok",
       "redirected": true,
       "hostChanged": true,
       "configuredHost": "worldfree4u.blog",
-      "finalHost": "worldfree4u.you"
+      "finalHost": "worldfree4u.talk"
     }
   ]
 }
