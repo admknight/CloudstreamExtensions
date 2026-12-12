@@ -3201,6 +3201,23 @@
     "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/FourKHDHub.cs3"
   },
   {
+    "plugin": "FranceTV",
+    "originalName": "FranceTV",
+    "publishedName": "[Movies] FranceTV",
+    "category": "Movies",
+    "maintainer": "Adam Knight (Maintainer)",
+    "selectedVersion": 47,
+    "sourceId": "aslafy-z-replay",
+    "sourceName": "aslafy-z Stable Replay (Beta)",
+    "sourceRepository": "https://github.com/aslafy-z/cloudstream-plugins",
+    "sourceIndex": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/plugins.json",
+    "originalAuthors": [
+      "aslafy-z"
+    ],
+    "originalRepositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+    "packageUrl": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/FranceTV-v2026.10.22.47/FranceTV.cs3"
+  },
+  {
     "plugin": "FreePornVideos",
     "originalName": "FreePornVideos",
     "publishedName": "[Adult] FreePornVideos",
@@ -5800,6 +5817,23 @@
     "packageUrl": "https://raw.githubusercontent.com/phisher98/CXXX/9ed02f794ba7a0981e5f9038fe308c70b156a232/NoodleMagazineProvider.cs3"
   },
   {
+    "plugin": "Novo19",
+    "originalName": "Novo19",
+    "publishedName": "[Movies] Novo19",
+    "category": "Movies",
+    "maintainer": "Adam Knight (Maintainer)",
+    "selectedVersion": 50,
+    "sourceId": "aslafy-z-replay",
+    "sourceName": "aslafy-z Stable Replay (Beta)",
+    "sourceRepository": "https://github.com/aslafy-z/cloudstream-plugins",
+    "sourceIndex": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/plugins.json",
+    "originalAuthors": [
+      "aslafy-z"
+    ],
+    "originalRepositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+    "packageUrl": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/Novo19-v2026.10.22.50/Novo19.cs3"
+  },
+  {
     "plugin": "ObejrzyjTo",
     "originalName": "ObejrzyjTo",
     "publishedName": "[Movies] ObejrzyjTo",
@@ -7661,6 +7695,23 @@
     "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Syria-live.cs3"
   },
   {
+    "plugin": "T18",
+    "originalName": "T18",
+    "publishedName": "[Movies] T18",
+    "category": "Movies",
+    "maintainer": "Adam Knight (Maintainer)",
+    "selectedVersion": 55,
+    "sourceId": "aslafy-z-replay",
+    "sourceName": "aslafy-z Stable Replay (Beta)",
+    "sourceRepository": "https://github.com/aslafy-z/cloudstream-plugins",
+    "sourceIndex": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/plugins.json",
+    "originalAuthors": [
+      "aslafy-z"
+    ],
+    "originalRepositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+    "packageUrl": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/T18-v2026.10.22.55/T18.cs3"
+  },
+  {
     "plugin": "Tamilblasters",
     "originalName": "Tamilblasters",
     "publishedName": "[Indian] Tamilblasters",
@@ -8153,6 +8204,23 @@
     ],
     "originalRepositoryUrl": "https://github.com/DieGon7771/ItaliaInStreaming",
     "packageUrl": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/543c33667352605244e0d419cc09bd9e5b88660c/TV.cs3"
+  },
+  {
+    "plugin": "TV5MONDEPlus",
+    "originalName": "TV5MONDEPlus",
+    "publishedName": "[Movies] TV5MONDEPlus",
+    "category": "Movies",
+    "maintainer": "Adam Knight (Maintainer)",
+    "selectedVersion": 49,
+    "sourceId": "aslafy-z-replay",
+    "sourceName": "aslafy-z Stable Replay (Beta)",
+    "sourceRepository": "https://github.com/aslafy-z/cloudstream-plugins",
+    "sourceIndex": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/plugins.json",
+    "originalAuthors": [
+      "aslafy-z"
+    ],
+    "originalRepositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+    "packageUrl": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/TV5MONDEPlus-v2026.10.22.49/TV5MONDEPlus.cs3"
   },
   {
     "plugin": "TVGarden",

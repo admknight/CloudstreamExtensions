@@ -1,34 +1,73 @@
 {
-  "generatedAt": "2026-12-12 12:27:56 UTC",
+  "generatedAt": "2026-12-12 13:48:27 UTC",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
   "catalog": {
-    "plugins": 535,
-    "healthySources": 34,
+    "plugins": 539,
+    "healthySources": 35,
     "failedSources": 0,
-    "reachablePackages": 613,
+    "reachablePackages": 617,
     "packageFailures": 0
   },
   "changes": {
-    "added": 0,
+    "added": 4,
     "updated": 0,
     "unchanged": 535,
     "removed": 0
   },
   "changeDetails": {
-    "added": [],
+    "added": [
+      {
+        "plugin": "FranceTV",
+        "name": "FranceTV",
+        "version": 47,
+        "sourceId": "aslafy-z-replay",
+        "sourceName": "aslafy-z Stable Replay (Beta)",
+        "category": "Movies"
+      },
+      {
+        "plugin": "Novo19",
+        "name": "Novo19",
+        "version": 50,
+        "sourceId": "aslafy-z-replay",
+        "sourceName": "aslafy-z Stable Replay (Beta)",
+        "category": "Movies"
+      },
+      {
+        "plugin": "T18",
+        "name": "T18",
+        "version": 55,
+        "sourceId": "aslafy-z-replay",
+        "sourceName": "aslafy-z Stable Replay (Beta)",
+        "category": "Movies"
+      },
+      {
+        "plugin": "TV5MONDEPlus",
+        "name": "TV5MONDEPlus",
+        "version": 49,
+        "sourceId": "aslafy-z-replay",
+        "sourceName": "aslafy-z Stable Replay (Beta)",
+        "category": "Movies"
+      }
+    ],
     "recovered": [],
     "updated": [],
     "removed": []
   },
   "sourceChanges": {
-    "added": [],
+    "added": [
+      {
+        "id": "aslafy-z-replay",
+        "name": "aslafy-z Stable Replay (Beta)",
+        "repo": "https://github.com/aslafy-z/cloudstream-plugins"
+      }
+    ],
     "removed": [],
     "healthChanged": []
   },
   "customProviderChanges": [],
   "integrityHealth": {
-    "candidateChecked": 613,
-    "candidateAccepted": 112,
+    "candidateChecked": 617,
+    "candidateAccepted": 116,
     "immutableOldRetained": 412,
     "pinnedPreviousRecovered": 412,
     "unverifiedPreviousCarried": 11,

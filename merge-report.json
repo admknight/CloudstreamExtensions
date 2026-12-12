@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12 12:27:56 UTC",
+  "generatedAt": "2026-12-12 13:48:27 UTC",
   "maintainer": "Adam Knight",
   "shortcode": "admknight",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
@@ -7,7 +7,7 @@
   "previewPolicy": "compatibility",
   "previewOfCandidateStatus": "READY",
   "sourceHealth": {
-    "ok": 34,
+    "ok": 35,
     "failed": 0
   },
   "sourceStatus": [
@@ -486,13 +486,27 @@
       "duplicateSkipped": 6,
       "integrityExceptions": 0,
       "deferredUnverified": 0
+    },
+    {
+      "id": "aslafy-z-replay",
+      "name": "aslafy-z Stable Replay (Beta)",
+      "repo": "https://github.com/aslafy-z/cloudstream-plugins",
+      "index": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/plugins.json",
+      "priority": 40,
+      "ok": true,
+      "rawCount": 8,
+      "includedCount": 4,
+      "packageFailed": 0,
+      "duplicateSkipped": 0,
+      "integrityExceptions": 0,
+      "deferredUnverified": 0
     }
   ],
   "categoryCounts": {
     "Indian": 80,
     "Arabic": 36,
     "Adult": 74,
-    "Movies": 132,
+    "Movies": 136,
     "Other": 41,
     "Anime": 64,
     "Asian": 50,
@@ -501,14 +515,14 @@
     "Tools": 12
   },
   "previousPlugins": 535,
-  "uniquePlugins": 535,
+  "uniquePlugins": 539,
   "packageHealth": {
-    "reachable": 613,
+    "reachable": 617,
     "failed": 0
   },
   "integrityHealth": {
-    "candidateChecked": 613,
-    "candidateAccepted": 112,
+    "candidateChecked": 617,
+    "candidateAccepted": 116,
     "immutableOldRetained": 412,
     "pinnedPreviousRecovered": 412,
     "unverifiedPreviousCarried": 11,
@@ -3180,19 +3194,58 @@
   ],
   "failedPlugins": [],
   "changes": {
-    "added": 0,
+    "added": 4,
     "updated": 0,
     "unchanged": 535,
     "removed": 0
   },
   "changeDetails": {
-    "added": [],
+    "added": [
+      {
+        "plugin": "FranceTV",
+        "name": "FranceTV",
+        "version": 47,
+        "sourceId": "aslafy-z-replay",
+        "sourceName": "aslafy-z Stable Replay (Beta)",
+        "category": "Movies"
+      },
+      {
+        "plugin": "Novo19",
+        "name": "Novo19",
+        "version": 50,
+        "sourceId": "aslafy-z-replay",
+        "sourceName": "aslafy-z Stable Replay (Beta)",
+        "category": "Movies"
+      },
+      {
+        "plugin": "T18",
+        "name": "T18",
+        "version": 55,
+        "sourceId": "aslafy-z-replay",
+        "sourceName": "aslafy-z Stable Replay (Beta)",
+        "category": "Movies"
+      },
+      {
+        "plugin": "TV5MONDEPlus",
+        "name": "TV5MONDEPlus",
+        "version": 49,
+        "sourceId": "aslafy-z-replay",
+        "sourceName": "aslafy-z Stable Replay (Beta)",
+        "category": "Movies"
+      }
+    ],
     "recovered": [],
     "updated": [],
     "removed": []
   },
   "sourceChanges": {
-    "added": [],
+    "added": [
+      {
+        "id": "aslafy-z-replay",
+        "name": "aslafy-z Stable Replay (Beta)",
+        "repo": "https://github.com/aslafy-z/cloudstream-plugins"
+      }
+    ],
     "removed": [],
     "healthChanged": []
   },
@@ -11383,11 +11436,11 @@
       "fallbackAssessment": "candidate removal requires explicit review"
     }
   ],
-  "originalSourceReportDigest": "3d60e00b0786cce3bc0bcf72cb2bb65da827fbafdb02ab3a00c13898f164dfe8",
+  "originalSourceReportDigest": "b4f0e19bc66965c121e82da1b5089ee5ec77297a620d8eed396671e06ef63283",
   "inputSnapshotDigests": {
-    "candidate": "f3d1e1bd7f1fc0c98862d6bf9eb4fa38579f9d3432078e16170745f2b9ae2441",
+    "candidate": "8dca5ec403dc56c6dfd03901735f52544833088a58d4816d2fa6d7f5dafdef48",
     "previous": "a265b572717d670c918254c84da37c2ab46c0f31031757e6612adf21d384851d",
-    "candidateProvenance": "8d9d96001c5d4b3705a9b1f80ecab6693ee6141a617afebf2c8b9d8149107c2e",
+    "candidateProvenance": "a01abc8434fd245ae57d0d17dd883ad45ad6cae343459ff0cbe97b652860fd98",
     "previousProvenance": "31e8292367b81deb64526ff4ad86741b8da1b29b61e72dc446ad8e2bdcaa5417"
   },
   "trustedPolicyUpgrades": [],

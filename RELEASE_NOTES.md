@@ -1,25 +1,32 @@
 # Adam Knight Mega Repo — Production Change Notes
 
-Generated: **2026-12-12 12:27:56 UTC**
+Generated: **2026-12-12 13:48:27 UTC**
 
-Production catalog: **535 reachable plugins** · **34 healthy sources** · **0 package failures**
+Production catalog: **539 reachable plugins** · **35 healthy sources** · **0 package failures**
 
 ## Summary
 
-- Added: **0**
+- Added: **4**
 - Updated: **0**
 - Removed: **0**
 - Unchanged: **535**
 
-## Catalog changes
+## Added plugins
 
-No plugin or source changes were detected in this production refresh.
+- **FranceTV** v47 — aslafy-z Stable Replay (Beta)
+- **Novo19** v50 — aslafy-z Stable Replay (Beta)
+- **T18** v55 — aslafy-z Stable Replay (Beta)
+- **TV5MONDEPlus** v49 — aslafy-z Stable Replay (Beta)
+
+## Source changes
+
+- Added source: **aslafy-z Stable Replay (Beta)** (`aslafy-z-replay`)
 
 ## Production health
 
-- Reachable packages: **613**
+- Reachable packages: **617**
 - Package failures: **0**
-- Healthy sources: **34**
+- Healthy sources: **35**
 - Failed sources: **0**
 
 > These notes are generated automatically from the production diff. Stable releases still require explicit manual approval.
@@ -27,8 +34,8 @@ No plugin or source changes were detected in this production refresh.
 
 ## Integrity status — separate from package reachability
 
-- **613 candidate packages** inspected for declared length and SHA-256 when present.
-- **112 candidates** accepted under the published trust rules.
+- **617 candidate packages** inspected for declared length and SHA-256 when present.
+- **116 candidates** accepted under the published trust rules.
 - **11 existing plugin entries** retained with old metadata because newer upstream candidates were rejected.
 - **412 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
 - **0 unchanged legacy entries** have size-only checks without an authenticated SHA-256.

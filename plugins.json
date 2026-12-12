@@ -3927,6 +3927,27 @@
     "fileHash": "sha256-8b6b1189b27ef61b4d2e6ee87af446980ad0d43f386294dc9ecd44a360bab9ed"
   },
   {
+    "apiVersion": 1,
+    "authors": [
+      "aslafy-z",
+      "Adam Knight (Maintainer)"
+    ],
+    "description": "France 2, France 3, France 4, France 5 and franceinfo replays",
+    "fileHash": "sha256-6a3592c334daaaa9f0730d6d2c4ddc12b9ebe4333b225a19e613aa3ae96dc1d1",
+    "fileSize": 23873,
+    "internalName": "FranceTV",
+    "language": "fr",
+    "name": "[Movies] FranceTV",
+    "repositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+    "status": 3,
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/FranceTV-v2026.10.22.47/FranceTV.cs3",
+    "version": 47
+  },
+  {
     "url": "https://raw.githubusercontent.com/phisher98/CXXX/9ed02f794ba7a0981e5f9038fe308c70b156a232/FreePornVideos.cs3",
     "status": 1,
     "version": 5,
@@ -7080,6 +7101,27 @@
     "fileHash": "sha256-87591d34ab94365d195215310d3c9e2ba556301a8f31b37c5e59787fcfc80a95"
   },
   {
+    "apiVersion": 1,
+    "authors": [
+      "aslafy-z",
+      "Adam Knight (Maintainer)"
+    ],
+    "description": "NOVO19 films, documentaries and replay series",
+    "fileHash": "sha256-d561d701cab0555ae397bb4f9449c357e9c6797f29703ad712d8b49dae0bea2e",
+    "fileSize": 23238,
+    "internalName": "Novo19",
+    "language": "fr",
+    "name": "[Movies] Novo19",
+    "repositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+    "status": 3,
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/Novo19-v2026.10.22.50/Novo19.cs3",
+    "version": 50
+  },
+  {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/ObejrzyjTo.cs3",
     "status": 1,
     "version": 3,
@@ -9346,6 +9388,27 @@
     "fileHash": "sha256-48b9fa4a88c0372a6c2c756a5502bf21e8f01c7215ab2dc3daebfe259eb8e955"
   },
   {
+    "apiVersion": 1,
+    "authors": [
+      "aslafy-z",
+      "Adam Knight (Maintainer)"
+    ],
+    "description": "T18 programmes and Dailymotion replays",
+    "fileHash": "sha256-61b46a457ea8f1cb6b6303c1c1ffaff77ccfb53d34b00376dd496baf18771eab",
+    "fileSize": 22791,
+    "internalName": "T18",
+    "language": "fr",
+    "name": "[Movies] T18",
+    "repositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+    "status": 3,
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/T18-v2026.10.22.55/T18.cs3",
+    "version": 55
+  },
+  {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Tamilblasters.cs3",
     "status": 1,
     "version": 12,
@@ -9949,6 +10012,27 @@
     "iconUrl": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/refs/heads/master/TV/television.png",
     "apiVersion": 1,
     "fileHash": "sha256-33056ebe983a4d4875e7dba95f95e75c881caad29f8e89c0aa74ac674c4fbd95"
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "aslafy-z",
+      "Adam Knight (Maintainer)"
+    ],
+    "description": "TV5MONDEplus films, series and documentaries",
+    "fileHash": "sha256-d7a9fc188bce0a6916191dd4e2128b24b25740169d90c94f059555ec21d6386e",
+    "fileSize": 23323,
+    "internalName": "TV5MONDEPlus",
+    "language": "fr",
+    "name": "[Movies] TV5MONDEPlus",
+    "repositoryUrl": "https://github.com/aslafy-z/cloudstream-plugins",
+    "status": 3,
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/TV5MONDEPlus-v2026.10.22.49/TV5MONDEPlus.cs3",
+    "version": 49
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/TVGarden.cs3",
