@@ -392,6 +392,19 @@
       "name": "Tearrs Vietnamese Extension",
       "repo": "https://gitlab.com/tearrs/cloudstream-vietnamese",
       "index": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/plugins.json"
+    },
+    {
+      "id": "aslafy-z-replay",
+      "name": "aslafy-z Stable Replay (Beta)",
+      "repo": "https://github.com/aslafy-z/cloudstream-plugins",
+      "index": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/catalog-stable/plugins.json",
+      "priority": 40,
+      "include": [
+        "FranceTV",
+        "Novo19",
+        "T18",
+        "TV5MONDEPlus"
+      ]
     }
   ],
   "inactive": [

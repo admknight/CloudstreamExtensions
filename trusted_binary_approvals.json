@@ -1390,5 +1390,53 @@
     "reviewedAt": "2026-10-09",
     "reason": "Independently verified original committed manifest, original GitHub ZIP SHA-256, and byte identity with the existing mutable package in read-only GitHub Actions run 37998183977. Exact scoped legacy integrity improvement only, no change in version or status; not runtime or publisher-signature certification.",
     "evidenceUrl": "https://github.com/errorcode26/Ayu-CloudStream-Games/blob/3945b17e94a0176bf25ee527519ed427db2ce5ec/Zelda.cs3"
+  },
+  {
+    "plugin": "FranceTV",
+    "sourceId": "aslafy-z-replay",
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/FranceTV-v2026.10.22.47/FranceTV.cs3",
+    "version": 47,
+    "fileSize": 23873,
+    "fileHash": "sha256-6a3592c334daaaa9f0730d6d2c4ddc12b9ebe4333b225a19e613aa3ae96dc1d1",
+    "reviewedBy": "Owner-authorized technical review (Codex)",
+    "reviewedAt": "2026-12-12",
+    "reason": "Published stable Beta index and release asset metadata agree; exact bytes independently downloaded and checked for SHA-256, size and archive integrity. MIT license and all three production Kotlin files reviewed at b3ec146521f90252a58d7ecc7371f788ca93529b; matching publisher CI run 39829908156 succeeded. Public or anonymous broadcaster endpoints and normal CDM where required, no saved credentials, no regional or DRM bypass observed. Third-party rights and geographic availability remain service-controlled; no independent device playback or reproducible build claim.",
+    "evidenceUrl": "https://github.com/aslafy-z/cloudstream-plugins/actions/runs/39829908156"
+  },
+  {
+    "plugin": "Novo19",
+    "sourceId": "aslafy-z-replay",
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/Novo19-v2026.10.22.50/Novo19.cs3",
+    "version": 50,
+    "fileSize": 23238,
+    "fileHash": "sha256-d561d701cab0555ae397bb4f9449c357e9c6797f29703ad712d8b49dae0bea2e",
+    "reviewedBy": "Owner-authorized technical review (Codex)",
+    "reviewedAt": "2026-12-12",
+    "reason": "Published stable Beta index and release asset metadata agree; exact bytes independently downloaded and checked for SHA-256, size and archive integrity. MIT license and all three production Kotlin files reviewed at b2e313afbf02f4ea94a26e12301d898e5ecc7d04; matching publisher CI run 39834035885 succeeded. Public or anonymous broadcaster endpoints and normal CDM where required, no saved credentials, no regional or DRM bypass observed. Third-party rights and geographic availability remain service-controlled; no independent device playback or reproducible build claim.",
+    "evidenceUrl": "https://github.com/aslafy-z/cloudstream-plugins/actions/runs/39834035885"
+  },
+  {
+    "plugin": "T18",
+    "sourceId": "aslafy-z-replay",
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/T18-v2026.10.22.55/T18.cs3",
+    "version": 55,
+    "fileSize": 22791,
+    "fileHash": "sha256-61b46a457ea8f1cb6b6303c1c1ffaff77ccfb53d34b00376dd496baf18771eab",
+    "reviewedBy": "Owner-authorized technical review (Codex)",
+    "reviewedAt": "2026-12-12",
+    "reason": "Published stable Beta index and release asset metadata agree; exact bytes independently downloaded and checked for SHA-256, size and archive integrity. MIT license and all three production Kotlin files reviewed at 1b751d47eca3c713a9f8294e717dc65bcf0a6624; matching publisher CI run 39838638698 succeeded. Public or anonymous broadcaster endpoints and normal CDM where required, no saved credentials, no regional or DRM bypass observed. Third-party rights and geographic availability remain service-controlled; no independent device playback or reproducible build claim.",
+    "evidenceUrl": "https://github.com/aslafy-z/cloudstream-plugins/actions/runs/39838638698"
+  },
+  {
+    "plugin": "TV5MONDEPlus",
+    "sourceId": "aslafy-z-replay",
+    "url": "https://github.com/aslafy-z/cloudstream-plugins/releases/download/TV5MONDEPlus-v2026.10.22.49/TV5MONDEPlus.cs3",
+    "version": 49,
+    "fileSize": 23323,
+    "fileHash": "sha256-d7a9fc188bce0a6916191dd4e2128b24b25740169d90c94f059555ec21d6386e",
+    "reviewedBy": "Owner-authorized technical review (Codex)",
+    "reviewedAt": "2026-12-12",
+    "reason": "Published stable Beta index and release asset metadata agree; exact bytes independently downloaded and checked for SHA-256, size and archive integrity. MIT license and all three production Kotlin files reviewed at 0291132159785e380b4d58f940b2508222391b9c; matching publisher CI run 39833302693 succeeded. Public or anonymous broadcaster endpoints and normal CDM where required, no saved credentials, no regional or DRM bypass observed. Third-party rights and geographic availability remain service-controlled; no independent device playback or reproducible build claim.",
+    "evidenceUrl": "https://github.com/aslafy-z/cloudstream-plugins/actions/runs/39833302693"
   }
 ]

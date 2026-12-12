@@ -18,7 +18,8 @@ class LocalVerifiedSourceTests(unittest.TestCase):
     def setUpClass(cls):
         cls.source = next(s for s in merge.SOURCES if s["id"] == "local-pinned-recovery")
         cls.pins = json.loads((ROOT / "local_verified_plugins.json").read_text())
-        cls.approvals = json.loads((ROOT / "trusted_binary_approvals.json").read_text())
+        cls.approvals = [a for a in json.loads((ROOT / "trusted_binary_approvals.json").read_text())
+                         if a["sourceId"] == cls.source["id"]]
 
     def test_source_is_hundred_sixteen_checked_in_immutable_packages(self):
         items = merge.fetch_source_plugins(self.source)
