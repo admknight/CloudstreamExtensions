@@ -61,14 +61,60 @@ class ApplyReviewedRetirementsTests(unittest.TestCase):
     def test_checked_in_file_matches_removed_local_pins(self):
         data = json.loads((ROOT / "reviewed_plugin_retirements.json").read_text())
         entries = load_retirements(data)
-        names = {e["plugin"] for e in entries}
-        self.assertEqual(names, {"Extractors", "GDIndex", "OnlineMoviesHinditProvider"})
+        gone = {e["plugin"] for e in entries if e.get("basis", "package_gone") == "package_gone"}
+        self.assertEqual(gone, {"Extractors", "GDIndex", "OnlineMoviesHinditProvider"})
         pins = json.loads((ROOT / "local_verified_plugins.json").read_text())
-        self.assertFalse(names & {p["internalName"] for p in pins})
+        self.assertFalse({e["plugin"] for e in entries} & {p["internalName"] for p in pins})
         config = json.loads((ROOT / "sources.json").read_text())
         active = {s["id"] for s in config["sources"]}
         self.assertNotIn("shakzz-recovery", active)
         self.assertNotIn("manual-recovery", active)
+
+
+UPSTREAM = dict(RECORD, plugin="Senshi", sourceId="raghav", basis="upstream_dropped",
+                url="https://example.invalid/Senshi.cs3",
+                upstreamIndex="https://example.invalid/raghav/plugins.json")
+
+
+class UpstreamDroppedRetirementTests(unittest.TestCase):
+    def setUp(self):
+        self.plugins = [plugin("Senshi", UPSTREAM["url"]),
+                        plugin("Other", "https://example.invalid/Other.cs3")]
+        self.provenance = [prov("Senshi", UPSTREAM["url"], "raghav"),
+                           prov("Other", "https://example.invalid/Other.cs3", "x")]
+
+    def test_retires_when_absent_upstream_even_if_package_downloads(self):
+        kept, _, applied, _ = apply(
+            self.plugins, self.provenance, [UPSTREAM], status_of=lambda url: 200,
+            index_of=lambda url: [{"internalName": "Miruro"}])
+        self.assertEqual([p["internalName"] for p in kept], ["Other"])
+        self.assertEqual(applied[0]["basis"], "upstream_dropped")
+
+    def test_refuses_when_still_listed_upstream(self):
+        with self.assertRaises(ValueError):
+            apply(self.plugins, self.provenance, [UPSTREAM],
+                  index_of=lambda url: [{"internalName": "Senshi"}])
+
+    def test_refuses_when_upstream_index_empty_or_unusable(self):
+        for listed in ([], {}, None):
+            with self.assertRaises(ValueError):
+                apply(self.plugins, self.provenance, [UPSTREAM], index_of=lambda url, l=listed: l)
+
+    def test_requires_https_upstream_index(self):
+        bad = dict(UPSTREAM, upstreamIndex="")
+        with self.assertRaises(ValueError):
+            load_retirements({"policy": "reviewed_retirement_v1", "retirements": [bad]})
+
+    def test_checked_in_upstream_indexes_match_sources(self):
+        data = json.loads((ROOT / "reviewed_plugin_retirements.json").read_text())
+        config = json.loads((ROOT / "sources.json").read_text())
+        index = {s["id"]: s.get("index") for s in config["sources"]}
+        dropped = [e for e in load_retirements(data) if e.get("basis") == "upstream_dropped"]
+        self.assertEqual({e["plugin"] for e in dropped},
+                         {"StreamedPk", "StreamedProvider", "MPlayerProvider", "Comix",
+                          "FullyMaza", "WatchMoviesPk", "DeporTVProvider", "Senshi", "FilmFly"})
+        for entry in dropped:
+            self.assertEqual(entry["upstreamIndex"], index[entry["sourceId"]])
 
 
 class SourceQualityUnreachableSourceTests(unittest.TestCase):

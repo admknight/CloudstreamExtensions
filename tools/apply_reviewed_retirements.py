@@ -11,7 +11,12 @@ later gate still enforces "no removal" for all other plugins.
 An entry is retired only when:
 * the published record matches the reviewed version, size, hash and URL;
 * the published provenance points to the same source and package URL;
-* the package URL answers HTTP 404 or 410 right now (with --check-urls).
+* for basis "package_gone" (the default), the package URL answers HTTP 404
+  or 410 right now (with --check-urls);
+* for basis "upstream_dropped", used when the package still downloads but its
+  upstream stopped publishing it and its site is dead, the upstream index
+  named in the record answers with a plugin list that no longer contains the
+  plugin (with --check-urls).
 Anything else fails closed. Identities already absent are skipped, so the
 step is idempotent after publication.
 """
@@ -23,6 +28,7 @@ import urllib.request
 from pathlib import Path
 
 GONE_STATUSES = {404, 410}
+BASES = {"package_gone", "upstream_dropped"}
 
 
 def identity(record):
@@ -40,6 +46,16 @@ def http_status(url, timeout=30):
         return error.code
 
 
+def fetch_index(url, timeout=60):
+    request = urllib.request.Request(url, headers={"User-Agent": "MegaRepo-retirement-check"})
+    with urllib.request.urlopen(request, timeout=timeout) as response:
+        return json.loads(response.read().decode("utf-8"))
+
+
+def basis_of(entry):
+    return entry.get("basis", "package_gone")
+
+
 def load_retirements(data):
     if not isinstance(data, dict) or data.get("policy") != "reviewed_retirement_v1":
         raise ValueError("Unknown retirement policy file")
@@ -55,11 +71,16 @@ def load_retirements(data):
                       "reason", "reviewedBy", "reviewedAt"):
             if entry.get(field) in (None, ""):
                 raise ValueError(f"Retirement {key} lacks {field}")
+        if basis_of(entry) not in BASES:
+            raise ValueError(f"Retirement {key} has unknown basis")
+        if basis_of(entry) == "upstream_dropped" and \
+                not str(entry.get("upstreamIndex", "")).startswith("https://"):
+            raise ValueError(f"Retirement {key} lacks an https upstreamIndex")
         seen.add(key)
     return entries
 
 
-def apply(plugins, provenance, entries, status_of=None):
+def apply(plugins, provenance, entries, status_of=None, index_of=None):
     """Return (kept_plugins, kept_provenance, applied, skipped)."""
     if not isinstance(plugins, list) or not isinstance(provenance, list):
         raise ValueError("Published plugins/provenance must be lists")
@@ -85,12 +106,21 @@ def apply(plugins, provenance, entries, status_of=None):
         if mismatches:
             raise ValueError(f"Published {entry['plugin']} differs from its reviewed "
                              f"retirement record: {', '.join(mismatches)}")
-        if status_of is not None:
+        if basis_of(entry) == "package_gone" and status_of is not None:
             status = status_of(entry["url"])
             if status not in GONE_STATUSES:
                 raise ValueError(f"{entry['plugin']} package is not confirmed gone "
                                  f"(HTTP {status}); refusing to retire it")
-        applied.append({"plugin": entry["plugin"], "version": entry["version"],
+        if basis_of(entry) == "upstream_dropped" and index_of is not None:
+            listed = index_of(entry["upstreamIndex"])
+            if not isinstance(listed, list) or not listed:
+                raise ValueError(f"{entry['plugin']} upstream index is not a usable "
+                                 "plugin list; refusing to retire it")
+            if key in {identity(p) for p in listed if isinstance(p, dict)}:
+                raise ValueError(f"{entry['plugin']} is still published upstream; "
+                                 "refusing to retire it")
+        applied.append({"plugin": entry["plugin"], "basis": basis_of(entry),
+                        "version": entry["version"],
                         "url": entry["url"], "reason": entry["reason"],
                         "reviewedAt": entry["reviewedAt"]})
     retired = {identity(a) for a in applied}
@@ -113,7 +143,8 @@ def main(argv=None):
     entries = load_retirements(json.loads(args.retirements.read_text()))
     kept, kept_provenance, applied, skipped = apply(
         plugins, provenance, entries,
-        status_of=http_status if args.check_urls else None)
+        status_of=http_status if args.check_urls else None,
+        index_of=fetch_index if args.check_urls else None)
     if len(kept) < 50:
         raise ValueError("Retirement would leave fewer than 50 plugins")
     if applied:
