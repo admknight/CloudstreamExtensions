@@ -1,25 +1,19 @@
 # Adam Knight Mega Repo — Production Change Notes
 
-Generated: **2026-12-12 14:01:27 UTC**
+Generated: **2026-12-12 14:45:37 UTC**
 
 Production catalog: **542 reachable plugins** · **36 healthy sources** · **0 package failures**
 
 ## Summary
 
-- Added: **3**
+- Added: **0**
 - Updated: **0**
 - Removed: **0**
-- Unchanged: **539**
+- Unchanged: **542**
 
-## Added plugins
+## Catalog changes
 
-- **ARD** v5 — Bnyro German Providers (reviewed pins)
-- **C3TV** v5 — Bnyro German Providers (reviewed pins)
-- **ZDF** v1 — Bnyro German Providers (reviewed pins)
-
-## Source changes
-
-- Added source: **Bnyro German Providers (reviewed pins)** (`bnyro-german-reviewed`)
+No plugin or source changes were detected in this production refresh.
 
 ## Production health
 

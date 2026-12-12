@@ -1,12 +1,12 @@
 # Production Aggregation Status
 
-Generated: **2026-12-12 14:01:27 UTC**
+Generated: **2026-12-12 14:45:37 UTC**
 
 Candidate status: **READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW**
 
 | Available | Package failures | Active sources | Failed sources | Added | Updated | Removed |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 542 | 0 | 36 | 0 | 3 | 0 | 0 |
+| 542 | 0 | 36 | 0 | 0 | 0 | 0 |
 
 ## Integrity status — separate from package reachability
 
@@ -139,7 +139,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 69 | **[Other] AniyomiProvider** | 8 |  | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 70 | **[Anime] Anizone** | 10 | en | Anime | Phisher Repo | Unchanged |
 | 71 | **[Anime] Anv** | 1 | en | Anime, AnimeMovie, OVA | MegaRepo Verified Immutable Recovery | Unchanged |
-| 72 | **[Live] ARD** | 5 | de | Movie, TvSeries, Live | Bnyro German Providers (reviewed pins) | New (verified by candidate policy) |
+| 72 | **[Live] ARD** | 5 | de | Movie, TvSeries, Live | Bnyro German Providers (reviewed pins) | Unchanged |
 | 73 | **[Movies] AreaDocumentalProvider** | 1 | en | Movie, TvSeries | Storm-ext Fork by redblacker8 | Unchanged |
 | 74 | **[Other] AriaOfSorrow** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 75 | **[Movies] Arte** | 5 | en | Documentary | DieGon Repository | Unchanged |
@@ -163,7 +163,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 93 | **[Movies] BluPhimProvider** | 16 |  | TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 94 | **[Indian] Bollyflix** | 33 | hi | TvSeries, Movie, AsianDrama, Anime | CSX | Unchanged |
 | 95 | **[Arabic] Brstej** | 1 | ar | Anime | Re-3arabi | Unchanged |
-| 96 | **[Other] C3TV** | 5 | de | Others | Bnyro German Providers (reviewed pins) | New (verified by candidate policy) |
+| 96 | **[Other] C3TV** | 5 | de | Others | Bnyro German Providers (reviewed pins) | Unchanged |
 | 97 | **[Live] CablevisionHdProvider** | 7 | mx | Live | Storm-ext Fork by redblacker8 | Unchanged |
 | 98 | **[Live] CalcioStreaming** | 22 | it | Live | DieGon Repository | Unchanged |
 | 99 | **[Adult] Cam4** | 1 | en | NSFW | CXXX | Unchanged |
@@ -606,7 +606,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 536 | **[Other] YouTube** | 15 |  | Others | doGior's Had Enough | Unchanged |
 | 537 | **[Live] YoutubeProvider** | 1 |  | Other, Live, TvSeries | ReCloudStream Official Extensions | Unchanged |
 | 538 | **[Movies] YTS** | 11 | en | Movie, Torrent | Phisher Repo | Unchanged |
-| 539 | **[Live] ZDF** | 1 | de | Movie, TvSeries, Live, Documentary | Bnyro German Providers (reviewed pins) | New (verified by candidate policy) |
+| 539 | **[Live] ZDF** | 1 | de | Movie, TvSeries, Live, Documentary | Bnyro German Providers (reviewed pins) | Unchanged |
 | 540 | **[Indian] ZDKSerials** | 1 | hi | TvSeries | Phisher Repo | Unchanged |
 | 541 | **[Other] Zelda** | 8 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 542 | **[Indian] Zinkmovies** | 12 | hi | Movie, TvSeries, Anime | Phisher Repo | Unchanged |

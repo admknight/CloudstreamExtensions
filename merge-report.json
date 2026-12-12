@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12 14:01:27 UTC",
+  "generatedAt": "2026-12-12 14:45:37 UTC",
   "maintainer": "Adam Knight",
   "shortcode": "admknight",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
@@ -528,7 +528,7 @@
     "Sports": 2,
     "Tools": 12
   },
-  "previousPlugins": 539,
+  "previousPlugins": 542,
   "uniquePlugins": 542,
   "packageHealth": {
     "reachable": 620,
@@ -3208,50 +3208,19 @@
   ],
   "failedPlugins": [],
   "changes": {
-    "added": 3,
+    "added": 0,
     "updated": 0,
-    "unchanged": 539,
+    "unchanged": 542,
     "removed": 0
   },
   "changeDetails": {
-    "added": [
-      {
-        "plugin": "ARD",
-        "name": "ARD",
-        "version": 5,
-        "sourceId": "bnyro-german-reviewed",
-        "sourceName": "Bnyro German Providers (reviewed pins)",
-        "category": "Live"
-      },
-      {
-        "plugin": "C3TV",
-        "name": "C3TV",
-        "version": 5,
-        "sourceId": "bnyro-german-reviewed",
-        "sourceName": "Bnyro German Providers (reviewed pins)",
-        "category": "Other"
-      },
-      {
-        "plugin": "ZDF",
-        "name": "ZDF",
-        "version": 1,
-        "sourceId": "bnyro-german-reviewed",
-        "sourceName": "Bnyro German Providers (reviewed pins)",
-        "category": "Live"
-      }
-    ],
+    "added": [],
     "recovered": [],
     "updated": [],
     "removed": []
   },
   "sourceChanges": {
-    "added": [
-      {
-        "id": "bnyro-german-reviewed",
-        "name": "Bnyro German Providers (reviewed pins)",
-        "repo": "https://github.com/Bnyro/GermanProviders"
-      }
-    ],
+    "added": [],
     "removed": [],
     "healthChanged": []
   },
@@ -11442,12 +11411,12 @@
       "fallbackAssessment": "candidate removal requires explicit review"
     }
   ],
-  "originalSourceReportDigest": "481981ba36e92ca3a2015970311c9b90b3db504be12b7d746657af5e5865245b",
+  "originalSourceReportDigest": "78eafc9c5def9182df8daadccfbe552b25937eb6f27e2629be303f30d3ddd749",
   "inputSnapshotDigests": {
     "candidate": "4c2520465d30cea225f0c25cbeaffc64096120e38dbe208668890185dba388ac",
-    "previous": "506630e86db15fcc35bf33ca9dd88ef38c7d4018d62fd62144d325b0c3bce434",
+    "previous": "650c120f37a27df74ffa5fdc7efee61a5141a375a1b1dba03a5cdc612dfc65bb",
     "candidateProvenance": "4d0da82ca15f95628f980b11d66df0b7482fb19c222894accb9bce4b74485e03",
-    "previousProvenance": "d42b83f988598cac4320359b572c70bbf343da35c1cbf13b7ef8c3d1d4a018bf"
+    "previousProvenance": "105675e211b9df060e4cb00f41cacd327ec93c4e2af7ca017e246381afc33304"
   },
   "trustedPolicyUpgrades": [],
   "releaseEligible": true,
