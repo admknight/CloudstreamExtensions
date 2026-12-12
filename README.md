@@ -11,8 +11,8 @@
   <a href="https://github.com/admknight/CloudstreamExtensions/actions/workflows/health.yml">
     <img src="https://github.com/admknight/CloudstreamExtensions/actions/workflows/health.yml/badge.svg?branch=master" alt="Custom Provider Health">
   </a>
-  <img src="https://img.shields.io/badge/plugins-539-2ea44f?style=flat-square" alt="539 plugins">
-  <img src="https://img.shields.io/badge/sources-35-blue?style=flat-square" alt="35 active sources">
+  <img src="https://img.shields.io/badge/plugins-542-2ea44f?style=flat-square" alt="542 plugins">
+  <img src="https://img.shields.io/badge/sources-36-blue?style=flat-square" alt="36 active sources">
   <img src="https://img.shields.io/badge/package%20failures-0-brightgreen?style=flat-square" alt="0 package failures">
   <a href="https://github.com/admknight/CloudstreamExtensions/stargazers">
     <img src="https://img.shields.io/github/stars/admknight/CloudstreamExtensions?style=flat-square" alt="GitHub stars">
@@ -78,16 +78,16 @@ This shortcode and manifest load the **entire published catalog**, not a persona
 
 ## 📊 Current dashboard
 
-Last successful refresh: **2026-12-12 13:48:27 UTC**
+Last successful refresh: **2026-12-12 14:01:27 UTC**
 
 | Available | Package failures | Active sources | Failed sources | Added | Updated | Removed |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 539 | 0 | 35 | 0 | 4 | 0 | 0 |
+| 542 | 0 | 36 | 0 | 3 | 0 | 0 |
 
 ## Integrity status — separate from package reachability
 
-- **617 candidate packages** inspected for declared length and SHA-256 when present.
-- **116 candidates** accepted under the published trust rules.
+- **620 candidate packages** inspected for declared length and SHA-256 when present.
+- **119 candidates** accepted under the published trust rules.
 - **11 existing plugin entries** retained with old metadata because newer upstream candidates were rejected.
 - **412 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
 - **0 unchanged legacy entries** have size-only checks without an authenticated SHA-256.
@@ -104,11 +104,11 @@ Plugins are grouped with a display-name prefix in CloudStream. The prefix change
 | 🇮🇳 **Indian** | `[Indian]` | 80 |
 | 🌙 **Arabic** | `[Arabic]` | 36 |
 | 🌏 **Asian** | `[Asian]` | 50 |
-| 📡 **Live** | `[Live]` | 44 |
+| 📡 **Live** | `[Live]` | 46 |
 | 🏟️ **Sports** | `[Sports]` | 2 |
 | 🛠️ **Tools** | `[Tools]` | 12 |
 | 🔞 **Adult** | `[Adult]` | 74 |
-| 📦 **Other** | `[Other]` | 41 |
+| 📦 **Other** | `[Other]` | 42 |
 
 ### Source health
 
@@ -149,6 +149,7 @@ Plugins are grouped with a display-name prefix in CloudStream. The prefix change
 | [Aniyomi Compat](https://github.com/CranberrySoup/AniyomiCompatExtension) | ✅ OK | 1 | 0 | 0 | 1 |
 | [Tearrs Vietnamese Extension](https://gitlab.com/tearrs/cloudstream-vietnamese) | ✅ OK | 7 | 1 | 0 | 6 |
 | [aslafy-z Stable Replay (Beta)](https://github.com/aslafy-z/cloudstream-plugins) | ✅ OK | 8 | 4 | 0 | 0 |
+| [Bnyro German Providers (reviewed pins)](https://github.com/Bnyro/GermanProviders) | ✅ OK | 3 | 3 | 0 | 0 |
 
 ### Package failures
 
@@ -160,7 +161,7 @@ A package is considered reachable when its published .cs3 URL responds successfu
 
 ## 📦 Plugins by section
 
-**539 plugins are currently published and package-reachable.**
+**542 plugins are currently published and package-reachable.**
 
 ### 🎬 Movies — 136 plugins
 
@@ -211,7 +212,7 @@ CloudStream display prefix: `[Movies]`
 | 41 | **FilmModu** | 15 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 42 | **Flixlatam** | 11 | mx | Movie | cs-karma | Unchanged |
 | 43 | **FourKHDHub** | 41 | en | Movie, TvSeries | Phisher Repo | Unchanged |
-| 44 | **FranceTV** | 47 | fr | TvSeries, Movie | aslafy-z Stable Replay (Beta) | New (verified by candidate policy) |
+| 44 | **FranceTV** | 47 | fr | TvSeries, Movie | aslafy-z Stable Replay (Beta) | Unchanged |
 | 45 | **FshareProvider** | 35 |  | Anime, TvSeries, Movie | Tearrs Vietnamese Extension | Unchanged |
 | 46 | **FullHDFilm** | 35 | tr | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 47 | **FullHDFilmizlesene** | 27 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
@@ -246,7 +247,7 @@ CloudStream display prefix: `[Movies]`
 | 76 | **Netcinez** | 5 | pt-br | Movie, TvSeries | Phisher Repo | Unchanged |
 | 77 | **NetflixMirrorProvider** | 44 |  | Movie, TvSeries, AsianDrama, Anime | MegaRepo Verified Immutable Recovery | Unchanged |
 | 78 | **NetNaija** | 23 | en | Movie, TvSeries, Anime, AnimeMovie, OVA | raghav repo | Unchanged |
-| 79 | **Novo19** | 50 | fr | TvSeries, Movie | aslafy-z Stable Replay (Beta) | New (verified by candidate policy) |
+| 79 | **Novo19** | 50 | fr | TvSeries, Movie | aslafy-z Stable Replay (Beta) | Unchanged |
 | 80 | **ObejrzyjTo** | 3 | pl | Movie, TvSeries | Phisher Repo | Unchanged |
 | 81 | **OHiTVProvider** | 2 |  | TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 82 | **OK** | 9 | ru | Movie, TvSeries | cs-karma | Unchanged |
@@ -278,14 +279,14 @@ CloudStream display prefix: `[Movies]`
 | 108 | **Supercartoons** | 2 | en | Cartoon | cs-karma | Unchanged |
 | 109 | **SuperFilmGeldi** | 22 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 110 | **SuperStream** | 38 | en | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Unchanged |
-| 111 | **T18** | 55 | fr | TvSeries, Movie | aslafy-z Stable Replay (Beta) | New (verified by candidate policy) |
+| 111 | **T18** | 55 | fr | TvSeries, Movie | aslafy-z Stable Replay (Beta) | Unchanged |
 | 112 | **TheMoviesFlix** | 28 | en | Movie, TvSeries | raghav repo | Unchanged |
 | 113 | **TLCtr** | 19 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 114 | **Topstreamfilm** | 9 | de | Movie, TvSeries | Phisher Repo | Unchanged |
 | 115 | **TorraStream** | 97 | en | Movie, Torrent, AsianDrama, TvSeries, Anime | Phisher Repo | Unchanged |
 | 116 | **TorrentsV1** | 22 | en | Anime, AnimeMovie, OVA, Movie, TvSeries, Torrent | MegaRepo Verified Immutable Recovery | Unchanged |
 | 117 | **TRasyalog** | 52 | tr | TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
-| 118 | **TV5MONDEPlus** | 49 | fr | TvSeries, Movie | aslafy-z Stable Replay (Beta) | New (verified by candidate policy) |
+| 118 | **TV5MONDEPlus** | 49 | fr | TvSeries, Movie | aslafy-z Stable Replay (Beta) | Unchanged |
 | 119 | **TvPhimProvider** | 11 |  | Anime, TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 120 | **UAFlixProvider** | 27 | uk | Anime, Cartoon, Movie, TvSeries | CakesTwix UK/UA | Unchanged |
 | 121 | **UakinoProvider** | 39 | uk | Anime, TvSeries, Movie, AsianDrama | CakesTwix UK/UA | Unchanged |
@@ -563,56 +564,58 @@ CloudStream display prefix: `[Asian]`
 | 49 | **WGFilm21** | 1 | id | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 50 | **YlnimeProvider** | 6 | id | Anime, TvSeries, Movie | TheAlyss Repo | Unchanged |
 
-### 📡 Live — 44 plugins
+### 📡 Live — 46 plugins
 
 CloudStream display prefix: `[Live]`
 
 | # | Plugin | Ver. | Lang | Types | Source | Change |
 | ---: | --- | ---: | --- | --- | --- | --- |
-| 1 | **BasketballReplays** | 6 | en | Live | cs-karma | Unchanged |
-| 2 | **BdixBdipTV** | 10 | bn | Live | Redowan CloudStream | Unchanged |
-| 3 | **BdixCloudTV** | 6 | bn | Live | Redowan CloudStream | Unchanged |
-| 4 | **BdixMyMovieBazarTV** | 6 | bn | Live | Redowan CloudStream | Deferred: previous metadata, unverified upstream bytes |
-| 5 | **BdixRoarZoneTV** | 6 | bn | Live | Redowan CloudStream | Deferred: previous metadata, unverified upstream bytes |
-| 6 | **CablevisionHdProvider** | 7 | mx | Live | Storm-ext Fork by redblacker8 | Unchanged |
-| 7 | **CalcioStreaming** | 22 | it | Live | DieGon Repository | Unchanged |
-| 8 | **CanliTV** | 10 | tr | Live | MegaRepo Verified Immutable Recovery | Unchanged |
-| 9 | **CricifyProvider** | 78 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 10 | **DamiTVProvider** | 32 | en | Live | raghav repo | Unchanged |
-| 11 | **Footballia** | 9 | en | Live | cs-karma | Unchanged |
-| 12 | **FullMatchShows** | 2 | en | Movie, Others, live | Re-3arabi | Unchanged |
-| 13 | **FullRaces** | 16 | en | Live, Others | cs-karma | Unchanged |
-| 14 | **Huhu** | 7 |  | Live | DieGon Repository | Unchanged |
-| 15 | **InatBox** | 24 | tr | Movie, TvSeries, Live | MegaRepo Verified Immutable Recovery | Unchanged |
-| 16 | **IndianTVProvider** | 6 |  | Live | MegaRepo Verified Immutable Recovery | Unchanged |
-| 17 | **IPTV** | 1 |  | Live | doGior's Had Enough | Unchanged |
-| 18 | **IPTVPlayer** | 9 | hi | Live | Phisher Repo | Unchanged |
-| 19 | **IPTVProvider** | 9 |  | Live | MegaRepo Verified Immutable Recovery | Unchanged |
-| 20 | **IzziGoProvider** | 18 | mx | Movie, TvSeries, Live | Storm-ext Fork by redblacker8 | Unchanged |
-| 21 | **LIVETVProvider** | 47 | en | Live | raghav repo | Unchanged |
-| 22 | **LivXowProvider** | 27 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 23 | **NetNaija-box** | 8 | en | Movie, TvSeries, Live | raghav repo | Unchanged |
-| 24 | **PlayFyProvider** | 21 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 25 | **PlayZTVProvider** | 49 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 26 | **PublicSportsIPTV** | 5 | en | Live | Phisher Repo | Unchanged |
-| 27 | **QuickIPTV** | 8 | en | Live | Phisher Repo | Unchanged |
-| 28 | **RadioIndiaProvider** | 35 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 29 | **RecTV** | 97 | tr | Movie, Live, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
-| 30 | **ReplayZone** | 4 | en | Live | raghav repo | Deferred: previous metadata, unverified upstream bytes |
-| 31 | **SKTechProvider** | 65 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 32 | **SportzxProvider** | 33 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 33 | **StreamCenter** | 14 | it | TvSeries, Movie, AsianDrama, Anime, Torrent, Live, Others | doGior's Had Enough | Unchanged |
-| 34 | **Streamed** | 31 | en | Live | cs-karma | Unchanged |
-| 35 | **Syrialive** | 1 | ar | TvSeries, Live | Re-3arabi | Unchanged |
-| 36 | **TamilUltraProvider** | 42 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 37 | **TV** | 5 |  | Live | DieGon Repository | Unchanged |
-| 38 | **TVGarden** | 12 | en | Live | cs-karma | Unchanged |
-| 39 | **TwitchProvider** | 2 |  | Live | ReCloudStream Official Extensions | Unchanged |
-| 40 | **Vavoo** | 7 |  | Live | doGior's Had Enough | Unchanged |
-| 41 | **WatchWrestling** | 20 | en | Live | cs-karma | Unchanged |
-| 42 | **XtreamIPTVProvider** | 1 |  | Live | MegaRepo Verified Immutable Recovery | Unchanged |
-| 43 | **Yacintv** | 1 | ar | TvSeries, Live, Movie | Re-3arabi | Unchanged |
-| 44 | **YoutubeProvider** | 1 |  | Other, Live, TvSeries | ReCloudStream Official Extensions | Unchanged |
+| 1 | **ARD** | 5 | de | Movie, TvSeries, Live | Bnyro German Providers (reviewed pins) | New (verified by candidate policy) |
+| 2 | **BasketballReplays** | 6 | en | Live | cs-karma | Unchanged |
+| 3 | **BdixBdipTV** | 10 | bn | Live | Redowan CloudStream | Unchanged |
+| 4 | **BdixCloudTV** | 6 | bn | Live | Redowan CloudStream | Unchanged |
+| 5 | **BdixMyMovieBazarTV** | 6 | bn | Live | Redowan CloudStream | Deferred: previous metadata, unverified upstream bytes |
+| 6 | **BdixRoarZoneTV** | 6 | bn | Live | Redowan CloudStream | Deferred: previous metadata, unverified upstream bytes |
+| 7 | **CablevisionHdProvider** | 7 | mx | Live | Storm-ext Fork by redblacker8 | Unchanged |
+| 8 | **CalcioStreaming** | 22 | it | Live | DieGon Repository | Unchanged |
+| 9 | **CanliTV** | 10 | tr | Live | MegaRepo Verified Immutable Recovery | Unchanged |
+| 10 | **CricifyProvider** | 78 | ta | Live | CNC Repo (All Language) | Unchanged |
+| 11 | **DamiTVProvider** | 32 | en | Live | raghav repo | Unchanged |
+| 12 | **Footballia** | 9 | en | Live | cs-karma | Unchanged |
+| 13 | **FullMatchShows** | 2 | en | Movie, Others, live | Re-3arabi | Unchanged |
+| 14 | **FullRaces** | 16 | en | Live, Others | cs-karma | Unchanged |
+| 15 | **Huhu** | 7 |  | Live | DieGon Repository | Unchanged |
+| 16 | **InatBox** | 24 | tr | Movie, TvSeries, Live | MegaRepo Verified Immutable Recovery | Unchanged |
+| 17 | **IndianTVProvider** | 6 |  | Live | MegaRepo Verified Immutable Recovery | Unchanged |
+| 18 | **IPTV** | 1 |  | Live | doGior's Had Enough | Unchanged |
+| 19 | **IPTVPlayer** | 9 | hi | Live | Phisher Repo | Unchanged |
+| 20 | **IPTVProvider** | 9 |  | Live | MegaRepo Verified Immutable Recovery | Unchanged |
+| 21 | **IzziGoProvider** | 18 | mx | Movie, TvSeries, Live | Storm-ext Fork by redblacker8 | Unchanged |
+| 22 | **LIVETVProvider** | 47 | en | Live | raghav repo | Unchanged |
+| 23 | **LivXowProvider** | 27 | ta | Live | CNC Repo (All Language) | Unchanged |
+| 24 | **NetNaija-box** | 8 | en | Movie, TvSeries, Live | raghav repo | Unchanged |
+| 25 | **PlayFyProvider** | 21 | ta | Live | CNC Repo (All Language) | Unchanged |
+| 26 | **PlayZTVProvider** | 49 | ta | Live | CNC Repo (All Language) | Unchanged |
+| 27 | **PublicSportsIPTV** | 5 | en | Live | Phisher Repo | Unchanged |
+| 28 | **QuickIPTV** | 8 | en | Live | Phisher Repo | Unchanged |
+| 29 | **RadioIndiaProvider** | 35 | ta | Live | CNC Repo (All Language) | Unchanged |
+| 30 | **RecTV** | 97 | tr | Movie, Live, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
+| 31 | **ReplayZone** | 4 | en | Live | raghav repo | Deferred: previous metadata, unverified upstream bytes |
+| 32 | **SKTechProvider** | 65 | ta | Live | CNC Repo (All Language) | Unchanged |
+| 33 | **SportzxProvider** | 33 | ta | Live | CNC Repo (All Language) | Unchanged |
+| 34 | **StreamCenter** | 14 | it | TvSeries, Movie, AsianDrama, Anime, Torrent, Live, Others | doGior's Had Enough | Unchanged |
+| 35 | **Streamed** | 31 | en | Live | cs-karma | Unchanged |
+| 36 | **Syrialive** | 1 | ar | TvSeries, Live | Re-3arabi | Unchanged |
+| 37 | **TamilUltraProvider** | 42 | ta | Live | CNC Repo (All Language) | Unchanged |
+| 38 | **TV** | 5 |  | Live | DieGon Repository | Unchanged |
+| 39 | **TVGarden** | 12 | en | Live | cs-karma | Unchanged |
+| 40 | **TwitchProvider** | 2 |  | Live | ReCloudStream Official Extensions | Unchanged |
+| 41 | **Vavoo** | 7 |  | Live | doGior's Had Enough | Unchanged |
+| 42 | **WatchWrestling** | 20 | en | Live | cs-karma | Unchanged |
+| 43 | **XtreamIPTVProvider** | 1 |  | Live | MegaRepo Verified Immutable Recovery | Unchanged |
+| 44 | **Yacintv** | 1 | ar | TvSeries, Live, Movie | Re-3arabi | Unchanged |
+| 45 | **YoutubeProvider** | 1 |  | Other, Live, TvSeries | ReCloudStream Official Extensions | Unchanged |
+| 46 | **ZDF** | 1 | de | Movie, TvSeries, Live, Documentary | Bnyro German Providers (reviewed pins) | New (verified by candidate policy) |
 
 ### 🏟️ Sports — 2 plugins
 
@@ -723,7 +726,7 @@ CloudStream display prefix: `[Adult]`
 | 73 | **YesPornPlease** | 7 | en | NSFW | CXXX | Unchanged |
 | 74 | **YMaal** | 1 | hi | NSFW | CXXX | Unchanged |
 
-### 📦 Other — 41 plugins
+### 📦 Other — 42 plugins
 
 CloudStream display prefix: `[Other]`
 
@@ -733,43 +736,44 @@ CloudStream display prefix: `[Other]`
 | 2 | **AniyomiProvider** | 8 |  | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 3 | **AriaOfSorrow** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 4 | **AvatarAirbender** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 5 | **Castlevania** | 8 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 6 | **Contra** | 10 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 7 | **Cross-Device Sync** | 9 |  |  | MegaRepo Verified Immutable Recovery | Unchanged |
-| 8 | **DailymotionProvider** | 4 |  | Others | ReCloudStream Official Extensions | Unchanged |
-| 9 | **DesertStrike** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 10 | **Doom** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 11 | **FlappyBird** | 8 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 12 | **Game2048** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 13 | **GoldenAudiobook** | 36 | en | Others | CNC Repo (All Language) | Unchanged |
-| 14 | **GoldenAudiobooks** | 1 | en | Others | Phisher Repo | Unchanged |
-| 15 | **IfsaLog** | 3 | tr | NSFW | MegaRepo Verified Immutable Recovery | Unchanged |
-| 16 | **InternetArchiveProvider** | 1 |  | Others | ReCloudStream Official Extensions | Unchanged |
-| 17 | **InvidiousProvider** | 9 |  | Others | ReCloudStream Official Extensions | Unchanged |
-| 18 | **JackieChan** | 4 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 19 | **JPFilms** | 10 | en | AsianDrama | cs-karma | Unchanged |
-| 20 | **KissKH** | 5 | en | AsianDrama | cs-karma | Unchanged |
-| 21 | **LibriVoxAudiobook** | 36 | en | Others | CNC Repo (All Language) | Unchanged |
-| 22 | **LittleMermaid** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 23 | **MedalOfHonor** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 24 | **Megakino** | 6 | de | Movie,Anime,Cartoon | Phisher Repo | Unchanged |
-| 25 | **MegaProvider** | 2 | en |  | MegaRepo Verified Immutable Recovery | Unchanged |
-| 26 | **MetalSlugAdvance** | 7 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 27 | **MinishCap** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 28 | **MonPlayerProvider** | 9 |  | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 29 | **Nebula** | 1 | en | Others | doGior's Had Enough | Unchanged |
-| 30 | **OnePiece** | 16 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 31 | **OnShort** | 4 | en | AsianDrama | cs-karma | Unchanged |
-| 32 | **Pokemon** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 33 | **PrinceOfPersia** | 10 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 34 | **SeriousSam** | 4 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 35 | **SuperMario** | 14 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 36 | **TekkenAdvance** | 7 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 37 | **TombRaider** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 38 | **Ultima** | 65 | en | All | Phisher Repo | Unchanged |
-| 39 | **UltimaBeta** | 7 | en | All | MegaRepo Verified Immutable Recovery | Unchanged |
-| 40 | **YouTube** | 15 |  | Others | doGior's Had Enough | Unchanged |
-| 41 | **Zelda** | 8 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 5 | **C3TV** | 5 | de | Others | Bnyro German Providers (reviewed pins) | New (verified by candidate policy) |
+| 6 | **Castlevania** | 8 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 7 | **Contra** | 10 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 8 | **Cross-Device Sync** | 9 |  |  | MegaRepo Verified Immutable Recovery | Unchanged |
+| 9 | **DailymotionProvider** | 4 |  | Others | ReCloudStream Official Extensions | Unchanged |
+| 10 | **DesertStrike** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 11 | **Doom** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 12 | **FlappyBird** | 8 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 13 | **Game2048** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 14 | **GoldenAudiobook** | 36 | en | Others | CNC Repo (All Language) | Unchanged |
+| 15 | **GoldenAudiobooks** | 1 | en | Others | Phisher Repo | Unchanged |
+| 16 | **IfsaLog** | 3 | tr | NSFW | MegaRepo Verified Immutable Recovery | Unchanged |
+| 17 | **InternetArchiveProvider** | 1 |  | Others | ReCloudStream Official Extensions | Unchanged |
+| 18 | **InvidiousProvider** | 9 |  | Others | ReCloudStream Official Extensions | Unchanged |
+| 19 | **JackieChan** | 4 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 20 | **JPFilms** | 10 | en | AsianDrama | cs-karma | Unchanged |
+| 21 | **KissKH** | 5 | en | AsianDrama | cs-karma | Unchanged |
+| 22 | **LibriVoxAudiobook** | 36 | en | Others | CNC Repo (All Language) | Unchanged |
+| 23 | **LittleMermaid** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 24 | **MedalOfHonor** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 25 | **Megakino** | 6 | de | Movie,Anime,Cartoon | Phisher Repo | Unchanged |
+| 26 | **MegaProvider** | 2 | en |  | MegaRepo Verified Immutable Recovery | Unchanged |
+| 27 | **MetalSlugAdvance** | 7 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 28 | **MinishCap** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 29 | **MonPlayerProvider** | 9 |  | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 30 | **Nebula** | 1 | en | Others | doGior's Had Enough | Unchanged |
+| 31 | **OnePiece** | 16 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 32 | **OnShort** | 4 | en | AsianDrama | cs-karma | Unchanged |
+| 33 | **Pokemon** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 34 | **PrinceOfPersia** | 10 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 35 | **SeriousSam** | 4 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 36 | **SuperMario** | 14 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 37 | **TekkenAdvance** | 7 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 38 | **TombRaider** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
+| 39 | **Ultima** | 65 | en | All | Phisher Repo | Unchanged |
+| 40 | **UltimaBeta** | 7 | en | All | MegaRepo Verified Immutable Recovery | Unchanged |
+| 41 | **YouTube** | 15 |  | Others | doGior's Had Enough | Unchanged |
+| 42 | **Zelda** | 8 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 
 
 Source duplicate decisions below describe initial upstream selection; the guarded integrity gate may defer that candidate or preserve a verified older binary.
