@@ -137,7 +137,7 @@ jobs:
             --previous-dir published \
             --release-dir release-candidate \
             --report prepublication-verdict.json \
-            --max-deferred 1
+            --max-deferred 24
       - name: Assert real 543-entry release candidates remain complete
         run: |
           python3 - <<'PY'

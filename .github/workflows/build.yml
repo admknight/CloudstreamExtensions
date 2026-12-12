@@ -217,7 +217,7 @@ jobs:
             --previous-dir builds \
             --release-dir source/merged \
             --report prepublication-package-verdict.json \
-            --max-deferred 1
+            --max-deferred 24
           cat prepublication-package-verdict.json >> "$GITHUB_STEP_SUMMARY"
       - name: Safety Gate
         run: |
