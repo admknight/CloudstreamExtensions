@@ -9,6 +9,9 @@ existing identity may be removed or modified by this source registration.
 
 ## RandomEpisode — admit exact v1 only
 
+Review date is December 12 UTC (December 13 PKT), consistent with the
+existing approval gate comparing against the CI runner date.
+
 - [Source commit](https://github.com/ahandro1/cloudstream-random-episode-plugin/tree/70587ac97bf676ff1c3879abbe651209202d0ca6);
   [GPL-3.0 license](https://github.com/ahandro1/cloudstream-random-episode-plugin/blob/70587ac97bf676ff1c3879abbe651209202d0ca6/LICENSE),
   identical to [retained GPL text](licenses/GPL-3.0.txt). Author and original
