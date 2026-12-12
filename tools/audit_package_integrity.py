@@ -222,6 +222,16 @@ def audit(*, only='', full=False, buckets=6, slot=None, fetcher=None, downloader
                 source_errors.append({'sourceId': source_id, 'error': f'{type(exc).__name__}: {exc}'})
     diffs = compare_catalog(published, provenance, sources, upstream_catalogs)
     to_check = published if full or only else select_rotation(published, chosen_slot, buckets)
+    if guarded_release_report is not None:
+        # Every plugin held back from its upstream is byte-checked on every run,
+        # not only in its rotation slot.
+        held_report = json.loads(Path(guarded_release_report).read_text(encoding='utf-8'))
+        held = {str(h.get('plugin') or '').casefold()
+                for h in held_report.get('deferredUnverified') or [] if isinstance(h, dict)}
+        chosen = {plugin_identity(p) for p in to_check}
+        to_check = list(to_check) + [p for p in published
+                                     if plugin_identity(p) in held
+                                     and plugin_identity(p) not in chosen]
     packages = []
     with ThreadPoolExecutor(max_workers=8) as pool:
         futures = {pool.submit(verify_package, p, downloader): plugin_identity(p) for p in to_check}

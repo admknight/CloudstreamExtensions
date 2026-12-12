@@ -151,9 +151,20 @@ class GuardedClassificationTests(unittest.TestCase):
         self.assertEqual(result["guardedHourlyClassification"]["knownCount"], 1)
         self.assertEqual(result["scan"]["failed"], 1)
 
-    def test_source_status_change_never_masked(self):
+    def test_source_status_change_is_reported_pending_not_hidden(self):
         result = offline_audit(mutate=lambda old, new, src, r:
                                new.update(status=0))
+        c = result["guardedHourlyClassification"]
+        self.assertTrue(result["pass"])
+        self.assertEqual(c["knownCount"], 0)
+        self.assertEqual(c["pendingUntrustedUpstreamCount"], 1)
+        self.assertIn("UNTRUSTED_UPSTREAM_PENDING", result["verdict"])
+
+    def test_status_change_with_unverified_fallback_still_fails(self):
+        def mutate(old, new, src, r):
+            new.update(status=0)
+            r["quarantineIncidents"][0]["fallbackVerified"] = False
+        result = offline_audit(mutate=mutate)
         self.assertFalse(result["pass"])
         self.assertEqual(result["guardedHourlyClassification"]["unexpectedCount"], 1)
 
@@ -215,6 +226,127 @@ class GuardedClassificationTests(unittest.TestCase):
         r["uniquePlugins"] = 547
         with self.assertRaisesRegex(ValueError, "guarded publication assurance"):
             classify_drift([old], [origin], r, differences(old, changed, origin))
+
+
+def held_fixture(*, url=PIN, reason="previous_absent_from_candidate", extra=0):
+    old, _, origin, r = fixture()
+    old["url"] = url
+    origin["packageUrl"] = url
+    r["quarantineIncidents"] = []
+    r["integrityHealth"]["pinnedPreviousRecovered"] = 0
+    r["deferredUnverified"] = [{"plugin": "Demo", "sourceId": "demo", "reason": reason,
+                                "url": url}]
+    r["deferredUnverified"] += [{"plugin": f"Ghost{i}", "sourceId": "demo",
+                                 "reason": reason, "url": url} for i in range(extra)]
+    r["integrityHealth"]["unverifiedPreviousCarried"] = len(r["deferredUnverified"])
+    drift = [{"plugin": "demo", "problem": "missing_upstream", "sourceId": "demo"}]
+    return old, origin, r, drift
+
+
+class DocumentedHoldTests(unittest.TestCase):
+    def test_pinned_documented_hold_is_known_not_failure(self):
+        old, origin, r, drift = held_fixture()
+        c = classify_drift([old], [origin], r, drift)
+        self.assertEqual((c["knownCount"], c["unexpectedCount"]), (1, 0))
+        self.assertEqual(c["unverifiedMutableHeldCount"], 0)
+        self.assertEqual(c["documentedHolds"], ["demo"])
+
+    def test_hold_with_mutable_url_still_fails(self):
+        old, origin, r, drift = held_fixture(url=UNPIN)
+        c = classify_drift([old], [origin], r, drift)
+        self.assertEqual(c["unexpectedCount"], 1)
+        self.assertEqual(c["unverifiedMutableHeldCount"], 1)
+
+    def test_hold_with_other_reason_still_fails(self):
+        old, origin, r, drift = held_fixture(reason="something_else")
+        c = classify_drift([old], [origin], r, drift)
+        self.assertEqual(c["unverifiedMutableHeldCount"], 1)
+
+    def test_hold_url_not_matching_published_still_fails(self):
+        old, origin, r, drift = held_fixture()
+        r["deferredUnverified"][0]["url"] = PIN.replace("Demo.cs3", "Other.cs3")
+        c = classify_drift([old], [origin], r, drift)
+        self.assertEqual(c["unverifiedMutableHeldCount"], 1)
+
+    def test_more_holds_than_build_ceiling_fail(self):
+        old, origin, r, drift = held_fixture(extra=24)
+        c = classify_drift([old], [origin], r, drift)
+        self.assertEqual(c["documentedHoldCount"], 0)
+        self.assertEqual(c["unverifiedMutableHeldCount"], 25)
+
+    def test_holds_no_longer_mark_other_drift_unexpected(self):
+        old, changed, origin, r = fixture()
+        r["deferredUnverified"] = [{"plugin": "Demo", "sourceId": "demo",
+                                    "reason": "previous_absent_from_candidate", "url": PIN}]
+        r["integrityHealth"]["unverifiedPreviousCarried"] = 1
+        c = classify_drift([old], [origin], r, differences(old, changed, origin))
+        self.assertEqual(c["unexpectedCount"], 0)
+
+    def test_held_plugin_is_byte_checked_outside_its_rotation_slot(self):
+        def mutate(old, new, src, r):
+            r["deferredUnverified"] = [{"plugin": "Demo", "sourceId": "demo",
+                                        "reason": "previous_absent_from_candidate", "url": PIN}]
+            r["integrityHealth"]["unverifiedPreviousCarried"] = 1
+        old, _, _, _ = fixture()
+        slots = [s for s in range(6) if not audit.select_rotation([old], s, 6)]
+        self.assertTrue(slots)
+        o, n, src, rel = fixture()
+        mutate(o, n, src, rel)
+        source = {"sources": [{"id": "demo", "index": INDEX}]}
+        def fetcher(url):
+            return source if url == audit.SOURCES_URL else [n]
+        with TemporaryDirectory() as root:
+            root = Path(root)
+            for name, value in (("plugins.json", [o]), ("provenance.json", [src]),
+                                ("merge-report.json", rel)):
+                (root/name).write_text(json.dumps(value), encoding="utf-8")
+            result = audit.audit(buckets=6, slot=slots[0], fetcher=fetcher,
+                                 downloader=lambda url, limit: (b"", len(OLDER), DIGEST(OLDER)),
+                                 published_file=root/"plugins.json",
+                                 provenance_file=root/"provenance.json",
+                                 guarded_release_report=root/"merge-report.json")
+        self.assertEqual(result["scan"]["checked"], 1)
+
+
+class SameBytesAndMovedSourceTests(unittest.TestCase):
+    def test_same_bytes_same_repo_url_only_is_known(self):
+        old, _, origin, r = fixture()
+        r["quarantineIncidents"] = []
+        r["integrityHealth"]["pinnedPreviousRecovered"] = 0
+        upstream = {**old, "url": UNPIN}
+        c = classify_drift([old], [origin], r, differences(old, upstream, origin))
+        self.assertEqual((c["knownCount"], c["unexpectedCount"]), (1, 0))
+
+    def test_same_bytes_other_repo_is_unexpected(self):
+        old, _, origin, r = fixture()
+        r["quarantineIncidents"] = []
+        r["integrityHealth"]["pinnedPreviousRecovered"] = 0
+        upstream = {**old, "url": "https://raw.githubusercontent.com/other/repo/builds/Demo.cs3"}
+        c = classify_drift([old], [origin], r, differences(old, upstream, origin))
+        self.assertEqual(c["unexpectedCount"], 1)
+
+    def test_same_url_shape_but_new_bytes_without_incident_is_unexpected(self):
+        old, changed, origin, r = fixture()
+        r["quarantineIncidents"] = []
+        r["integrityHealth"]["pinnedPreviousRecovered"] = 0
+        c = classify_drift([old], [origin], r, differences(old, changed, origin))
+        self.assertEqual(c["unexpectedCount"], 1)
+
+    def _moved(self, **incident_changes):
+        old, _, origin, r = fixture()
+        r["quarantineIncidents"][0].update(candidateSourceId="elsewhere",
+                                           candidateUrl="https://raw.githubusercontent.com/x/y/builds/Demo.cs3",
+                                           **incident_changes)
+        drift = [{"plugin": "demo", "problem": "missing_upstream", "sourceId": "demo"}]
+        return classify_drift([old], [origin], r, drift)
+
+    def test_previous_source_dropped_with_verified_pin_is_pending(self):
+        c = self._moved()
+        self.assertEqual((c["pendingUntrustedUpstreamCount"], c["unexpectedCount"]), (1, 0))
+
+    def test_previous_source_dropped_without_verified_pin_is_unexpected(self):
+        c = self._moved(fallbackVerified=False)
+        self.assertEqual(c["unexpectedCount"], 1)
 
 
 if __name__ == "__main__":
