@@ -52,17 +52,19 @@ def fetch_source_plugins(source):
                 raise ValueError("Unexpected replay source index")
             return guarded_fetch_json(REPLAY_INDEX_URL)
         return fetch_json(source["index"])
+    # An exact source-id/file/index tuple is required; never load arbitrary files.
+    local_manifests = {
+        "local-pinned-recovery": "local_verified_plugins.json",
+        "bnyro-german-reviewed": "german_verified_plugins.json",
+    }
+    expected_file = local_manifests.get(source.get("id"))
     allowed_url = (
         "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/"
-        "master/local_verified_plugins.json"
+        f"master/{expected_file}"
     )
-    if (
-        source.get("id") != "local-pinned-recovery"
-        or local_file != "local_verified_plugins.json"
-        or source.get("index") != allowed_url
-    ):
+    if expected_file is None or local_file != expected_file or source.get("index") != allowed_url:
         raise ValueError("Unrecognized local source: refusing arbitrary file access")
-    path = ROOT / "local_verified_plugins.json"
+    path = ROOT / expected_file
     data = json.loads(path.read_text(encoding="utf-8"))
     if not isinstance(data, list):
         raise ValueError("Local verified source must be a JSON array")
@@ -94,6 +96,13 @@ def fetch_source_plugins(source):
                 and gitlab_pin.fullmatch(url) is None)
         ):
             raise ValueError("Invalid/non-immutable local package pin: " + str(key))
+        if source.get("id") == "bnyro-german-reviewed":
+            expected_prefix = "https://raw.githubusercontent.com/Bnyro/GermanProviders/"
+            if (not re.fullmatch(re.escape(expected_prefix) + r"[a-f0-9]{40}/" +
+                                 re.escape(plugin["internalName"]) + r"\.cs3", url)
+                    or plugin.get("repositoryUrl") != "https://github.com/Bnyro/GermanProviders"
+                    or "Bnyro" not in original_authors(plugin)):
+                raise ValueError("Invalid German upstream identity/attribution")
         seen.add(key)
     if not expected or seen != expected:
         raise ValueError("Local source and explicitly included identities differ")
@@ -346,7 +355,7 @@ def branded_plugin(plugin, category, source_id=None):
     result["authors"] = [f"{MAINTAINER} (Maintainer)"]
     result["repositoryUrl"] = AGGREGATOR_REPO
     result["url"] = normalize_package_url(result.get("url"))
-    if source_id == "aslafy-z-replay":
+    if source_id in {"aslafy-z-replay", "bnyro-german-reviewed"}:
         result["authors"] = original_authors(plugin) + [f"{MAINTAINER} (Maintainer)"]
         result["repositoryUrl"] = plugin.get("repositoryUrl")
 
