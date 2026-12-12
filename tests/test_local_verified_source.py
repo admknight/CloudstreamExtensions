@@ -20,9 +20,9 @@ class LocalVerifiedSourceTests(unittest.TestCase):
         cls.pins = json.loads((ROOT / "local_verified_plugins.json").read_text())
         cls.approvals = json.loads((ROOT / "trusted_binary_approvals.json").read_text())
 
-    def test_source_is_hundred_nineteen_checked_in_immutable_packages(self):
+    def test_source_is_hundred_sixteen_checked_in_immutable_packages(self):
         items = merge.fetch_source_plugins(self.source)
-        self.assertEqual(len(items), 119)
+        self.assertEqual(len(items), 116)
         self.assertEqual({p["internalName"] for p in items},
                          set(self.source["include"]))
         self.assertEqual(self.source["priority"], 0)
@@ -55,7 +55,7 @@ class LocalVerifiedSourceTests(unittest.TestCase):
                     "actualFileSize":trusted["fileSize"]}
         report = gate(self.pins, [], provenance, [], self.approvals, checker=check, workers=1)
         self.assertEqual(report["blockedCount"], 0)
-        self.assertEqual(report["reviewApproved"], 119)
+        self.assertEqual(report["reviewApproved"], 116)
         altered = copy.deepcopy(self.pins)
         altered[0]["fileHash"] = "sha256-" + "0"*64
         bad = gate(altered, [], provenance, [], self.approvals, checker=check, workers=1)
@@ -170,7 +170,7 @@ class LocalVerifiedSourceTests(unittest.TestCase):
             "t23-02/cloudstream": ("72ea428321cd0f3749773933c42c9a1c3573ab25", 14),
             "nuyuls79/StreamPlay-movie": ("e065fad55d0acf955036102dddec92162c56f6ed", 2),
         }
-        self.assertEqual(len(self.pins), 119)
+        self.assertEqual(len(self.pins), 116)
         for repo, (commit, count) in original_sources.items():
             prefix = f"https://raw.githubusercontent.com/{repo}/{commit}/"
             records = [x for x in self.pins if x["url"].startswith(prefix)]

@@ -40,7 +40,6 @@
         "DramaDrip",
         "DramaFull",
         "Dutamovie",
-        "Extractors",
         "FilmBip",
         "FilmMakinesi",
         "FilmModu",
@@ -50,7 +49,6 @@
         "FullHDFilm",
         "FullHDFilmizlesene",
         "FullPorner",
-        "GDIndex",
         "Game2048",
         "GuardaSerieProvider",
         "HDFilmCehennemi",
@@ -88,7 +86,6 @@
         "OHiTVProvider",
         "OPhimProvider",
         "OnePiece",
-        "OnlineMoviesHinditProvider",
         "PhimLongTiengProvider",
         "PhimMoiProvider",
         "PhimTuoiThoProvider",
@@ -336,17 +333,6 @@
       ]
     },
     {
-      "id": "shakzz-recovery",
-      "name": "Shakzz Recovery Builds",
-      "repo": "https://github.com/Shakzz890/ShakzzCutie",
-      "index": "https://raw.githubusercontent.com/Shakzz890/ShakzzCutie/builds/plugins.json",
-      "priority": 40,
-      "include": [
-        "Extractors",
-        "GDIndex"
-      ]
-    },
-    {
       "id": "mega-provider",
       "name": "Mega Repository",
       "repo": "https://github.com/self-similarity/MegaRepo",
@@ -374,16 +360,6 @@
       "priority": 40,
       "include": [
         "RareFilmm"
-      ]
-    },
-    {
-      "id": "manual-recovery",
-      "name": "Adam Knight Curated Recovery",
-      "repo": "https://github.com/admknight/CloudstreamExtensions",
-      "index": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/master/recovery_plugins.json",
-      "priority": 90,
-      "include": [
-        "OnlineMoviesHinditProvider"
       ]
     },
     {
@@ -430,6 +406,18 @@
       "name": "Turkish Providers Repository | @KekikAkademi (legacy)",
       "repo": "https://github.com/keyiflerolsun/Kekik-cloudstream",
       "reason": "Archived legacy repository; superseded by the actively maintained maarrem/cs-Kekik fork."
+    },
+    {
+      "id": "shakzz-recovery",
+      "name": "Shakzz Recovery Builds",
+      "repo": "https://github.com/Shakzz890/ShakzzCutie",
+      "reason": "Upstream repository Shakzz890/ShakzzCutie was deleted; its index and commit-pinned packages return HTTP 404 (checked 2026-12-12)."
+    },
+    {
+      "id": "manual-recovery",
+      "name": "Adam Knight Curated Recovery",
+      "repo": "https://github.com/admknight/CloudstreamExtensions",
+      "reason": "Its only entry (OnlineMoviesHinditProvider) pointed to the deleted Shakzz890/ShakzzCutie repository; retired 2026-12-12."
     }
   ]
 }

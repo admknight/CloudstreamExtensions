@@ -348,18 +348,6 @@
     "evidenceUrl": "https://github.com/Asm0d3usX/CloudX-V2/blob/c73809693bc8406a6f8cffd98039e8278e92a95a/Dutamovie.cs3"
   },
   {
-    "plugin": "Extractors",
-    "sourceId": "local-pinned-recovery",
-    "url": "https://raw.githubusercontent.com/Shakzz890/ShakzzCutie/7c6272bc25262d78b7046f8754ee77db72fb0ae1/Extractors.cs3",
-    "version": 67,
-    "fileSize": 39894,
-    "fileHash": "sha256-b6c73e188efa1d49796b7beec71e1ab3cadda8f308c987dbe23e9e183efb4abd",
-    "reviewedBy": "MegaRepo maintainer-authorized technical review",
-    "reviewedAt": "2026-10-09",
-    "reason": "Commit-pinned original upstream binary, with independently checked SHA-256 and length. Local metadata review does not certify runtime functionality.",
-    "evidenceUrl": "https://github.com/Shakzz890/ShakzzCutie/blob/7c6272bc25262d78b7046f8754ee77db72fb0ae1/Extractors.cs3"
-  },
-  {
     "plugin": "FilmBip",
     "sourceId": "local-pinned-recovery",
     "url": "https://raw.githubusercontent.com/maarrem/cs-Kekik/51034df969e134e1347f4a3abe1e57063474a95f/FilmBip.cs3",
@@ -478,18 +466,6 @@
     "reviewedAt": "2026-10-09",
     "reason": "Independently verified original committed manifest, original GitHub ZIP SHA-256, and byte identity with the existing mutable package in read-only GitHub Actions run 37998183977. Exact scoped legacy integrity improvement only, no change in version or status; not runtime or publisher-signature certification.",
     "evidenceUrl": "https://github.com/errorcode26/Ayu-CloudStream-Games/blob/3945b17e94a0176bf25ee527519ed427db2ce5ec/Game2048.cs3"
-  },
-  {
-    "plugin": "GDIndex",
-    "sourceId": "local-pinned-recovery",
-    "url": "https://raw.githubusercontent.com/Shakzz890/ShakzzCutie/7c6272bc25262d78b7046f8754ee77db72fb0ae1/GDIndex.cs3",
-    "version": 4,
-    "fileSize": 17206,
-    "fileHash": "sha256-06347df7ead05921e1e32da0c0103e800bea14b0ca186a611e0ae20ec018c679",
-    "reviewedBy": "MegaRepo maintainer-authorized technical review",
-    "reviewedAt": "2026-10-09",
-    "reason": "Commit-pinned original upstream binary, with independently checked SHA-256 and length. Local metadata review does not certify runtime functionality.",
-    "evidenceUrl": "https://github.com/Shakzz890/ShakzzCutie/blob/7c6272bc25262d78b7046f8754ee77db72fb0ae1/GDIndex.cs3"
   },
   {
     "plugin": "GuardaSerieProvider",
@@ -910,18 +886,6 @@
     "reviewedAt": "2026-10-09",
     "reason": "Independently verified original committed manifest, original GitHub ZIP SHA-256, and byte identity with the existing mutable package in read-only GitHub Actions run 37998183977. Exact scoped legacy integrity improvement only, no change in version or status; not runtime or publisher-signature certification.",
     "evidenceUrl": "https://github.com/errorcode26/Ayu-CloudStream-Games/blob/3945b17e94a0176bf25ee527519ed427db2ce5ec/OnePiece.cs3"
-  },
-  {
-    "plugin": "OnlineMoviesHinditProvider",
-    "sourceId": "local-pinned-recovery",
-    "url": "https://raw.githubusercontent.com/Shakzz890/ShakzzCutie/7c6272bc25262d78b7046f8754ee77db72fb0ae1/OnlineMoviesHinditProvider.cs3",
-    "version": 6,
-    "fileSize": 12001,
-    "fileHash": "sha256-5f8a774e0cd991f885642ce72459d856c6ca122d6298fe337a2fea816b08f93e",
-    "reviewedBy": "MegaRepo maintainer-authorized technical review",
-    "reviewedAt": "2026-10-09",
-    "reason": "Commit-pinned original upstream binary, with independently checked SHA-256 and length. Local metadata review does not certify runtime functionality.",
-    "evidenceUrl": "https://github.com/Shakzz890/ShakzzCutie/blob/7c6272bc25262d78b7046f8754ee77db72fb0ae1/OnlineMoviesHinditProvider.cs3"
   },
   {
     "plugin": "OPhimProvider",

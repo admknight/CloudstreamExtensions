@@ -587,28 +587,6 @@
     "fileHash": "sha256-602e9e7655cddf7ba9e2c5f61b4741920daec20bed2df3d770276fabd215da0c"
   },
   {
-    "iconUrl": "https://github.com/Shakzz890/ShakzzCutie/raw/refs/heads/master/Extractors/icon.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Shakzz890/ShakzzCutie",
-    "fileSize": 39894,
-    "status": 1,
-    "authors": [
-      "megix"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Movie",
-      "AsianDrama",
-      "Anime"
-    ],
-    "version": 67,
-    "internalName": "Extractors",
-    "description": "Must Install(For other extensions to work properly)",
-    "url": "https://raw.githubusercontent.com/Shakzz890/ShakzzCutie/7c6272bc25262d78b7046f8754ee77db72fb0ae1/Extractors.cs3",
-    "name": "Extractors",
-    "fileHash": "sha256-b6c73e188efa1d49796b7beec71e1ab3cadda8f308c987dbe23e9e183efb4abd"
-  },
-  {
     "iconUrl": "https://filmbip.com/uploads/favicon/original/favicon.webp",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/maarrem/cs-Kekik",
@@ -809,26 +787,6 @@
     "iconUrl": "https://raw.githubusercontent.com/gabrielecirulli/2048/master/meta/apple-touch-icon.png",
     "fileSize": 24226,
     "fileHash": "sha256-f98d1d59ef05dbbd1f17e59e7749c5a408adc2bb900119cb287e107edd119352"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/Shakzz890/ShakzzCutie/masters/GDIndex/icon.ico",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Shakzz890/ShakzzCutie",
-    "fileSize": 17206,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "Horis"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 4,
-    "internalName": "GDIndex",
-    "url": "https://raw.githubusercontent.com/Shakzz890/ShakzzCutie/7c6272bc25262d78b7046f8754ee77db72fb0ae1/GDIndex.cs3",
-    "name": "GDIndex",
-    "fileHash": "sha256-06347df7ead05921e1e32da0c0103e800bea14b0ca186a611e0ae20ec018c679"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=guardaserie.ceo&sz=%size%",
@@ -1533,26 +1491,6 @@
     "iconUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/One%20Piece%20(USA).png",
     "fileSize": 2639369,
     "fileHash": "sha256-fed9d427a4573195b519a48b241ddec5e3bdcd980078eb1d02e90bab5d86b966"
-  },
-  {
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Shakzz890/ShakzzCutie",
-    "status": 1,
-    "language": "hi",
-    "authors": [
-      "megix"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "version": 6,
-    "internalName": "OnlineMoviesHinditProvider",
-    "description": "Use VPN",
-    "url": "https://raw.githubusercontent.com/Shakzz890/ShakzzCutie/7c6272bc25262d78b7046f8754ee77db72fb0ae1/OnlineMoviesHinditProvider.cs3",
-    "name": "OnlineMoviesHinditProvider",
-    "fileSize": 12001,
-    "fileHash": "sha256-5f8a774e0cd991f885642ce72459d856c6ca122d6298fe337a2fea816b08f93e"
   },
   {
     "iconUrl": "https://ophim17.cc/icon_ophim.png",

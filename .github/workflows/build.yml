@@ -22,6 +22,8 @@ on:
       - 'tools/verify_candidate_integrity.py'
       - 'tools/verify_prepublication_packages.py'
       - 'tools/merge_upstreams.py'
+      - 'tools/apply_reviewed_retirements.py'
+      - 'reviewed_plugin_retirements.json'
       - '.github/workflows/build.yml'
       - 'repo.json'
 
@@ -42,6 +44,27 @@ jobs:
         with:
           ref: builds
           path: builds
+
+      - name: Apply exact reviewed retirements of plugins whose upstream is gone
+        run: |
+          set -euo pipefail
+          python3 source/tools/apply_reviewed_retirements.py \
+            --previous-dir builds \
+            --retirements source/reviewed_plugin_retirements.json \
+            --report retirement-report.json \
+            --check-urls
+          python3 - <<'PY'
+          import json, os
+          report = json.load(open("retirement-report.json"))
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as out:
+              out.write("### Reviewed plugin retirements\n\n")
+              if not report["retired"]:
+                  out.write("- None applied in this run.\n\n")
+              for row in report["retired"]:
+                  out.write(f"- **{row['plugin']}** v{row['version']} retired "
+                            f"(reviewed {row['reviewedAt']}): {row['reason']}\n")
+              out.write("\n")
+          PY
 
       - name: Build Candidate Catalog
         run: |

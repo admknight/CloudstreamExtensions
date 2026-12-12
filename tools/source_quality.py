@@ -54,10 +54,15 @@ def analyze(report, provenance, past=None):
             raise ValueError("Invalid/duplicate source ID or state")
         ids.add(source)
         included = _nonnegative(row, "includedCount")
-        raw = _nonnegative(row, "rawCount")
+        # An unreachable index has no raw count; score it as zero candidates
+        # instead of crashing. A healthy source must still report one.
+        unreachable = row["ok"] is False and row.get("rawCount") is None
+        raw = 0 if unreachable else _nonnegative(row, "rawCount")
         duplicates = _nonnegative(row, "duplicateSkipped")
         package_failed = _nonnegative(row, "packageFailed")
-        if counts[source] != included or duplicates > raw:
+        if unreachable and included:
+            raise ValueError("Unreachable source cannot contribute plugins: " + source)
+        if counts[source] != included or (not unreachable and duplicates > raw):
             raise ValueError("Source contribution counts do not reconcile: " + source)
         compact.append({"id": source, "ok": row["ok"], "includedCount": included,
                         "rawCount": raw, "duplicateSkipped": duplicates,
