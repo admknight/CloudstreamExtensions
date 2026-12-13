@@ -192,11 +192,59 @@ class PostPublishTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"Unexpected integrity anomalies"):
             validate_post_publish(audit,report,plugins,provenance)
 
+    def _newer_release(self, audit, published=3, upstream=4):
+        audit["metadataDrift"][-1]["differences"].update({
+            "version":{"published":published,"upstream":upstream},
+            "fileSize":{"published":123,"upstream":456},
+            "fileHash":{"published":"sha256-"+"e"*64,"upstream":"sha256-"+"f"*64},
+        })
+
+    def test_policy_pin_with_strictly_newer_upstream_release_is_pending(self):
+        audit, report, plugins, provenance = self._policy_fixture()
+        self._newer_release(audit)
+        result=validate_post_publish(audit,report,plugins,provenance)
+        self.assertEqual(result["pendingNewerUpstreamReleases"],["one"])
+        self.assertFalse(result["fullAuditPassed"])
+
+    def test_policy_cannot_excuse_same_version_byte_change(self):
+        audit, report, plugins, provenance = self._policy_fixture()
+        self._newer_release(audit, upstream=3)
+        with self.assertRaisesRegex(ValueError,"Unexpected integrity anomalies"):
+            validate_post_publish(audit,report,plugins,provenance)
+
     def test_policy_cannot_excuse_version_drift(self):
         audit, report, plugins, provenance = self._policy_fixture()
         audit["metadataDrift"][-1]["differences"]["version"]={
             "published":3,"upstream":4
         }
+        with self.assertRaisesRegex(ValueError,"Unexpected integrity anomalies"):
+            validate_post_publish(audit,report,plugins,provenance)
+
+    def test_policy_cannot_excuse_version_downgrade(self):
+        audit, report, plugins, provenance = self._policy_fixture()
+        self._newer_release(audit, upstream=2)
+        with self.assertRaisesRegex(ValueError,"Unexpected integrity anomalies"):
+            validate_post_publish(audit,report,plugins,provenance)
+
+    def test_policy_cannot_excuse_newer_release_with_status_change(self):
+        audit, report, plugins, provenance = self._policy_fixture()
+        self._newer_release(audit)
+        audit["metadataDrift"][-1]["differences"]["status"]={"published":1,"upstream":0}
+        with self.assertRaisesRegex(ValueError,"Unexpected integrity anomalies"):
+            validate_post_publish(audit,report,plugins,provenance)
+
+    def test_policy_cannot_excuse_newer_release_from_other_source(self):
+        audit, report, plugins, provenance = self._policy_fixture()
+        self._newer_release(audit)
+        audit["metadataDrift"][-1]["differences"]["url"]["upstream"]="https://attacker/test"
+        with self.assertRaisesRegex(ValueError,"Unexpected integrity anomalies"):
+            validate_post_publish(audit,report,plugins,provenance)
+
+    def test_newer_release_does_not_excuse_package_mismatch(self):
+        audit, report, plugins, provenance = self._policy_fixture()
+        self._newer_release(audit)
+        audit["packageProblems"].append({"plugin":"One","status":"mismatch"})
+        audit["scan"]["failed"]=2
         with self.assertRaisesRegex(ValueError,"Unexpected integrity anomalies"):
             validate_post_publish(audit,report,plugins,provenance)
 

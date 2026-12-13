@@ -51,9 +51,11 @@ def validate_post_publish(audit, report, plugins, provenance):
     }
     if not prior_pinned.issubset(names) or "" in prior_pinned:
         raise ValueError("Invalid pinned prior binary disposition")
-    # A trusted policy pin may differ from the mutable index only in URL.
-    # Never classify a package failure, a version/hash/size/status drift,
-    # or an unmatched pinned/original URL as an expected policy change.
+    # A trusted policy pin may differ from the mutable index only in URL, or
+    # because upstream has since shipped a strictly newer version at the same
+    # original URL (pending the next guarded build; never adopted here).
+    # Never classify a package failure, a same-version hash/size change, a
+    # status drift, or an unmatched pinned/original URL as expected.
     policy_pins = {}
     catalog_by_key = {plugin_identity(p): p for p in plugins}
     origin_by_key = {
@@ -111,6 +113,7 @@ def validate_post_publish(audit, report, plugins, provenance):
         raise ValueError("Full-audit package-failure count does not reconcile with evidence")
     unexpected = []
     known = []
+    newer_pending = []
     for field in ("metadataDrift", "packageProblems"):
         evidence = audit.get(field)
         if not isinstance(evidence, list):
@@ -129,8 +132,30 @@ def validate_post_publish(audit, report, plugins, provenance):
                 and entry["differences"]["url"].get("published") == approved_pin["url"]
                 and entry["differences"]["url"].get("upstream") == approved_pin["originalUrl"]
             )
-            if key in allowed or (field == "metadataDrift" and key in prior_pinned) or exact_url_only:
+            newer_upstream = False
+            if (field == "metadataDrift" and approved_pin is not None
+                    and entry.get("problem") == "stale_metadata"
+                    and isinstance(entry.get("differences"), dict)):
+                delta = entry["differences"]
+                version = delta.get("version") if isinstance(delta.get("version"), dict) else {}
+                newer_upstream = (
+                    {"url", "version", "fileHash"} <= set(delta)
+                    and set(delta) <= {"url", "version", "fileSize", "fileHash"}
+                    and all(isinstance(delta[f], dict) for f in delta)
+                    and delta["url"].get("published") == approved_pin["url"]
+                    and delta["url"].get("upstream") == approved_pin["originalUrl"]
+                    and version.get("published") == approved_pin["version"]
+                    and type(version.get("upstream")) is int
+                    and type(approved_pin["version"]) is int
+                    and version["upstream"] > approved_pin["version"]
+                    and all(delta[f].get("published") == approved_pin[f]
+                            for f in ("fileSize", "fileHash") if f in delta)
+                )
+            if (key in allowed or (field == "metadataDrift" and key in prior_pinned)
+                    or exact_url_only or newer_upstream):
                 known.append({"plugin": key, "category": field})
+                if newer_upstream and not (key in allowed or exact_url_only):
+                    newer_pending.append(key)
             else:
                 unexpected.append({"plugin": key, "category": field})
     if unexpected:
@@ -145,6 +170,7 @@ def validate_post_publish(audit, report, plugins, provenance):
         "publishedCount": len(plugins),
         "heldUpstreamExceptions": sorted(allowed),
         "trustedPolicyUpgrades": sorted(policy_pins),
+        "pendingNewerUpstreamReleases": sorted(newer_pending),
         "knownAuditAnomalyCount": len(known),
         "unexpectedAuditAnomalyCount": 0,
         "upstreamProblemsFullyResolved": not bool(allowed or prior_pinned),

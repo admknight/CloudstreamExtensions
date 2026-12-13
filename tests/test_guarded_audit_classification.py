@@ -221,6 +221,53 @@ class GuardedClassificationTests(unittest.TestCase):
         verdict = classify_drift([old], [origin], r, differences(old, changed, origin))
         self.assertEqual(verdict["unexpectedCount"], 1)
 
+    def _policy_pin_with_newer_upstream(self, upstream_version=4, upstream_url=UNPIN,
+                                        new_bytes=NEWER, status=None):
+        old, changed, origin, r = fixture()
+        r["quarantineIncidents"] = []
+        r["integrityHealth"]["pinnedPreviousRecovered"] = 0
+        current = copy.deepcopy(old)
+        current["version"] = 3
+        origin["packageUrl"] = PIN
+        r["trustedPolicyUpgrades"] = [{
+            "authorizationKind": "trusted_upstream_policy_v1",
+            "plugin": "demo", "sourceId": "demo", "url": PIN,
+            "originalUrl": UNPIN, "version": 3,
+            "fileSize": len(OLDER), "fileHash": DIGEST(OLDER),
+            "pinnedIndexVerified": True, "separateBytesVerified": True,
+            "immutableCommit": SHA,
+            "pinnedIndexUrl": f"https://raw.githubusercontent.com/demo/repo/{SHA}/plugins.json",
+        }]
+        upstream = {**current, "url": upstream_url, "version": upstream_version,
+                    "fileSize": len(new_bytes), "fileHash": DIGEST(new_bytes)}
+        if status is not None:
+            upstream["status"] = status
+        return classify_drift([current], [origin], r, differences(current, upstream, origin))
+
+    def test_policy_pin_with_newer_upstream_release_is_pending_not_known(self):
+        verdict = self._policy_pin_with_newer_upstream()
+        self.assertEqual(verdict["unexpectedCount"], 0)
+        self.assertEqual(verdict["knownCount"], 0)
+        self.assertEqual(verdict["pendingUntrustedUpstreamCount"], 1)
+        self.assertEqual(verdict["pendingUntrustedUpstream"][0]["classification"],
+                         "newer_upstream_release_untrusted_policy_pin_held")
+
+    def test_policy_pin_same_version_byte_change_stays_unexpected(self):
+        self.assertEqual(self._policy_pin_with_newer_upstream(upstream_version=3)["unexpectedCount"], 1)
+
+    def test_policy_pin_version_downgrade_stays_unexpected(self):
+        self.assertEqual(self._policy_pin_with_newer_upstream(upstream_version=2)["unexpectedCount"], 1)
+
+    def test_policy_pin_newer_release_from_other_url_stays_unexpected(self):
+        other = "https://raw.githubusercontent.com/evil/repo/builds/Demo.cs3"
+        self.assertEqual(self._policy_pin_with_newer_upstream(upstream_url=other)["unexpectedCount"], 1)
+
+    def test_policy_pin_newer_release_with_status_change_stays_unexpected(self):
+        self.assertEqual(self._policy_pin_with_newer_upstream(status=0)["unexpectedCount"], 1)
+
+    def test_policy_pin_version_bump_with_same_bytes_stays_unexpected(self):
+        self.assertEqual(self._policy_pin_with_newer_upstream(new_bytes=OLDER)["unexpectedCount"], 1)
+
     def test_stale_or_fabricated_report_fails_closed(self):
         old, changed, origin, r = fixture()
         r["uniquePlugins"] = 547

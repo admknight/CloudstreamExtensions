@@ -18,6 +18,12 @@ upstream changes, never adopted. A URL-only difference counts as documented
 only when the published URL pins the same file of the same upstream
 repository and version, size and digest are identical.
 
+A trusted-policy pin whose upstream has since shipped a strictly newer
+version with new bytes at the attested original URL is reported as a pending
+untrusted upstream release. The published pin must still match its attestation
+exactly; same-version byte changes, downgrades, status changes and other URLs
+still fail.
+
 This classification is for the *rotating hourly monitor only*. It must never
 replace the full strict post-publication audit or authorize issue closure.
 """
@@ -129,6 +135,53 @@ def _known_policy_url_only(drift, current, origin, attestation):
     delta = drift["differences"]
     commit = pinned_commit(current.get("url"))
     if (set(delta) != {"url"} or commit is None
+            or attestation.get("authorizationKind") != "trusted_upstream_policy_v1"
+            or attestation.get("pinnedIndexVerified") is not True
+            or attestation.get("separateBytesVerified") is not True
+            or attestation.get("plugin") != identity(current)
+            or attestation.get("sourceId") != origin.get("sourceId")
+            or attestation.get("url") != current.get("url")
+            or attestation.get("version") != current.get("version")
+            or attestation.get("fileSize") != current.get("fileSize")
+            or str(attestation.get("fileHash") or "").lower()
+               != str(current.get("fileHash") or "").lower()
+            or str(attestation.get("immutableCommit") or "").lower() != commit[2]
+            or normalized_url(attestation.get("originalUrl"))
+               != normalized_url(delta["url"]["upstream"])
+            or delta["url"]["published"] != current.get("url")
+            or origin.get("packageUrl") != current.get("url")
+            or type(current.get("fileSize")) is not int
+            or current["fileSize"] <= 0
+            or DIGEST_RE.fullmatch(str(current.get("fileHash") or "")) is None):
+        return False
+    index = urlparse(str(attestation.get("pinnedIndexUrl") or ""))
+    parts = index.path.strip("/").split("/")
+    return (
+        index.scheme == "https"
+        and index.netloc == "raw.githubusercontent.com"
+        and not index.query and not index.fragment
+        and len(parts) == 4 and parts[-1] == "plugins.json"
+        and (parts[0].casefold(), parts[1].casefold(), parts[2].lower()) == commit
+    )
+
+
+def _policy_pin_newer_upstream(drift, current, origin, attestation):
+    """A trusted-policy pin stays published while its upstream ships a newer version.
+
+    Only a strictly higher version with new bytes at the attested original URL
+    qualifies; the published record must still equal the attested pin exactly. The newer bytes
+    are not adopted here: the next guarded build has to verify them.
+    """
+    if not isinstance(attestation, dict) or not _exact_published_differences(drift, current):
+        return False
+    delta = drift["differences"]
+    commit = pinned_commit(current.get("url"))
+    upstream_version = delta.get("version", {}).get("upstream")
+    if (not {"url", "version", "fileHash"} <= set(delta) or not set(delta) <= PIN_FIELDS
+            or commit is None
+            or type(current.get("version")) is not int
+            or type(upstream_version) is not int
+            or upstream_version <= current["version"]
             or attestation.get("authorizationKind") != "trusted_upstream_policy_v1"
             or attestation.get("pinnedIndexVerified") is not True
             or attestation.get("separateBytesVerified") is not True
@@ -304,6 +357,8 @@ def classify_drift(published, provenance, report, drift):
                 kind = "new_upstream_candidate_untrusted_prior_immutable_pin_held"
             elif _known_policy_url_only(row, current, origin, approvals.get(key)):
                 kind = "trusted_upstream_commit_pinned_url_only"
+            elif _policy_pin_newer_upstream(row, current, origin, approvals.get(key)):
+                kind = "newer_upstream_release_untrusted_policy_pin_held"
             elif _same_bytes_pinned_url(row, current, origin):
                 kind = ("new_upstream_status_untrusted_same_bytes_pinned"
                         if status_changed else "same_bytes_commit_pinned_url_only")
@@ -311,7 +366,8 @@ def classify_drift(published, provenance, report, drift):
                 kind = "new_upstream_candidate_untrusted_prior_immutable_pin_held"
         item = {"plugin": key, "classification": kind, "originalFinding": row}
         if kind in ("new_upstream_candidate_untrusted_prior_immutable_pin_held",
-                    "new_upstream_status_untrusted_same_bytes_pinned"):
+                    "new_upstream_status_untrusted_same_bytes_pinned",
+                    "newer_upstream_release_untrusted_policy_pin_held"):
             pending_new_upstream.append(item)
         elif kind:
             known.append(item)
