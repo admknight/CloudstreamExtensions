@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12 23:49:49 UTC",
+  "generatedAt": "2026-12-13 13:25:33 UTC",
   "maintainer": "Adam Knight",
   "shortcode": "admknight",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
@@ -32,11 +32,11 @@
       "index": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/plugins.json",
       "priority": 10,
       "ok": true,
-      "rawCount": 93,
+      "rawCount": 94,
       "includedCount": 79,
       "packageFailed": 0,
       "duplicateSkipped": 7,
-      "integrityExceptions": 86,
+      "integrityExceptions": 87,
       "deferredUnverified": 1
     },
     {
@@ -260,7 +260,7 @@
       "includedCount": 26,
       "packageFailed": 0,
       "duplicateSkipped": 3,
-      "integrityExceptions": 35,
+      "integrityExceptions": 32,
       "deferredUnverified": 3
     },
     {
@@ -542,20 +542,20 @@
     "Sports": 2,
     "Tools": 13
   },
-  "previousPlugins": 542,
+  "previousPlugins": 543,
   "uniquePlugins": 543,
   "packageHealth": {
-    "reachable": 622,
+    "reachable": 623,
     "failed": 0
   },
   "integrityHealth": {
-    "candidateChecked": 622,
-    "candidateAccepted": 120,
-    "immutableOldRetained": 412,
-    "pinnedPreviousRecovered": 412,
+    "candidateChecked": 623,
+    "candidateAccepted": 123,
+    "immutableOldRetained": 409,
+    "pinnedPreviousRecovered": 409,
     "unverifiedPreviousCarried": 11,
     "quarantinedNotInProposal": 0,
-    "changedOrFailedCandidates": 502,
+    "changedOrFailedCandidates": 500,
     "sizeOnlyLegacyCandidateAccepted": 0,
     "previewPolicy": "compatibility",
     "releaseEligibleWithWarnings": true
@@ -1516,7 +1516,7 @@
     {
       "plugin": "ReAnime",
       "selectedSource": "raghav repo",
-      "selectedVersion": 10,
+      "selectedVersion": 11,
       "skippedSource": "Phisher Repo",
       "skippedVersion": 6,
       "reason": "lower version"
@@ -2854,7 +2854,7 @@
     {
       "plugin": "ReAnime",
       "selectedSource": "raghav repo",
-      "selectedVersion": 10,
+      "selectedVersion": 11,
       "skippedSource": "Phisher Repo",
       "skippedVersion": 6,
       "reason": "lower version"
@@ -3238,34 +3238,62 @@
   ],
   "failedPlugins": [],
   "changes": {
-    "added": 1,
-    "updated": 0,
-    "unchanged": 542,
+    "added": 0,
+    "updated": 3,
+    "unchanged": 540,
     "removed": 0
   },
   "changeDetails": {
-    "added": [
+    "added": [],
+    "recovered": [],
+    "updated": [
       {
-        "plugin": "RandomEpisode",
-        "name": "RandomEpisode",
-        "version": 1,
-        "sourceId": "ahandro1-random-episode-reviewed",
-        "sourceName": "RandomEpisode (reviewed publisher pin)",
-        "category": "Tools"
+        "plugin": "RaghavAnime",
+        "name": "RaghavAnime",
+        "version": 99,
+        "sourceId": "raghav",
+        "sourceName": "raghav repo",
+        "category": "Anime",
+        "fromVersion": 98,
+        "toVersion": 99,
+        "fromSourceId": "raghav",
+        "fromSource": "raghav repo",
+        "toSourceId": "raghav",
+        "toSource": "raghav repo"
+      },
+      {
+        "plugin": "RaghavAnimeKitsu",
+        "name": "RaghavAnimeKitsu",
+        "version": 50,
+        "sourceId": "raghav",
+        "sourceName": "raghav repo",
+        "category": "Anime",
+        "fromVersion": 49,
+        "toVersion": 50,
+        "fromSourceId": "raghav",
+        "fromSource": "raghav repo",
+        "toSourceId": "raghav",
+        "toSource": "raghav repo"
+      },
+      {
+        "plugin": "ReAnime",
+        "name": "ReAnime",
+        "version": 11,
+        "sourceId": "raghav",
+        "sourceName": "raghav repo",
+        "category": "Anime",
+        "fromVersion": 10,
+        "toVersion": 11,
+        "fromSourceId": "raghav",
+        "fromSource": "raghav repo",
+        "toSourceId": "raghav",
+        "toSource": "raghav repo"
       }
     ],
-    "recovered": [],
-    "updated": [],
     "removed": []
   },
   "sourceChanges": {
-    "added": [
-      {
-        "id": "ahandro1-random-episode-reviewed",
-        "name": "RandomEpisode (reviewed publisher pin)",
-        "repo": "https://github.com/ahandro1/cloudstream-random-episode-plugin"
-      }
-    ],
+    "added": [],
     "removed": [],
     "healthChanged": []
   },
@@ -9235,38 +9263,6 @@
       "fallbackThroughRecoveryLock": true
     },
     {
-      "plugin": "raghavanime",
-      "disposition": "retained_immutable_previous",
-      "candidateSourceId": "raghav",
-      "previousSourceId": "raghav",
-      "candidateUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
-      "previousUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/5a286a8f8f569a5a2a5aaf522eaa9575c329f157/RaghavAnime.cs3",
-      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
-      "observedVerification": "hash_verified",
-      "observedActualSize": 757645,
-      "observedActualSHA256": "sha256-3ab7686908998900ebac4729b940c6fb1e0794c6a33f3e5535b044947cd7b860",
-      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
-      "fallbackVerified": true,
-      "fallbackPin": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/5a286a8f8f569a5a2a5aaf522eaa9575c329f157/RaghavAnime.cs3",
-      "fallbackThroughRecoveryLock": true
-    },
-    {
-      "plugin": "raghavanimekitsu",
-      "disposition": "retained_immutable_previous",
-      "candidateSourceId": "raghav",
-      "previousSourceId": "raghav",
-      "candidateUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
-      "previousUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/5a286a8f8f569a5a2a5aaf522eaa9575c329f157/RaghavAnimeKitsu.cs3",
-      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
-      "observedVerification": "hash_verified",
-      "observedActualSize": 743908,
-      "observedActualSHA256": "sha256-0872a0113df329fdf996dfa3a052c3b84ec7e4386866ac9acc9d47d58ec2d250",
-      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
-      "fallbackVerified": true,
-      "fallbackPin": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/5a286a8f8f569a5a2a5aaf522eaa9575c329f157/RaghavAnimeKitsu.cs3",
-      "fallbackThroughRecoveryLock": true
-    },
-    {
       "plugin": "rareanimesindia",
       "disposition": "retained_immutable_previous",
       "candidateSourceId": "raghav",
@@ -9312,22 +9308,6 @@
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/df85fbb2cf5327588b6d9164a665eeb94ecbc6bc/Rate.cs3",
-      "fallbackThroughRecoveryLock": true
-    },
-    {
-      "plugin": "reanime",
-      "disposition": "retained_immutable_previous",
-      "candidateSourceId": "raghav",
-      "previousSourceId": "raghav",
-      "candidateUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/ReAnime.cs3",
-      "previousUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/ReAnime.cs3",
-      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
-      "observedVerification": "hash_verified",
-      "observedActualSize": 97118,
-      "observedActualSHA256": "sha256-0a3b4a70e92d08fa12ad765201d37f9bbfe3b13097c6afda8eda6d73a696f720",
-      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
-      "fallbackVerified": true,
-      "fallbackPin": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/ReAnime.cs3",
       "fallbackThroughRecoveryLock": true
     },
     {
@@ -10771,6 +10751,22 @@
       "fallbackThroughRecoveryLock": false
     },
     {
+      "plugin": "vistaar",
+      "disposition": "withheld_new",
+      "candidateSourceId": "phisher",
+      "previousSourceId": null,
+      "candidateUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Vistaar.cs3",
+      "previousUrl": null,
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 256118,
+      "observedActualSHA256": "sha256-6d1999d98cbaecbf90e91f9cfcea9c848650d6bd72b8ccd58bc00b339d88136b",
+      "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
+      "fallbackVerified": false,
+      "fallbackPin": null,
+      "fallbackThroughRecoveryLock": false
+    },
+    {
       "plugin": "viu",
       "disposition": "retained_immutable_previous",
       "candidateSourceId": "rearabi",
@@ -11472,14 +11468,60 @@
       "fallbackAssessment": "candidate removal requires explicit review"
     }
   ],
-  "originalSourceReportDigest": "3d96307a72968759b64071f8df41688776f6b31a4ee0fc19145bdb01bbd72121",
+  "originalSourceReportDigest": "8b65ac5fefd0390b1953f065cbc87e03e2c9a1956d7decdd23bb93666bfaa8d7",
   "inputSnapshotDigests": {
-    "candidate": "afb175c08d4d22b57a2dca69171d2305188d306bab74b4118decb8803a27c02a",
-    "previous": "650c120f37a27df74ffa5fdc7efee61a5141a375a1b1dba03a5cdc612dfc65bb",
-    "candidateProvenance": "159b202527f6a288ee02fecab9fcb2c80a299ed07df870fdef8f7a275c34e91f",
-    "previousProvenance": "105675e211b9df060e4cb00f41cacd327ec93c4e2af7ca017e246381afc33304"
+    "candidate": "33dc0ac5d3e691e658bda592468e9f1ca368a980de6e6ff884884d5d22d0c0db",
+    "previous": "bc421a1d88bb57ba1d7edeecfbb813d81761d1f2444c653592594d8740ce9c1e",
+    "candidateProvenance": "4b5a30e2a19ff3eb2aa6c2870c6cd07f530db03c6ecb836dce199ae7e6efa0a0",
+    "previousProvenance": "62031f2f794f8a653a5e799ea4465ab8c72951f123f311cc8f90eeb375633953"
   },
-  "trustedPolicyUpgrades": [],
+  "trustedPolicyUpgrades": [
+    {
+      "authorizationKind": "trusted_upstream_policy_v1",
+      "plugin": "raghavanime",
+      "sourceId": "raghav",
+      "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
+      "originalUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
+      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/RaghavAnime.cs3",
+      "version": 99,
+      "fileSize": 730020,
+      "fileHash": "sha256-4cbac9f85f5c62c17a6635f6cebd65d14dc16d106b3b9296f974dde17fa2040f",
+      "immutableCommit": "30139022f657872cb32e75afcf8087ecab6e730d",
+      "pinnedIndexUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/plugins.json",
+      "pinnedIndexVerified": true,
+      "separateBytesVerified": true
+    },
+    {
+      "authorizationKind": "trusted_upstream_policy_v1",
+      "plugin": "raghavanimekitsu",
+      "sourceId": "raghav",
+      "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
+      "originalUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
+      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/RaghavAnimeKitsu.cs3",
+      "version": 50,
+      "fileSize": 716292,
+      "fileHash": "sha256-775e9790d218e4de42a2f830e979909ee6447db2f198f0ddca6c48f105a71711",
+      "immutableCommit": "30139022f657872cb32e75afcf8087ecab6e730d",
+      "pinnedIndexUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/plugins.json",
+      "pinnedIndexVerified": true,
+      "separateBytesVerified": true
+    },
+    {
+      "authorizationKind": "trusted_upstream_policy_v1",
+      "plugin": "reanime",
+      "sourceId": "raghav",
+      "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
+      "originalUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/ReAnime.cs3",
+      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/ReAnime.cs3",
+      "version": 11,
+      "fileSize": 64575,
+      "fileHash": "sha256-1ed9158295846a5314699605a39f5a5fe5f28f74160b1dc75c65988dcc798663",
+      "immutableCommit": "30139022f657872cb32e75afcf8087ecab6e730d",
+      "pinnedIndexUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/plugins.json",
+      "pinnedIndexVerified": true,
+      "separateBytesVerified": true
+    }
+  ],
   "releaseEligible": true,
   "publicationMethod": "guarded_per_plugin_compatibility",
   "candidateStatusDisclaimer": "A deferred mutable URL does NOT guarantee the old bytes remain available. Unverified metadata is held from the previous release only. Publication never approves a different binary on this basis."

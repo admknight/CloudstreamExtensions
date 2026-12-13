@@ -8167,16 +8167,16 @@
     "name": "[Live] RadioIndiaProvider"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/5a286a8f8f569a5a2a5aaf522eaa9575c329f157/RaghavAnime.cs3",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/RaghavAnime.cs3",
     "status": 1,
-    "version": 98,
+    "version": 99,
     "name": "[Anime] RaghavAnime",
     "internalName": "RaghavAnime",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources",
-    "fileSize": 724600,
+    "fileSize": 730020,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -8186,19 +8186,19 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-6df3177750d9d0e6bffb8a039746e214c2c85d029fd3aa064aaf803e7d024e51"
+    "fileHash": "sha256-4cbac9f85f5c62c17a6635f6cebd65d14dc16d106b3b9296f974dde17fa2040f"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/5a286a8f8f569a5a2a5aaf522eaa9575c329f157/RaghavAnimeKitsu.cs3",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/RaghavAnimeKitsu.cs3",
     "status": 1,
-    "version": 49,
+    "version": 50,
     "name": "[Anime] RaghavAnimeKitsu",
     "internalName": "RaghavAnimeKitsu",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources - Kitsu Catalog",
-    "fileSize": 712247,
+    "fileSize": 716292,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -8208,7 +8208,7 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-dae3d3fb3dd147b55bb75ed1fbd210d7b1f538a8906a454ff44e7ebbd9d96d44"
+    "fileHash": "sha256-775e9790d218e4de42a2f830e979909ee6447db2f198f0ddca6c48f105a71711"
   },
   {
     "fileHash": "sha256-6bb6c79530d87c81f4cb72c6f120f4fad7ac8b71152e7f2d99dbf7c5494310df",
@@ -8294,16 +8294,16 @@
     "fileHash": "sha256-3c81c2479bca04347271c3e13dc7b32965633f7d1aeb659f1aa7202b81dc9f14"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/ReAnime.cs3",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/ReAnime.cs3",
     "status": 1,
-    "version": 10,
+    "version": 11,
     "name": "[Anime] ReAnime",
     "internalName": "ReAnime",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "Re:ANIME - Anime with Sub & Dub",
-    "fileSize": 61466,
+    "fileSize": 64575,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -8311,9 +8311,9 @@
       "AnimeMovie",
       "OVA"
     ],
-    "iconUrl": "https://reanime.to/favicon-32x32.png",
+    "iconUrl": "https://reanime.wtf/logo-480.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-ec072c5b9cae8c04cc58b429074b4b55f7a51c5440fcf36f41f19b5897d228a1"
+    "fileHash": "sha256-1ed9158295846a5314699605a39f5a5fe5f28f74160b1dc75c65988dcc798663"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=http://159.89.250.250&sz=%size%",

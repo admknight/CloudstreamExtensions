@@ -1,54 +1,82 @@
 {
-  "generatedAt": "2026-12-12 23:49:49 UTC",
+  "generatedAt": "2026-12-13 13:25:33 UTC",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
   "catalog": {
     "plugins": 543,
     "healthySources": 37,
     "failedSources": 0,
-    "reachablePackages": 622,
+    "reachablePackages": 623,
     "packageFailures": 0
   },
   "changes": {
-    "added": 1,
-    "updated": 0,
-    "unchanged": 542,
+    "added": 0,
+    "updated": 3,
+    "unchanged": 540,
     "removed": 0
   },
   "changeDetails": {
-    "added": [
+    "added": [],
+    "recovered": [],
+    "updated": [
       {
-        "plugin": "RandomEpisode",
-        "name": "RandomEpisode",
-        "version": 1,
-        "sourceId": "ahandro1-random-episode-reviewed",
-        "sourceName": "RandomEpisode (reviewed publisher pin)",
-        "category": "Tools"
+        "plugin": "RaghavAnime",
+        "name": "RaghavAnime",
+        "version": 99,
+        "sourceId": "raghav",
+        "sourceName": "raghav repo",
+        "category": "Anime",
+        "fromVersion": 98,
+        "toVersion": 99,
+        "fromSourceId": "raghav",
+        "fromSource": "raghav repo",
+        "toSourceId": "raghav",
+        "toSource": "raghav repo"
+      },
+      {
+        "plugin": "RaghavAnimeKitsu",
+        "name": "RaghavAnimeKitsu",
+        "version": 50,
+        "sourceId": "raghav",
+        "sourceName": "raghav repo",
+        "category": "Anime",
+        "fromVersion": 49,
+        "toVersion": 50,
+        "fromSourceId": "raghav",
+        "fromSource": "raghav repo",
+        "toSourceId": "raghav",
+        "toSource": "raghav repo"
+      },
+      {
+        "plugin": "ReAnime",
+        "name": "ReAnime",
+        "version": 11,
+        "sourceId": "raghav",
+        "sourceName": "raghav repo",
+        "category": "Anime",
+        "fromVersion": 10,
+        "toVersion": 11,
+        "fromSourceId": "raghav",
+        "fromSource": "raghav repo",
+        "toSourceId": "raghav",
+        "toSource": "raghav repo"
       }
     ],
-    "recovered": [],
-    "updated": [],
     "removed": []
   },
   "sourceChanges": {
-    "added": [
-      {
-        "id": "ahandro1-random-episode-reviewed",
-        "name": "RandomEpisode (reviewed publisher pin)",
-        "repo": "https://github.com/ahandro1/cloudstream-random-episode-plugin"
-      }
-    ],
+    "added": [],
     "removed": [],
     "healthChanged": []
   },
   "customProviderChanges": [],
   "integrityHealth": {
-    "candidateChecked": 622,
-    "candidateAccepted": 120,
-    "immutableOldRetained": 412,
-    "pinnedPreviousRecovered": 412,
+    "candidateChecked": 623,
+    "candidateAccepted": 123,
+    "immutableOldRetained": 409,
+    "pinnedPreviousRecovered": 409,
     "unverifiedPreviousCarried": 11,
     "quarantinedNotInProposal": 0,
-    "changedOrFailedCandidates": 502,
+    "changedOrFailedCandidates": 500,
     "sizeOnlyLegacyCandidateAccepted": 0,
     "previewPolicy": "compatibility",
     "releaseEligibleWithWarnings": true
