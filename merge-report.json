@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13 13:25:33 UTC",
+  "generatedAt": "2026-12-14 13:59:34 UTC",
   "maintainer": "Adam Knight",
   "shortcode": "admknight",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
@@ -217,7 +217,7 @@
       "rawCount": 35,
       "includedCount": 10,
       "packageFailed": 0,
-      "duplicateSkipped": 8,
+      "duplicateSkipped": 7,
       "integrityExceptions": 27,
       "deferredUnverified": 1
     },
@@ -427,8 +427,8 @@
       "rawCount": 6,
       "includedCount": 6,
       "packageFailed": 0,
-      "duplicateSkipped": 0,
-      "integrityExceptions": 6,
+      "duplicateSkipped": 1,
+      "integrityExceptions": 5,
       "deferredUnverified": 0
     },
     {
@@ -550,12 +550,12 @@
   },
   "integrityHealth": {
     "candidateChecked": 623,
-    "candidateAccepted": 123,
-    "immutableOldRetained": 409,
-    "pinnedPreviousRecovered": 409,
+    "candidateAccepted": 124,
+    "immutableOldRetained": 408,
+    "pinnedPreviousRecovered": 408,
     "unverifiedPreviousCarried": 11,
     "quarantinedNotInProposal": 0,
-    "changedOrFailedCandidates": 500,
+    "changedOrFailedCandidates": 499,
     "sizeOnlyLegacyCandidateAccepted": 0,
     "previewPolicy": "compatibility",
     "releaseEligibleWithWarnings": true
@@ -1099,11 +1099,11 @@
     },
     {
       "plugin": "India4Movies",
-      "selectedSource": "Adam Knight Custom Providers",
-      "selectedVersion": 1,
-      "skippedSource": "Desi Extensions",
+      "selectedSource": "Desi Extensions",
+      "selectedVersion": 2,
+      "skippedSource": "Adam Knight Custom Providers",
       "skippedVersion": 1,
-      "reason": "lower source priority"
+      "reason": "lower version"
     },
     {
       "plugin": "IndianTVProvider",
@@ -1516,7 +1516,7 @@
     {
       "plugin": "ReAnime",
       "selectedSource": "raghav repo",
-      "selectedVersion": 11,
+      "selectedVersion": 12,
       "skippedSource": "Phisher Repo",
       "skippedVersion": 6,
       "reason": "lower version"
@@ -1604,7 +1604,7 @@
     {
       "plugin": "StreamHubOne",
       "selectedSource": "Desi Extensions",
-      "selectedVersion": 98,
+      "selectedVersion": 100,
       "skippedSource": "MegaRepo Verified Immutable Recovery",
       "skippedVersion": 63,
       "reason": "lower version"
@@ -2437,11 +2437,11 @@
     },
     {
       "plugin": "India4Movies",
-      "selectedSource": "Adam Knight Custom Providers",
-      "selectedVersion": 1,
-      "skippedSource": "Desi Extensions",
+      "selectedSource": "Desi Extensions",
+      "selectedVersion": 2,
+      "skippedSource": "Adam Knight Custom Providers",
       "skippedVersion": 1,
-      "reason": "lower source priority"
+      "reason": "lower version"
     },
     {
       "plugin": "IndianTVProvider",
@@ -2854,7 +2854,7 @@
     {
       "plugin": "ReAnime",
       "selectedSource": "raghav repo",
-      "selectedVersion": 11,
+      "selectedVersion": 12,
       "skippedSource": "Phisher Repo",
       "skippedVersion": 6,
       "reason": "lower version"
@@ -2942,7 +2942,7 @@
     {
       "plugin": "StreamHubOne",
       "selectedSource": "Desi Extensions",
-      "selectedVersion": 98,
+      "selectedVersion": 100,
       "skippedSource": "MegaRepo Verified Immutable Recovery",
       "skippedVersion": 63,
       "reason": "lower version"
@@ -3239,8 +3239,8 @@
   "failedPlugins": [],
   "changes": {
     "added": 0,
-    "updated": 3,
-    "unchanged": 540,
+    "updated": 4,
+    "unchanged": 539,
     "removed": 0
   },
   "changeDetails": {
@@ -3250,12 +3250,12 @@
       {
         "plugin": "RaghavAnime",
         "name": "RaghavAnime",
-        "version": 99,
+        "version": 100,
         "sourceId": "raghav",
         "sourceName": "raghav repo",
         "category": "Anime",
-        "fromVersion": 98,
-        "toVersion": 99,
+        "fromVersion": 99,
+        "toVersion": 100,
         "fromSourceId": "raghav",
         "fromSource": "raghav repo",
         "toSourceId": "raghav",
@@ -3264,12 +3264,12 @@
       {
         "plugin": "RaghavAnimeKitsu",
         "name": "RaghavAnimeKitsu",
-        "version": 50,
+        "version": 51,
         "sourceId": "raghav",
         "sourceName": "raghav repo",
         "category": "Anime",
-        "fromVersion": 49,
-        "toVersion": 50,
+        "fromVersion": 50,
+        "toVersion": 51,
         "fromSourceId": "raghav",
         "fromSource": "raghav repo",
         "toSourceId": "raghav",
@@ -3278,16 +3278,30 @@
       {
         "plugin": "ReAnime",
         "name": "ReAnime",
-        "version": 11,
+        "version": 12,
         "sourceId": "raghav",
         "sourceName": "raghav repo",
         "category": "Anime",
-        "fromVersion": 10,
-        "toVersion": 11,
+        "fromVersion": 11,
+        "toVersion": 12,
         "fromSourceId": "raghav",
         "fromSource": "raghav repo",
         "toSourceId": "raghav",
         "toSource": "raghav repo"
+      },
+      {
+        "plugin": "The Movie Flix",
+        "name": "The Movie Flix",
+        "version": 31,
+        "sourceId": "desi",
+        "sourceName": "Desi Extensions",
+        "category": "Indian",
+        "fromVersion": 30,
+        "toVersion": 31,
+        "fromSourceId": "desi",
+        "fromSource": "Desi Extensions",
+        "toSourceId": "desi",
+        "toSource": "Desi Extensions"
       }
     ],
     "removed": []
@@ -6945,14 +6959,14 @@
     {
       "plugin": "india4movies",
       "disposition": "retained_immutable_previous",
-      "candidateSourceId": "adam-custom",
+      "candidateSourceId": "desi",
       "previousSourceId": "adam-custom",
-      "candidateUrl": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/custom-builds/India4Movies.cs3",
+      "candidateUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/India4Movies.cs3",
       "previousUrl": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/6d8bcdaf03fd2bb515da925f97b25835c6f87d1d/India4Movies.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 12865,
-      "observedActualSHA256": "sha256-5672f3897927063961c521155adfd82e14b95ccd8be6a649862985b9bda78164",
+      "observedActualSize": 64599,
+      "observedActualSHA256": "sha256-120fc58921e8242d7ec3541ccab1c46fd17c1925c9624e1e2bf3173f70603c79",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/6d8bcdaf03fd2bb515da925f97b25835c6f87d1d/India4Movies.cs3",
@@ -9783,8 +9797,8 @@
       "previousUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/0af83282ff9d36e0cc7447582b7152cc948fd1cc/StreamHubOne.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 1675489,
-      "observedActualSHA256": "sha256-8483fd7f1765da43467bdd0106b96cf35ded382780db33a9c8d96f723ddbef86",
+      "observedActualSize": 1702383,
+      "observedActualSHA256": "sha256-5bb3889871e23146dd805419063c921bb9540f2127f581104a327e52f4e0b711",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/Faisal0786/Desi/0af83282ff9d36e0cc7447582b7152cc948fd1cc/StreamHubOne.cs3",
@@ -9815,8 +9829,8 @@
       "previousUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/StreamPlay.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 2470718,
-      "observedActualSHA256": "sha256-6d405f1487cc95dc9d0ccebade29637a89fa7111f494ddebe4ebfcd6f74b0751",
+      "observedActualSize": 2371271,
+      "observedActualSHA256": "sha256-46556faa04c5cd37cc313caf13bb88d6a806af95e0ca60678b173e13018cc748",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/StreamPlay.cs3",
@@ -10156,22 +10170,6 @@
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/f629c7ce2f09e1643ac4149a793c20c0901c6f91/TamilUltraProvider.cs3",
-      "fallbackThroughRecoveryLock": true
-    },
-    {
-      "plugin": "the movie flix",
-      "disposition": "retained_immutable_previous",
-      "candidateSourceId": "desi",
-      "previousSourceId": "desi",
-      "candidateUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/The%20Movie%20Flix.cs3",
-      "previousUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/510c9a6d2553797c01821409d98d81167f9a63e2/The%20Movie%20Flix.cs3",
-      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
-      "observedVerification": "hash_verified",
-      "observedActualSize": 60319,
-      "observedActualSHA256": "sha256-9e6309b8ecea6a56479b9f7f907c4d98f99f2acfce499c46a196bc6c96ace029",
-      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
-      "fallbackVerified": true,
-      "fallbackPin": "https://raw.githubusercontent.com/Faisal0786/Desi/510c9a6d2553797c01821409d98d81167f9a63e2/The%20Movie%20Flix.cs3",
       "fallbackThroughRecoveryLock": true
     },
     {
@@ -11468,12 +11466,12 @@
       "fallbackAssessment": "candidate removal requires explicit review"
     }
   ],
-  "originalSourceReportDigest": "8b65ac5fefd0390b1953f065cbc87e03e2c9a1956d7decdd23bb93666bfaa8d7",
+  "originalSourceReportDigest": "963b06b493d6624aab06ec0fb202a646bf5504e593d01b187b06c98ad3fc3ced",
   "inputSnapshotDigests": {
-    "candidate": "33dc0ac5d3e691e658bda592468e9f1ca368a980de6e6ff884884d5d22d0c0db",
-    "previous": "bc421a1d88bb57ba1d7edeecfbb813d81761d1f2444c653592594d8740ce9c1e",
-    "candidateProvenance": "4b5a30e2a19ff3eb2aa6c2870c6cd07f530db03c6ecb836dce199ae7e6efa0a0",
-    "previousProvenance": "62031f2f794f8a653a5e799ea4465ab8c72951f123f311cc8f90eeb375633953"
+    "candidate": "83b7f5f6cadf2025b2a80c5e134f5104bf462ed3e426e07a7cd155611d0dce77",
+    "previous": "de550dbff346609fddb0fb188b23a3e09dcd46e535e94204e02beca432265a0f",
+    "candidateProvenance": "b5e6f0cdf6f3044115a17f4e10a4eacbb2328a2fad12300686e4b6e899e93f2c",
+    "previousProvenance": "a928c866649dd4d6a7d64d0e808e1610606c000b6b89fc25b1e4f92e4765f981"
   },
   "trustedPolicyUpgrades": [
     {
@@ -11482,12 +11480,12 @@
       "sourceId": "raghav",
       "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
       "originalUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
-      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/RaghavAnime.cs3",
-      "version": 99,
-      "fileSize": 730020,
-      "fileHash": "sha256-4cbac9f85f5c62c17a6635f6cebd65d14dc16d106b3b9296f974dde17fa2040f",
-      "immutableCommit": "30139022f657872cb32e75afcf8087ecab6e730d",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/plugins.json",
+      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/7189e621b2ecffbf2ec339791c817ddec7fa4d52/RaghavAnime.cs3",
+      "version": 100,
+      "fileSize": 735738,
+      "fileHash": "sha256-ad693967f00e3d81de237d7e714caab5eaac8d102cdd11778d4283d6a4453164",
+      "immutableCommit": "7189e621b2ecffbf2ec339791c817ddec7fa4d52",
+      "pinnedIndexUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/7189e621b2ecffbf2ec339791c817ddec7fa4d52/plugins.json",
       "pinnedIndexVerified": true,
       "separateBytesVerified": true
     },
@@ -11497,12 +11495,12 @@
       "sourceId": "raghav",
       "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
       "originalUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
-      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/RaghavAnimeKitsu.cs3",
-      "version": 50,
-      "fileSize": 716292,
-      "fileHash": "sha256-775e9790d218e4de42a2f830e979909ee6447db2f198f0ddca6c48f105a71711",
-      "immutableCommit": "30139022f657872cb32e75afcf8087ecab6e730d",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/plugins.json",
+      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/7189e621b2ecffbf2ec339791c817ddec7fa4d52/RaghavAnimeKitsu.cs3",
+      "version": 51,
+      "fileSize": 722820,
+      "fileHash": "sha256-7066ef0e2a0853e60352a5dc069afe75b4332736c66e84762cb8e2da9e7f1c28",
+      "immutableCommit": "7189e621b2ecffbf2ec339791c817ddec7fa4d52",
+      "pinnedIndexUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/7189e621b2ecffbf2ec339791c817ddec7fa4d52/plugins.json",
       "pinnedIndexVerified": true,
       "separateBytesVerified": true
     },
@@ -11512,12 +11510,27 @@
       "sourceId": "raghav",
       "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
       "originalUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/ReAnime.cs3",
-      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/ReAnime.cs3",
-      "version": 11,
-      "fileSize": 64575,
-      "fileHash": "sha256-1ed9158295846a5314699605a39f5a5fe5f28f74160b1dc75c65988dcc798663",
-      "immutableCommit": "30139022f657872cb32e75afcf8087ecab6e730d",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/plugins.json",
+      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/7189e621b2ecffbf2ec339791c817ddec7fa4d52/ReAnime.cs3",
+      "version": 12,
+      "fileSize": 64863,
+      "fileHash": "sha256-2c38d059a21f7a3bfc0acd43419993e49ef905dfaf5dffcb8d90a30d257846ad",
+      "immutableCommit": "7189e621b2ecffbf2ec339791c817ddec7fa4d52",
+      "pinnedIndexUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/7189e621b2ecffbf2ec339791c817ddec7fa4d52/plugins.json",
+      "pinnedIndexVerified": true,
+      "separateBytesVerified": true
+    },
+    {
+      "authorizationKind": "trusted_upstream_policy_v1",
+      "plugin": "the movie flix",
+      "sourceId": "desi",
+      "sourceRepository": "https://github.com/Faisal0786/Desi",
+      "originalUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/The%20Movie%20Flix.cs3",
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/58f0daffa30ac1869a629247ba9f264e6f10850c/The%20Movie%20Flix.cs3",
+      "version": 31,
+      "fileSize": 60319,
+      "fileHash": "sha256-f4ae0391672976e5cf546470b8bd67bce7a0fe2b855c2ea2daf15c09991072c7",
+      "immutableCommit": "58f0daffa30ac1869a629247ba9f264e6f10850c",
+      "pinnedIndexUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/58f0daffa30ac1869a629247ba9f264e6f10850c/plugins.json",
       "pinnedIndexVerified": true,
       "separateBytesVerified": true
     }

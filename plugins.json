@@ -8167,16 +8167,16 @@
     "name": "[Live] RadioIndiaProvider"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/RaghavAnime.cs3",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/7189e621b2ecffbf2ec339791c817ddec7fa4d52/RaghavAnime.cs3",
     "status": 1,
-    "version": 99,
+    "version": 100,
     "name": "[Anime] RaghavAnime",
     "internalName": "RaghavAnime",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources",
-    "fileSize": 730020,
+    "fileSize": 735738,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -8186,19 +8186,19 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-4cbac9f85f5c62c17a6635f6cebd65d14dc16d106b3b9296f974dde17fa2040f"
+    "fileHash": "sha256-ad693967f00e3d81de237d7e714caab5eaac8d102cdd11778d4283d6a4453164"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/RaghavAnimeKitsu.cs3",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/7189e621b2ecffbf2ec339791c817ddec7fa4d52/RaghavAnimeKitsu.cs3",
     "status": 1,
-    "version": 50,
+    "version": 51,
     "name": "[Anime] RaghavAnimeKitsu",
     "internalName": "RaghavAnimeKitsu",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources - Kitsu Catalog",
-    "fileSize": 716292,
+    "fileSize": 722820,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -8208,7 +8208,7 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-775e9790d218e4de42a2f830e979909ee6447db2f198f0ddca6c48f105a71711"
+    "fileHash": "sha256-7066ef0e2a0853e60352a5dc069afe75b4332736c66e84762cb8e2da9e7f1c28"
   },
   {
     "fileHash": "sha256-6bb6c79530d87c81f4cb72c6f120f4fad7ac8b71152e7f2d99dbf7c5494310df",
@@ -8294,16 +8294,16 @@
     "fileHash": "sha256-3c81c2479bca04347271c3e13dc7b32965633f7d1aeb659f1aa7202b81dc9f14"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/ReAnime.cs3",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/7189e621b2ecffbf2ec339791c817ddec7fa4d52/ReAnime.cs3",
     "status": 1,
-    "version": 11,
+    "version": 12,
     "name": "[Anime] ReAnime",
     "internalName": "ReAnime",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "Re:ANIME - Anime with Sub & Dub",
-    "fileSize": 64575,
+    "fileSize": 64863,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -8313,7 +8313,7 @@
     ],
     "iconUrl": "https://reanime.wtf/logo-480.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-1ed9158295846a5314699605a39f5a5fe5f28f74160b1dc75c65988dcc798663"
+    "fileHash": "sha256-2c38d059a21f7a3bfc0acd43419993e49ef905dfaf5dffcb8d90a30d257846ad"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=http://159.89.250.250&sz=%size%",
@@ -9597,9 +9597,9 @@
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/510c9a6d2553797c01821409d98d81167f9a63e2/The%20Movie%20Flix.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/58f0daffa30ac1869a629247ba9f264e6f10850c/The%20Movie%20Flix.cs3",
     "status": 1,
-    "version": 30,
+    "version": 31,
     "name": "[Indian] The Movie Flix",
     "internalName": "The Movie Flix",
     "authors": [
@@ -9616,7 +9616,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/tmf.png",
     "apiVersion": 1,
-    "fileHash": "sha256-9e6309b8ecea6a56479b9f7f907c4d98f99f2acfce499c46a196bc6c96ace029"
+    "fileHash": "sha256-f4ae0391672976e5cf546470b8bd67bce7a0fe2b855c2ea2daf15c09991072c7"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/TheMoviesFlix.cs3",

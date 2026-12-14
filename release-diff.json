@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13 13:25:33 UTC",
+  "generatedAt": "2026-12-14 13:59:34 UTC",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
   "catalog": {
     "plugins": 543,
@@ -10,8 +10,8 @@
   },
   "changes": {
     "added": 0,
-    "updated": 3,
-    "unchanged": 540,
+    "updated": 4,
+    "unchanged": 539,
     "removed": 0
   },
   "changeDetails": {
@@ -21,12 +21,12 @@
       {
         "plugin": "RaghavAnime",
         "name": "RaghavAnime",
-        "version": 99,
+        "version": 100,
         "sourceId": "raghav",
         "sourceName": "raghav repo",
         "category": "Anime",
-        "fromVersion": 98,
-        "toVersion": 99,
+        "fromVersion": 99,
+        "toVersion": 100,
         "fromSourceId": "raghav",
         "fromSource": "raghav repo",
         "toSourceId": "raghav",
@@ -35,12 +35,12 @@
       {
         "plugin": "RaghavAnimeKitsu",
         "name": "RaghavAnimeKitsu",
-        "version": 50,
+        "version": 51,
         "sourceId": "raghav",
         "sourceName": "raghav repo",
         "category": "Anime",
-        "fromVersion": 49,
-        "toVersion": 50,
+        "fromVersion": 50,
+        "toVersion": 51,
         "fromSourceId": "raghav",
         "fromSource": "raghav repo",
         "toSourceId": "raghav",
@@ -49,16 +49,30 @@
       {
         "plugin": "ReAnime",
         "name": "ReAnime",
-        "version": 11,
+        "version": 12,
         "sourceId": "raghav",
         "sourceName": "raghav repo",
         "category": "Anime",
-        "fromVersion": 10,
-        "toVersion": 11,
+        "fromVersion": 11,
+        "toVersion": 12,
         "fromSourceId": "raghav",
         "fromSource": "raghav repo",
         "toSourceId": "raghav",
         "toSource": "raghav repo"
+      },
+      {
+        "plugin": "The Movie Flix",
+        "name": "The Movie Flix",
+        "version": 31,
+        "sourceId": "desi",
+        "sourceName": "Desi Extensions",
+        "category": "Indian",
+        "fromVersion": 30,
+        "toVersion": 31,
+        "fromSourceId": "desi",
+        "fromSource": "Desi Extensions",
+        "toSourceId": "desi",
+        "toSource": "Desi Extensions"
       }
     ],
     "removed": []
@@ -71,12 +85,12 @@
   "customProviderChanges": [],
   "integrityHealth": {
     "candidateChecked": 623,
-    "candidateAccepted": 123,
-    "immutableOldRetained": 409,
-    "pinnedPreviousRecovered": 409,
+    "candidateAccepted": 124,
+    "immutableOldRetained": 408,
+    "pinnedPreviousRecovered": 408,
     "unverifiedPreviousCarried": 11,
     "quarantinedNotInProposal": 0,
-    "changedOrFailedCandidates": 500,
+    "changedOrFailedCandidates": 499,
     "sizeOnlyLegacyCandidateAccepted": 0,
     "previewPolicy": "compatibility",
     "releaseEligibleWithWarnings": true

@@ -6706,7 +6706,7 @@
     "publishedName": "[Anime] RaghavAnime",
     "category": "Anime",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 99,
+    "selectedVersion": 100,
     "sourceId": "raghav",
     "sourceName": "raghav repo",
     "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
@@ -6715,7 +6715,7 @@
       "raghav"
     ],
     "originalRepositoryUrl": "https://github.com/KSHITIJ8473/raghav",
-    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/RaghavAnime.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/7189e621b2ecffbf2ec339791c817ddec7fa4d52/RaghavAnime.cs3"
   },
   {
     "plugin": "RaghavAnimeKitsu",
@@ -6723,7 +6723,7 @@
     "publishedName": "[Anime] RaghavAnimeKitsu",
     "category": "Anime",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 50,
+    "selectedVersion": 51,
     "sourceId": "raghav",
     "sourceName": "raghav repo",
     "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
@@ -6732,7 +6732,7 @@
       "raghav"
     ],
     "originalRepositoryUrl": "https://github.com/KSHITIJ8473/raghav",
-    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/RaghavAnimeKitsu.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/7189e621b2ecffbf2ec339791c817ddec7fa4d52/RaghavAnimeKitsu.cs3"
   },
   {
     "plugin": "RandomEpisode",
@@ -6809,7 +6809,7 @@
     "publishedName": "[Anime] ReAnime",
     "category": "Anime",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 11,
+    "selectedVersion": 12,
     "sourceId": "raghav",
     "sourceName": "raghav repo",
     "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
@@ -6818,7 +6818,7 @@
       "KSHITIJ8473"
     ],
     "originalRepositoryUrl": "https://github.com/KSHITIJ8473/raghav",
-    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/30139022f657872cb32e75afcf8087ecab6e730d/ReAnime.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/7189e621b2ecffbf2ec339791c817ddec7fa4d52/ReAnime.cs3"
   },
   {
     "plugin": "Rebahin",
@@ -7870,7 +7870,7 @@
     "publishedName": "[Indian] The Movie Flix",
     "category": "Indian",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 30,
+    "selectedVersion": 31,
     "sourceId": "desi",
     "sourceName": "Desi Extensions",
     "sourceRepository": "https://github.com/Faisal0786/Desi",
@@ -7879,7 +7879,7 @@
       "Faisal"
     ],
     "originalRepositoryUrl": "https://github.com/Faisal0786/Desi",
-    "packageUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/510c9a6d2553797c01821409d98d81167f9a63e2/The%20Movie%20Flix.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/58f0daffa30ac1869a629247ba9f264e6f10850c/The%20Movie%20Flix.cs3"
   },
   {
     "plugin": "TheMoviesFlix",
