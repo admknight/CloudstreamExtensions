@@ -78,18 +78,18 @@ This shortcode and manifest load the **entire published catalog**, not a persona
 
 ## 📊 Current dashboard
 
-Last successful refresh: **2026-12-13 13:25:33 UTC**
+Last successful refresh: **2026-12-14 13:59:34 UTC**
 
 | Available | Package failures | Active sources | Failed sources | Added | Updated | Removed |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 543 | 0 | 37 | 0 | 0 | 3 | 0 |
+| 543 | 0 | 37 | 0 | 0 | 4 | 0 |
 
 ## Integrity status — separate from package reachability
 
 - **623 candidate packages** inspected for declared length and SHA-256 when present.
-- **123 candidates** accepted under the published trust rules.
+- **124 candidates** accepted under the published trust rules.
 - **11 existing plugin entries** retained with old metadata because newer upstream candidates were rejected.
-- **409 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
+- **408 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
 - **0 unchanged legacy entries** have size-only checks without an authenticated SHA-256.
 
 Unverified deferred plugin URLs are still mutable upstream links. Keeping an old manifest entry does **not** freeze the bytes it serves, and does not approve a changed binary. Unresolved incidents remain open for upstream correction and independent release verification.
@@ -128,7 +128,7 @@ Plugins are grouped with a display-name prefix in CloudStream. The prefix change
 | [CakesTwix UK/UA](https://github.com/CakesTwix/cloudstream-extensions-uk) | ✅ OK | 22 | 21 | 0 | 0 |
 | [CloudX-V2](https://github.com/Asm0d3usX/CloudX-V2) | ✅ OK | 18 | 0 | 0 | 18 |
 | [Storm-ext Fork by redblacker8](https://github.com/redblacker8/storm-ext) | ✅ OK | 39 | 34 | 0 | 0 |
-| [Desi Extensions](https://github.com/Faisal0786/Desi) | ✅ OK | 35 | 10 | 0 | 8 |
+| [Desi Extensions](https://github.com/Faisal0786/Desi) | ✅ OK | 35 | 10 | 0 | 7 |
 | [FLUMMOX Repo](https://github.com/FlummoxGamer/FLUMMOX-Repo) | ✅ OK | 2 | 2 | 0 | 0 |
 | [Ayu CloudStream Games](https://github.com/errorcode26/Ayu-CloudStream-Games) | ✅ OK | 21 | 0 | 0 | 21 |
 | [raghav repo](https://github.com/KSHITIJ8473/raghav) | ✅ OK | 38 | 26 | 0 | 3 |
@@ -143,7 +143,7 @@ Plugins are grouped with a display-name prefix in CloudStream. The prefix change
 | [Mega Repository](https://github.com/self-similarity/MegaRepo) | ✅ OK | 1 | 0 | 0 | 1 |
 | [Rowdy Recovery Builds](https://github.com/RowdyRushya/rowdy-cs-extensions) | ✅ OK | 1 | 0 | 0 | 1 |
 | [CloudStreamHub Recovery Builds](https://github.com/Emre-Kahveci/CloudStreamHub) | ✅ OK | 25 | 1 | 0 | 0 |
-| [Adam Knight Custom Providers](https://github.com/admknight/CloudstreamExtensions) | ✅ OK | 6 | 6 | 0 | 0 |
+| [Adam Knight Custom Providers](https://github.com/admknight/CloudstreamExtensions) | ✅ OK | 6 | 6 | 0 | 1 |
 | [doGior's Had Enough](https://github.com/doGior/doGiorsHadEnough) | ✅ OK | 15 | 9 | 0 | 6 |
 | [Gian-Fr Italian Provider](https://github.com/Gian-Fr/ItalianProvider) | ✅ OK | 2 | 0 | 0 | 2 |
 | [Aniyomi Compat](https://github.com/CranberrySoup/AniyomiCompatExtension) | ✅ OK | 1 | 0 | 0 | 1 |
@@ -365,9 +365,9 @@ CloudStream display prefix: `[Anime]`
 | 50 | **NineAnime** | 11 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
 | 51 | **OnePace** | 23 | en | Anime | Phisher Repo | Unchanged |
 | 52 | **Otakutsu** | 4 | en | Anime, AnimeMovie | FLUMMOX Repo | Unchanged |
-| 53 | **RaghavAnime** | 99 | en | Anime, AnimeMovie, OVA | raghav repo | Updated (verified by candidate policy) |
-| 54 | **RaghavAnimeKitsu** | 50 | en | Anime, AnimeMovie, OVA | raghav repo | Updated (verified by candidate policy) |
-| 55 | **ReAnime** | 11 | en | Anime, AnimeMovie, OVA | raghav repo | Updated (verified by candidate policy) |
+| 53 | **RaghavAnime** | 100 | en | Anime, AnimeMovie, OVA | raghav repo | Updated (verified by candidate policy) |
+| 54 | **RaghavAnimeKitsu** | 51 | en | Anime, AnimeMovie, OVA | raghav repo | Updated (verified by candidate policy) |
+| 55 | **ReAnime** | 12 | en | Anime, AnimeMovie, OVA | raghav repo | Updated (verified by candidate policy) |
 | 56 | **ReyDonghuaProvider** | 2 | mx | Anime | Storm-ext Fork by redblacker8 | Unchanged |
 | 57 | **Subsplease** | 4 | en | Anime | cs-karma | Unchanged |
 | 58 | **TioAnimeProvider** | 4 | es | Anime, OVA | Storm-ext Fork by redblacker8 | Unchanged |
@@ -454,7 +454,7 @@ CloudStream display prefix: `[Indian]`
 | 68 | **TamilDhoolProvider** | 42 | ta | TvSeries | CNC Repo (All Language) | Unchanged |
 | 69 | **Tamilian** | 34 | ta | Movies | CNC Repo (All Language) | Unchanged |
 | 70 | **TamilToon** | 9 | hi | Movie, TvSeries, Anime, AsianDrama | Desi Extensions | Unchanged |
-| 71 | **The Movie Flix** | 30 | hi | TvSeries, Movie, Anime | Desi Extensions | Unchanged |
+| 71 | **The Movie Flix** | 31 | hi | TvSeries, Movie, Anime | Desi Extensions | Updated (verified by candidate policy) |
 | 72 | **ToonHub** | 12 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
 | 73 | **Toonstream** | 10 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
 | 74 | **ToonTales** | 5 | hi | Cartoon | Phisher Repo | Unchanged |
@@ -853,7 +853,7 @@ When the same plugin is published by more than one source, the highest version i
 | Idlix | Nonton Indo v10 | CloudX-V2 v1 (lower version) |
 | IfsaLog | MegaRepo Verified Immutable Recovery v3 | Turkish Providers Repository \| @KekikAkademi v3 (lower source priority) |
 | InatBox | MegaRepo Verified Immutable Recovery v24 | Turkish Providers Repository \| @KekikAkademi v24 (lower source priority) |
-| India4Movies | Adam Knight Custom Providers v1 | Desi Extensions v1 (lower source priority) |
+| India4Movies | Desi Extensions v2 | Adam Knight Custom Providers v1 (lower version) |
 | IndianTVProvider | MegaRepo Verified Immutable Recovery v6 | Kim Recovery Builds v6 (lower source priority) |
 | Indomax | MegaRepo Verified Immutable Recovery v1 | CloudX-V2 v1 (lower source priority) |
 | IPTVProvider | MegaRepo Verified Immutable Recovery v9 | Tearrs Vietnamese Extension v9 (lower source priority) |
@@ -905,7 +905,7 @@ When the same plugin is published by more than one source, the highest version i
 | PrinceOfPersia | MegaRepo Verified Immutable Recovery v10 | Ayu CloudStream Games v10 (lower source priority) |
 | Pusatmovie | MegaRepo Verified Immutable Recovery v1 | CloudX-V2 v1 (lower source priority) |
 | RareFilmm | CloudStreamHub Recovery Builds v20 | Turkish Providers Repository \| @KekikAkademi v3 (lower version) |
-| ReAnime | raghav repo v11 | Phisher Repo v6 (lower version) |
+| ReAnime | raghav repo v12 | Phisher Repo v6 (lower version) |
 | RecTV | MegaRepo Verified Immutable Recovery v97 | Turkish Providers Repository \| @KekikAkademi v97 (lower source priority) |
 | Rowdy | MegaRepo Verified Immutable Recovery v21 | Rowdy Recovery Builds v21 (lower source priority) |
 | Sarangfilm | MegaRepo Verified Immutable Recovery v1 | CloudX-V2 v1 (lower source priority) |
@@ -916,7 +916,7 @@ When the same plugin is published by more than one source, the highest version i
 | SinemaCX | MegaRepo Verified Immutable Recovery v18 | Turkish Providers Repository \| @KekikAkademi v18 (lower source priority) |
 | SkymoviesHD | MegaRepo Verified Immutable Recovery v1 | Cinephile v1 (lower source priority) |
 | Sokuja | Nonton Indo v4 | cs-karma v3 (lower version) |
-| StreamHubOne | Desi Extensions v98 | MegaRepo Verified Immutable Recovery v63 (lower version) |
+| StreamHubOne | Desi Extensions v100 | MegaRepo Verified Immutable Recovery v63 (lower version) |
 | StreamingCommunity | DieGon Repository v54 | doGior's Had Enough v35 (lower version) |
 | StremioProvider | MegaRepo Verified Immutable Recovery v7 | Tearrs Vietnamese Extension v7 (lower source priority) |
 | SuperFilmGeldi | MegaRepo Verified Immutable Recovery v22 | Turkish Providers Repository \| @KekikAkademi v22 (lower source priority) |
