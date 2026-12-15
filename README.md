@@ -78,18 +78,18 @@ This shortcode and manifest load the **entire published catalog**, not a persona
 
 ## 📊 Current dashboard
 
-Last successful refresh: **2026-12-14 13:59:34 UTC**
+Last successful refresh: **2026-12-15 19:30:53 UTC**
 
 | Available | Package failures | Active sources | Failed sources | Added | Updated | Removed |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 543 | 0 | 37 | 0 | 0 | 4 | 0 |
+| 543 | 0 | 37 | 0 | 0 | 1 | 0 |
 
 ## Integrity status — separate from package reachability
 
 - **623 candidate packages** inspected for declared length and SHA-256 when present.
-- **124 candidates** accepted under the published trust rules.
+- **121 candidates** accepted under the published trust rules.
 - **11 existing plugin entries** retained with old metadata because newer upstream candidates were rejected.
-- **408 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
+- **411 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
 - **0 unchanged legacy entries** have size-only checks without an authenticated SHA-256.
 
 Unverified deferred plugin URLs are still mutable upstream links. Keeping an old manifest entry does **not** freeze the bytes it serves, and does not approve a changed binary. Unresolved incidents remain open for upstream correction and independent release verification.
@@ -365,9 +365,9 @@ CloudStream display prefix: `[Anime]`
 | 50 | **NineAnime** | 11 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
 | 51 | **OnePace** | 23 | en | Anime | Phisher Repo | Unchanged |
 | 52 | **Otakutsu** | 4 | en | Anime, AnimeMovie | FLUMMOX Repo | Unchanged |
-| 53 | **RaghavAnime** | 100 | en | Anime, AnimeMovie, OVA | raghav repo | Updated (verified by candidate policy) |
-| 54 | **RaghavAnimeKitsu** | 51 | en | Anime, AnimeMovie, OVA | raghav repo | Updated (verified by candidate policy) |
-| 55 | **ReAnime** | 12 | en | Anime, AnimeMovie, OVA | raghav repo | Updated (verified by candidate policy) |
+| 53 | **RaghavAnime** | 100 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
+| 54 | **RaghavAnimeKitsu** | 51 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
+| 55 | **ReAnime** | 12 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
 | 56 | **ReyDonghuaProvider** | 2 | mx | Anime | Storm-ext Fork by redblacker8 | Unchanged |
 | 57 | **Subsplease** | 4 | en | Anime | cs-karma | Unchanged |
 | 58 | **TioAnimeProvider** | 4 | es | Anime, OVA | Storm-ext Fork by redblacker8 | Unchanged |
@@ -454,7 +454,7 @@ CloudStream display prefix: `[Indian]`
 | 68 | **TamilDhoolProvider** | 42 | ta | TvSeries | CNC Repo (All Language) | Unchanged |
 | 69 | **Tamilian** | 34 | ta | Movies | CNC Repo (All Language) | Unchanged |
 | 70 | **TamilToon** | 9 | hi | Movie, TvSeries, Anime, AsianDrama | Desi Extensions | Unchanged |
-| 71 | **The Movie Flix** | 31 | hi | TvSeries, Movie, Anime | Desi Extensions | Updated (verified by candidate policy) |
+| 71 | **The Movie Flix** | 31 | hi | TvSeries, Movie, Anime | Desi Extensions | Unchanged |
 | 72 | **ToonHub** | 12 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
 | 73 | **Toonstream** | 10 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
 | 74 | **ToonTales** | 5 | hi | Cartoon | Phisher Repo | Unchanged |
@@ -665,7 +665,7 @@ CloudStream display prefix: `[Adult]`
 | 10 | **Eporner** | 14 | en | NSFW | CXXX | Unchanged |
 | 11 | **FreePornVideos** | 5 | en | NSFW | CXXX | Unchanged |
 | 12 | **FullPorner** | 2 | en | NSFW | MegaRepo Verified Immutable Recovery | Unchanged |
-| 13 | **FXPrnHD** | 3 | en | NSFW | CXXX | Unchanged |
+| 13 | **FXPrnHD** | 4 | en | NSFW | CXXX | Updated (verified by candidate policy) |
 | 14 | **Hahomoe** | 8 | en | NSFW | CXXX | Unchanged |
 | 15 | **Hanime** | 9 | en | NSFW | CXXX | Unchanged |
 | 16 | **Happy2hub** | 2 | en | NSFW | CXXX | Unchanged |
@@ -798,7 +798,7 @@ When the same plugin is published by more than one source, the highest version i
 | AnimeVietsubProvider | MegaRepo Verified Immutable Recovery v14 | Vietnamese CloudStream Index v14 (lower source priority) |
 | AnimeWorld | DieGon Repository v20 | doGior's Had Enough v18 (lower version) |
 | AnimeWorld | DieGon Repository v20 | cs-karma v5 (lower version) |
-| AniPM | raghav repo v11 | Phisher Repo v3 (lower version) |
+| AniPM | raghav repo v11 | Phisher Repo v6 (lower version) |
 | AniyomiProvider | MegaRepo Verified Immutable Recovery v8 | Aniyomi Compat v8 (lower source priority) |
 | Anizone | Phisher Repo v18 | Desi Extensions v4 (lower version) |
 | Anv | raghav repo v8 | MegaRepo Verified Immutable Recovery v1 (lower version) |
