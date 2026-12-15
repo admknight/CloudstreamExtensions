@@ -3394,7 +3394,7 @@
     "publishedName": "[Adult] FXPrnHD",
     "category": "Adult",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 3,
+    "selectedVersion": 4,
     "sourceId": "cxxx",
     "sourceName": "CXXX",
     "sourceRepository": "https://github.com/phisher98/CXXX",
@@ -3406,7 +3406,7 @@
       "phisher98"
     ],
     "originalRepositoryUrl": "https://github.com/phisher98/CXXX",
-    "packageUrl": "https://raw.githubusercontent.com/phisher98/CXXX/9ed02f794ba7a0981e5f9038fe308c70b156a232/FXPrnHD.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/phisher98/CXXX/3df598b263435248f46c2872bcf269c260bfc246/FXPrnHD.cs3"
   },
   {
     "plugin": "Game2048",

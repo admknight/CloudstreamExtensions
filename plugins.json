@@ -4159,16 +4159,16 @@
     "fileHash": "sha256-162230f11f5d95232e35d172e4fb985839217d2563963a718349741d776b0f8b"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/CXXX/9ed02f794ba7a0981e5f9038fe308c70b156a232/FXPrnHD.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/CXXX/3df598b263435248f46c2872bcf269c260bfc246/FXPrnHD.cs3",
     "status": 1,
-    "version": 3,
+    "version": 4,
     "name": "[Adult] FXPrnHD",
     "internalName": "FXPrnHD",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "(VPN) Premium porn with 4K support",
-    "fileSize": 12110,
+    "fileSize": 15617,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -4176,7 +4176,7 @@
     ],
     "iconUrl": "https://fxpornhd.com/wp-content/uploads/2024/06/logo-fxpornhd.com_.png",
     "apiVersion": 1,
-    "fileHash": "sha256-bc4fab1c2c91c3a666a71d33b590ff42bc271a18139a1043a4c3a29994786e72"
+    "fileHash": "sha256-7f5cf08d51a288b5981a5a9faf73ff786999b94e11aa53b207f41ddd5e1ffa19"
   },
   {
     "name": "[Other] Game2048",

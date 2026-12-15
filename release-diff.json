@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14 13:59:34 UTC",
+  "generatedAt": "2026-12-15 19:30:53 UTC",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
   "catalog": {
     "plugins": 543,
@@ -10,8 +10,8 @@
   },
   "changes": {
     "added": 0,
-    "updated": 4,
-    "unchanged": 539,
+    "updated": 1,
+    "unchanged": 542,
     "removed": 0
   },
   "changeDetails": {
@@ -19,60 +19,18 @@
     "recovered": [],
     "updated": [
       {
-        "plugin": "RaghavAnime",
-        "name": "RaghavAnime",
-        "version": 100,
-        "sourceId": "raghav",
-        "sourceName": "raghav repo",
-        "category": "Anime",
-        "fromVersion": 99,
-        "toVersion": 100,
-        "fromSourceId": "raghav",
-        "fromSource": "raghav repo",
-        "toSourceId": "raghav",
-        "toSource": "raghav repo"
-      },
-      {
-        "plugin": "RaghavAnimeKitsu",
-        "name": "RaghavAnimeKitsu",
-        "version": 51,
-        "sourceId": "raghav",
-        "sourceName": "raghav repo",
-        "category": "Anime",
-        "fromVersion": 50,
-        "toVersion": 51,
-        "fromSourceId": "raghav",
-        "fromSource": "raghav repo",
-        "toSourceId": "raghav",
-        "toSource": "raghav repo"
-      },
-      {
-        "plugin": "ReAnime",
-        "name": "ReAnime",
-        "version": 12,
-        "sourceId": "raghav",
-        "sourceName": "raghav repo",
-        "category": "Anime",
-        "fromVersion": 11,
-        "toVersion": 12,
-        "fromSourceId": "raghav",
-        "fromSource": "raghav repo",
-        "toSourceId": "raghav",
-        "toSource": "raghav repo"
-      },
-      {
-        "plugin": "The Movie Flix",
-        "name": "The Movie Flix",
-        "version": 31,
-        "sourceId": "desi",
-        "sourceName": "Desi Extensions",
-        "category": "Indian",
-        "fromVersion": 30,
-        "toVersion": 31,
-        "fromSourceId": "desi",
-        "fromSource": "Desi Extensions",
-        "toSourceId": "desi",
-        "toSource": "Desi Extensions"
+        "plugin": "FXPrnHD",
+        "name": "FXPrnHD",
+        "version": 4,
+        "sourceId": "cxxx",
+        "sourceName": "CXXX",
+        "category": "Adult",
+        "fromVersion": 3,
+        "toVersion": 4,
+        "fromSourceId": "cxxx",
+        "fromSource": "CXXX",
+        "toSourceId": "cxxx",
+        "toSource": "CXXX"
       }
     ],
     "removed": []
@@ -85,12 +43,12 @@
   "customProviderChanges": [],
   "integrityHealth": {
     "candidateChecked": 623,
-    "candidateAccepted": 124,
-    "immutableOldRetained": 408,
-    "pinnedPreviousRecovered": 408,
+    "candidateAccepted": 121,
+    "immutableOldRetained": 411,
+    "pinnedPreviousRecovered": 411,
     "unverifiedPreviousCarried": 11,
     "quarantinedNotInProposal": 0,
-    "changedOrFailedCandidates": 499,
+    "changedOrFailedCandidates": 502,
     "sizeOnlyLegacyCandidateAccepted": 0,
     "previewPolicy": "compatibility",
     "releaseEligibleWithWarnings": true
