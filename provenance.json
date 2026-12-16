@@ -4698,7 +4698,7 @@
     "publishedName": "[Indian] KmMovies",
     "category": "Indian",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 5,
+    "selectedVersion": 6,
     "sourceId": "desi",
     "sourceName": "Desi Extensions",
     "sourceRepository": "https://github.com/Faisal0786/Desi",
@@ -4707,7 +4707,7 @@
       "Faisal"
     ],
     "originalRepositoryUrl": "https://github.com/Faisal0786/Desi",
-    "packageUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/510c9a6d2553797c01821409d98d81167f9a63e2/KmMovies.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/58a03fb24eeba619a508bb25dd73aeb6f20982f3/KmMovies.cs3"
   },
   {
     "plugin": "KoreanTurk",

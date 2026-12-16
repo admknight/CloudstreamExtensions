@@ -1,6 +1,6 @@
 # Adam Knight Mega Repo — Production Change Notes
 
-Generated: **2026-12-15 19:30:53 UTC**
+Generated: **2026-12-16 11:44:51 UTC**
 
 Production catalog: **543 reachable plugins** · **37 healthy sources** · **0 package failures**
 
@@ -13,7 +13,7 @@ Production catalog: **543 reachable plugins** · **37 healthy sources** · **0 p
 
 ## Updated plugins
 
-- **FXPrnHD** v3 → v4 — CXXX
+- **KmMovies** v5 → v6 — Desi Extensions
 
 ## Production health
 

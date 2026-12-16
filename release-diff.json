@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15 19:30:53 UTC",
+  "generatedAt": "2026-12-16 11:44:51 UTC",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
   "catalog": {
     "plugins": 543,
@@ -19,18 +19,18 @@
     "recovered": [],
     "updated": [
       {
-        "plugin": "FXPrnHD",
-        "name": "FXPrnHD",
-        "version": 4,
-        "sourceId": "cxxx",
-        "sourceName": "CXXX",
-        "category": "Adult",
-        "fromVersion": 3,
-        "toVersion": 4,
-        "fromSourceId": "cxxx",
-        "fromSource": "CXXX",
-        "toSourceId": "cxxx",
-        "toSource": "CXXX"
+        "plugin": "KmMovies",
+        "name": "KmMovies",
+        "version": 6,
+        "sourceId": "desi",
+        "sourceName": "Desi Extensions",
+        "category": "Indian",
+        "fromVersion": 5,
+        "toVersion": 6,
+        "fromSourceId": "desi",
+        "fromSource": "Desi Extensions",
+        "toSourceId": "desi",
+        "toSource": "Desi Extensions"
       }
     ],
     "removed": []

@@ -1,6 +1,6 @@
 # Production Aggregation Status
 
-Generated: **2026-12-15 19:30:53 UTC**
+Generated: **2026-12-16 11:44:51 UTC**
 
 Candidate status: **READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW**
 
@@ -267,7 +267,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 196 | **[Adult] FullPorner** | 2 | en | NSFW | MegaRepo Verified Immutable Recovery | Unchanged |
 | 197 | **[Live] FullRaces** | 16 | en | Live, Others | cs-karma | Unchanged |
 | 198 | **[Sports] FullReplays** | 6 | en | Others | Redowan CloudStream | Deferred: previous metadata, unverified upstream bytes |
-| 199 | **[Adult] FXPrnHD** | 4 | en | NSFW | CXXX | Updated (verified by candidate policy) |
+| 199 | **[Adult] FXPrnHD** | 4 | en | NSFW | CXXX | Unchanged |
 | 200 | **[Other] Game2048** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 201 | **[Movies] Gnulahd** | 13 | mx | Movie, Anime, TvSeries | cs-karma | Unchanged |
 | 202 | **[Other] GoldenAudiobook** | 36 | en | Others | CNC Repo (All Language) | Unchanged |
@@ -343,7 +343,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 272 | **[Movies] KKPhimProvider** | 10 |  | Anime, TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 273 | **[Asian] KlikXXi** | 1 | id | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 274 | **[Movies] KlonTVProvider** | 25 | uk | Anime, TvSeries, Cartoon, Movie | CakesTwix UK/UA | Unchanged |
-| 275 | **[Indian] KmMovies** | 5 | hi | Movie, TvSeries, Anime | Desi Extensions | Unchanged |
+| 275 | **[Indian] KmMovies** | 6 | hi | Movie, TvSeries, Anime | Desi Extensions | Updated (verified by candidate policy) |
 | 276 | **[Asian] KoreanTurk** | 7 | tr | AsianDrama | MegaRepo Verified Immutable Recovery | Unchanged |
 | 277 | **[Arabic] Krmzy** | 2 | ar | TvSeries | cs-karma | Unchanged |
 | 278 | **[Adult] KRX18** | 2 | en | NSFW | CXXX | Unchanged |
@@ -747,7 +747,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | SinemaCX | MegaRepo Verified Immutable Recovery v18 | Turkish Providers Repository \| @KekikAkademi v18 (lower source priority) |
 | SkymoviesHD | MegaRepo Verified Immutable Recovery v1 | Cinephile v1 (lower source priority) |
 | Sokuja | Nonton Indo v4 | cs-karma v3 (lower version) |
-| StreamHubOne | Desi Extensions v100 | MegaRepo Verified Immutable Recovery v63 (lower version) |
+| StreamHubOne | Desi Extensions v102 | MegaRepo Verified Immutable Recovery v63 (lower version) |
 | StreamingCommunity | DieGon Repository v54 | doGior's Had Enough v35 (lower version) |
 | StremioProvider | MegaRepo Verified Immutable Recovery v7 | Tearrs Vietnamese Extension v7 (lower source priority) |
 | SuperFilmGeldi | MegaRepo Verified Immutable Recovery v22 | Turkish Providers Repository \| @KekikAkademi v22 (lower source priority) |

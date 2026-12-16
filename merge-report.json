@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15 19:30:53 UTC",
+  "generatedAt": "2026-12-16 11:44:51 UTC",
   "maintainer": "Adam Knight",
   "shortcode": "admknight",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
@@ -218,7 +218,7 @@
       "includedCount": 10,
       "packageFailed": 0,
       "duplicateSkipped": 7,
-      "integrityExceptions": 28,
+      "integrityExceptions": 27,
       "deferredUnverified": 1
     },
     {
@@ -344,7 +344,7 @@
       "includedCount": 66,
       "packageFailed": 0,
       "duplicateSkipped": 4,
-      "integrityExceptions": 82,
+      "integrityExceptions": 83,
       "deferredUnverified": 2
     },
     {
@@ -1604,7 +1604,7 @@
     {
       "plugin": "StreamHubOne",
       "selectedSource": "Desi Extensions",
-      "selectedVersion": 100,
+      "selectedVersion": 102,
       "skippedSource": "MegaRepo Verified Immutable Recovery",
       "skippedVersion": 63,
       "reason": "lower version"
@@ -2942,7 +2942,7 @@
     {
       "plugin": "StreamHubOne",
       "selectedSource": "Desi Extensions",
-      "selectedVersion": 100,
+      "selectedVersion": 102,
       "skippedSource": "MegaRepo Verified Immutable Recovery",
       "skippedVersion": 63,
       "reason": "lower version"
@@ -3248,18 +3248,18 @@
     "recovered": [],
     "updated": [
       {
-        "plugin": "FXPrnHD",
-        "name": "FXPrnHD",
-        "version": 4,
-        "sourceId": "cxxx",
-        "sourceName": "CXXX",
-        "category": "Adult",
-        "fromVersion": 3,
-        "toVersion": 4,
-        "fromSourceId": "cxxx",
-        "fromSource": "CXXX",
-        "toSourceId": "cxxx",
-        "toSource": "CXXX"
+        "plugin": "KmMovies",
+        "name": "KmMovies",
+        "version": 6,
+        "sourceId": "desi",
+        "sourceName": "Desi Extensions",
+        "category": "Indian",
+        "fromVersion": 5,
+        "toVersion": 6,
+        "fromSourceId": "desi",
+        "fromSource": "Desi Extensions",
+        "toSourceId": "desi",
+        "toSource": "Desi Extensions"
       }
     ],
     "removed": []
@@ -3579,8 +3579,8 @@
       "previousUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Alooytv.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 14883,
-      "observedActualSHA256": "sha256-9b39d99a0ac442bab6b43ebd9e53d8267a73781466352199b06620848dd5ac0b",
+      "observedActualSize": 17951,
+      "observedActualSHA256": "sha256-25391a3382ff5c9e3b19612795ee15d825991b027ff175e3b45362409e4d8497",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Alooytv.cs3",
@@ -6387,6 +6387,22 @@
       "fallbackThroughRecoveryLock": true
     },
     {
+      "plugin": "fxprnhd",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "cxxx",
+      "previousSourceId": "cxxx",
+      "candidateUrl": "https://raw.githubusercontent.com/phisher98/CXXX/builds/FXPrnHD.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/phisher98/CXXX/3df598b263435248f46c2872bcf269c260bfc246/FXPrnHD.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 15617,
+      "observedActualSHA256": "sha256-7f5cf08d51a288b5981a5a9faf73ff786999b94e11aa53b207f41ddd5e1ffa19",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/phisher98/CXXX/3df598b263435248f46c2872bcf269c260bfc246/FXPrnHD.cs3",
+      "fallbackThroughRecoveryLock": true
+    },
+    {
       "plugin": "gfymultimedx",
       "disposition": "withheld_new",
       "candidateSourceId": "nontonindo",
@@ -7424,22 +7440,6 @@
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/1cae5ea2406c178b413aaca5f7193f5fcb7ceb76/KlonTVProvider.cs3",
-      "fallbackThroughRecoveryLock": true
-    },
-    {
-      "plugin": "kmmovies",
-      "disposition": "retained_immutable_previous",
-      "candidateSourceId": "desi",
-      "previousSourceId": "desi",
-      "candidateUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/KmMovies.cs3",
-      "previousUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/510c9a6d2553797c01821409d98d81167f9a63e2/KmMovies.cs3",
-      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
-      "observedVerification": "hash_verified",
-      "observedActualSize": 68701,
-      "observedActualSHA256": "sha256-9fe01cae105399d9652722ca89bba47a28277c4a1b69f34ca41d5533cee73432",
-      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
-      "fallbackVerified": true,
-      "fallbackPin": "https://raw.githubusercontent.com/Faisal0786/Desi/510c9a6d2553797c01821409d98d81167f9a63e2/KmMovies.cs3",
       "fallbackThroughRecoveryLock": true
     },
     {
@@ -9787,8 +9787,8 @@
       "previousUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/0af83282ff9d36e0cc7447582b7152cc948fd1cc/StreamHubOne.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 1702383,
-      "observedActualSHA256": "sha256-5bb3889871e23146dd805419063c921bb9540f2127f581104a327e52f4e0b711",
+      "observedActualSize": 1722711,
+      "observedActualSHA256": "sha256-9ea65493d4d3febaf824856f638949fd73019af89361de571e7fe4ac4b1ce890",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/Faisal0786/Desi/0af83282ff9d36e0cc7447582b7152cc948fd1cc/StreamHubOne.cs3",
@@ -11472,26 +11472,26 @@
       "fallbackAssessment": "candidate removal requires explicit review"
     }
   ],
-  "originalSourceReportDigest": "7c8085bf1230c78824f30deaeba6cbada97a2170e370857dd5553b6890c011aa",
+  "originalSourceReportDigest": "dae9baba0627e2d957cb080d9f05d1e64bcfc27cd17bcab9f6ca0c8d920e1265",
   "inputSnapshotDigests": {
-    "candidate": "1c291827e30493d5c5f7aa4a56fd9d9cd55b31668981c799707f9b3c8a0064c9",
-    "previous": "8abc5fc4cc9deee2d0f0d04f09fd710b9211e94483e0df768ecbdaba728d0044",
-    "candidateProvenance": "369adaf5e215a2b455a739c234ac46d230139ef3fb32695e1ce5704b578d91f8",
-    "previousProvenance": "f70b1cb6a6ed43bfd486d1245263c52b0173a44c4597668c9cb549cdd8d1854f"
+    "candidate": "e3a7e5d027f126cb4677228461a6a1d864560d8a8a48ced8579a4941ecb76a17",
+    "previous": "6e11a832eabf0e5b01992c3a86abb1a8f739c2eea533f8b725e3f97ff18af1e1",
+    "candidateProvenance": "d05d2402f0e9018564f2d1394130a98f678ddce2371f7d298a23439f4bae3bca",
+    "previousProvenance": "18814a5cfc1a558c7b9039fa912e80f2cf280abbc409d119b7eb38753c9f866c"
   },
   "trustedPolicyUpgrades": [
     {
       "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "fxprnhd",
-      "sourceId": "cxxx",
-      "sourceRepository": "https://github.com/phisher98/CXXX",
-      "originalUrl": "https://raw.githubusercontent.com/phisher98/CXXX/builds/FXPrnHD.cs3",
-      "url": "https://raw.githubusercontent.com/phisher98/CXXX/3df598b263435248f46c2872bcf269c260bfc246/FXPrnHD.cs3",
-      "version": 4,
-      "fileSize": 15617,
-      "fileHash": "sha256-7f5cf08d51a288b5981a5a9faf73ff786999b94e11aa53b207f41ddd5e1ffa19",
-      "immutableCommit": "3df598b263435248f46c2872bcf269c260bfc246",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/phisher98/CXXX/3df598b263435248f46c2872bcf269c260bfc246/plugins.json",
+      "plugin": "kmmovies",
+      "sourceId": "desi",
+      "sourceRepository": "https://github.com/Faisal0786/Desi",
+      "originalUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/KmMovies.cs3",
+      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/58a03fb24eeba619a508bb25dd73aeb6f20982f3/KmMovies.cs3",
+      "version": 6,
+      "fileSize": 69979,
+      "fileHash": "sha256-aed4c441cf76a181566b76dbb2fb583639bcfc65c3f524d1db897bf4afa63d24",
+      "immutableCommit": "58a03fb24eeba619a508bb25dd73aeb6f20982f3",
+      "pinnedIndexUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/58a03fb24eeba619a508bb25dd73aeb6f20982f3/plugins.json",
       "pinnedIndexVerified": true,
       "separateBytesVerified": true
     }

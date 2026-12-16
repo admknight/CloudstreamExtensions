@@ -78,7 +78,7 @@ This shortcode and manifest load the **entire published catalog**, not a persona
 
 ## 📊 Current dashboard
 
-Last successful refresh: **2026-12-15 19:30:53 UTC**
+Last successful refresh: **2026-12-16 11:44:51 UTC**
 
 | Available | Package failures | Active sources | Failed sources | Added | Updated | Removed |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -425,7 +425,7 @@ CloudStream display prefix: `[Indian]`
 | 39 | **India4Movies** | 1 | hi | Movie, TvSeries | Adam Knight Custom Providers | Unchanged |
 | 40 | **IStreamFlare** | 6 | hi | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Unchanged |
 | 41 | **Kartoons** | 5 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
-| 42 | **KmMovies** | 5 | hi | Movie, TvSeries, Anime | Desi Extensions | Unchanged |
+| 42 | **KmMovies** | 6 | hi | Movie, TvSeries, Anime | Desi Extensions | Updated (verified by candidate policy) |
 | 43 | **MassTamilanProvider** | 9 | ta | Music, Movie | Phisher Repo | Unchanged |
 | 44 | **Microtv** | 3 | hi | Movie, TvSeries | Phisher Repo | Unchanged |
 | 45 | **MLSBDProvider** | 37 | bn | Movie, TvSeries, AnimeMovie, AsianDrama | CNC Repo (All Language) | Unchanged |
@@ -665,7 +665,7 @@ CloudStream display prefix: `[Adult]`
 | 10 | **Eporner** | 14 | en | NSFW | CXXX | Unchanged |
 | 11 | **FreePornVideos** | 5 | en | NSFW | CXXX | Unchanged |
 | 12 | **FullPorner** | 2 | en | NSFW | MegaRepo Verified Immutable Recovery | Unchanged |
-| 13 | **FXPrnHD** | 4 | en | NSFW | CXXX | Updated (verified by candidate policy) |
+| 13 | **FXPrnHD** | 4 | en | NSFW | CXXX | Unchanged |
 | 14 | **Hahomoe** | 8 | en | NSFW | CXXX | Unchanged |
 | 15 | **Hanime** | 9 | en | NSFW | CXXX | Unchanged |
 | 16 | **Happy2hub** | 2 | en | NSFW | CXXX | Unchanged |
@@ -916,7 +916,7 @@ When the same plugin is published by more than one source, the highest version i
 | SinemaCX | MegaRepo Verified Immutable Recovery v18 | Turkish Providers Repository \| @KekikAkademi v18 (lower source priority) |
 | SkymoviesHD | MegaRepo Verified Immutable Recovery v1 | Cinephile v1 (lower source priority) |
 | Sokuja | Nonton Indo v4 | cs-karma v3 (lower version) |
-| StreamHubOne | Desi Extensions v100 | MegaRepo Verified Immutable Recovery v63 (lower version) |
+| StreamHubOne | Desi Extensions v102 | MegaRepo Verified Immutable Recovery v63 (lower version) |
 | StreamingCommunity | DieGon Repository v54 | doGior's Had Enough v35 (lower version) |
 | StremioProvider | MegaRepo Verified Immutable Recovery v7 | Tearrs Vietnamese Extension v7 (lower source priority) |
 | SuperFilmGeldi | MegaRepo Verified Immutable Recovery v22 | Turkish Providers Repository \| @KekikAkademi v22 (lower source priority) |

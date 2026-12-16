@@ -5731,16 +5731,16 @@
     "name": "[Movies] KlonTVProvider"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/510c9a6d2553797c01821409d98d81167f9a63e2/KmMovies.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/58a03fb24eeba619a508bb25dd73aeb6f20982f3/KmMovies.cs3",
     "status": 1,
-    "version": 5,
+    "version": 6,
     "name": "[Indian] KmMovies",
     "internalName": "KmMovies",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "KMMovies: Download & Stream Free Latest Hindi, English & Dubbed Movies in 480p, 720p, 1080p & 4K – Formerly Khatrimaza.",
-    "fileSize": 68701,
+    "fileSize": 69979,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "hi",
     "tvTypes": [
@@ -5750,7 +5750,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/kmmovies.png",
     "apiVersion": 1,
-    "fileHash": "sha256-9fe01cae105399d9652722ca89bba47a28277c4a1b69f34ca41d5533cee73432"
+    "fileHash": "sha256-aed4c441cf76a181566b76dbb2fb583639bcfc65c3f524d1db897bf4afa63d24"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=koreanturk.com&sz=%size%",
