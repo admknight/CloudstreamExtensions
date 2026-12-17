@@ -78,7 +78,7 @@ This shortcode and manifest load the **entire published catalog**, not a persona
 
 ## 📊 Current dashboard
 
-Last successful refresh: **2026-12-16 11:44:51 UTC**
+Last successful refresh: **2026-12-17 05:48:56 UTC**
 
 | Available | Package failures | Active sources | Failed sources | Added | Updated | Removed |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -86,7 +86,7 @@ Last successful refresh: **2026-12-16 11:44:51 UTC**
 
 ## Integrity status — separate from package reachability
 
-- **623 candidate packages** inspected for declared length and SHA-256 when present.
+- **627 candidate packages** inspected for declared length and SHA-256 when present.
 - **121 candidates** accepted under the published trust rules.
 - **11 existing plugin entries** retained with old metadata because newer upstream candidates were rejected.
 - **411 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
@@ -128,7 +128,7 @@ Plugins are grouped with a display-name prefix in CloudStream. The prefix change
 | [CakesTwix UK/UA](https://github.com/CakesTwix/cloudstream-extensions-uk) | ✅ OK | 22 | 21 | 0 | 0 |
 | [CloudX-V2](https://github.com/Asm0d3usX/CloudX-V2) | ✅ OK | 18 | 0 | 0 | 18 |
 | [Storm-ext Fork by redblacker8](https://github.com/redblacker8/storm-ext) | ✅ OK | 39 | 34 | 0 | 0 |
-| [Desi Extensions](https://github.com/Faisal0786/Desi) | ✅ OK | 35 | 10 | 0 | 7 |
+| [Desi Extensions](https://github.com/Faisal0786/Desi) | ✅ OK | 40 | 10 | 0 | 8 |
 | [FLUMMOX Repo](https://github.com/FlummoxGamer/FLUMMOX-Repo) | ✅ OK | 2 | 2 | 0 | 0 |
 | [Ayu CloudStream Games](https://github.com/errorcode26/Ayu-CloudStream-Games) | ✅ OK | 21 | 0 | 0 | 21 |
 | [raghav repo](https://github.com/KSHITIJ8473/raghav) | ✅ OK | 38 | 26 | 0 | 3 |
@@ -425,7 +425,7 @@ CloudStream display prefix: `[Indian]`
 | 39 | **India4Movies** | 1 | hi | Movie, TvSeries | Adam Knight Custom Providers | Unchanged |
 | 40 | **IStreamFlare** | 6 | hi | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Unchanged |
 | 41 | **Kartoons** | 5 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
-| 42 | **KmMovies** | 6 | hi | Movie, TvSeries, Anime | Desi Extensions | Updated (verified by candidate policy) |
+| 42 | **KmMovies** | 6 | hi | Movie, TvSeries, Anime | Desi Extensions | Unchanged |
 | 43 | **MassTamilanProvider** | 9 | ta | Music, Movie | Phisher Repo | Unchanged |
 | 44 | **Microtv** | 3 | hi | Movie, TvSeries | Phisher Repo | Unchanged |
 | 45 | **MLSBDProvider** | 37 | bn | Movie, TvSeries, AnimeMovie, AsianDrama | CNC Repo (All Language) | Unchanged |
@@ -596,7 +596,7 @@ CloudStream display prefix: `[Live]`
 | 23 | **LivXowProvider** | 27 | ta | Live | CNC Repo (All Language) | Unchanged |
 | 24 | **NetNaija-box** | 8 | en | Movie, TvSeries, Live | raghav repo | Unchanged |
 | 25 | **PlayFyProvider** | 21 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 26 | **PlayZTVProvider** | 49 | ta | Live | CNC Repo (All Language) | Unchanged |
+| 26 | **PlayZTVProvider** | 50 | ta | Live | CNC Repo (All Language) | Updated (verified by candidate policy) |
 | 27 | **PublicSportsIPTV** | 5 | en | Live | Phisher Repo | Unchanged |
 | 28 | **QuickIPTV** | 8 | en | Live | Phisher Repo | Unchanged |
 | 29 | **RadioIndiaProvider** | 35 | ta | Live | CNC Repo (All Language) | Unchanged |
@@ -885,6 +885,7 @@ When the same plugin is published by more than one source, the highest version i
 | MoviesDrive | Phisher Repo v38 | CSX v33 (lower version) |
 | MoviesDrive | Phisher Repo v38 | Desi Extensions v19 (lower version) |
 | Moviesmod | Phisher Repo v38 | CSX v33 (lower version) |
+| Moviesmod | Phisher Repo v38 | Desi Extensions v2 (lower version) |
 | Mp4Moviez | Redowan CloudStream v4 | Cinephile v1 (lower version) |
 | NetflixMirror | MegaRepo Verified Immutable Recovery v32 | Turkish Providers Repository \| @KekikAkademi v32 (lower source priority) |
 | NetflixMirrorProvider | MegaRepo Verified Immutable Recovery v44 | StreamPlay Recovery Builds v44 (lower source priority) |

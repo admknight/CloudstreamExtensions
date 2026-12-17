@@ -1,6 +1,6 @@
 # Adam Knight Mega Repo — Production Change Notes
 
-Generated: **2026-12-16 11:44:51 UTC**
+Generated: **2026-12-17 05:48:56 UTC**
 
 Production catalog: **543 reachable plugins** · **37 healthy sources** · **0 package failures**
 
@@ -13,11 +13,11 @@ Production catalog: **543 reachable plugins** · **37 healthy sources** · **0 p
 
 ## Updated plugins
 
-- **KmMovies** v5 → v6 — Desi Extensions
+- **PlayZTVProvider** v49 → v50 — CNC Repo (All Language)
 
 ## Production health
 
-- Reachable packages: **623**
+- Reachable packages: **627**
 - Package failures: **0**
 - Healthy sources: **37**
 - Failed sources: **0**
@@ -27,7 +27,7 @@ Production catalog: **543 reachable plugins** · **37 healthy sources** · **0 p
 
 ## Integrity status — separate from package reachability
 
-- **623 candidate packages** inspected for declared length and SHA-256 when present.
+- **627 candidate packages** inspected for declared length and SHA-256 when present.
 - **121 candidates** accepted under the published trust rules.
 - **11 existing plugin entries** retained with old metadata because newer upstream candidates were rejected.
 - **411 older package URLs** pinned to freshly reverified immutable, byte-identical releases.

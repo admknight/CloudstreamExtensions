@@ -6400,7 +6400,7 @@
     "publishedName": "[Live] PlayZTVProvider",
     "category": "Live",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 49,
+    "selectedVersion": 50,
     "sourceId": "cnc",
     "sourceName": "CNC Repo (All Language)",
     "sourceRepository": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
@@ -6409,7 +6409,7 @@
       "NivinCNC"
     ],
     "originalRepositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "packageUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/f629c7ce2f09e1643ac4149a793c20c0901c6f91/PlayZTVProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9a0df3fa026baf5970815a3f9d619558be2fcb40/PlayZTVProvider.cs3"
   },
   {
     "plugin": "Pmsm",

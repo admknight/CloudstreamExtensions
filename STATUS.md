@@ -1,6 +1,6 @@
 # Production Aggregation Status
 
-Generated: **2026-12-16 11:44:51 UTC**
+Generated: **2026-12-17 05:48:56 UTC**
 
 Candidate status: **READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW**
 
@@ -10,7 +10,7 @@ Candidate status: **READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW**
 
 ## Integrity status — separate from package reachability
 
-- **623 candidate packages** inspected for declared length and SHA-256 when present.
+- **627 candidate packages** inspected for declared length and SHA-256 when present.
 - **121 candidates** accepted under the published trust rules.
 - **11 existing plugin entries** retained with old metadata because newer upstream candidates were rejected.
 - **411 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
@@ -35,7 +35,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | [CakesTwix UK/UA](https://github.com/CakesTwix/cloudstream-extensions-uk) | ✅ OK | 22 | 21 | 0 | 0 |
 | [CloudX-V2](https://github.com/Asm0d3usX/CloudX-V2) | ✅ OK | 18 | 0 | 0 | 18 |
 | [Storm-ext Fork by redblacker8](https://github.com/redblacker8/storm-ext) | ✅ OK | 39 | 34 | 0 | 0 |
-| [Desi Extensions](https://github.com/Faisal0786/Desi) | ✅ OK | 35 | 10 | 0 | 7 |
+| [Desi Extensions](https://github.com/Faisal0786/Desi) | ✅ OK | 40 | 10 | 0 | 8 |
 | [FLUMMOX Repo](https://github.com/FlummoxGamer/FLUMMOX-Repo) | ✅ OK | 2 | 2 | 0 | 0 |
 | [Ayu CloudStream Games](https://github.com/errorcode26/Ayu-CloudStream-Games) | ✅ OK | 21 | 0 | 0 | 21 |
 | [raghav repo](https://github.com/KSHITIJ8473/raghav) | ✅ OK | 38 | 26 | 0 | 3 |
@@ -343,7 +343,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 272 | **[Movies] KKPhimProvider** | 10 |  | Anime, TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 273 | **[Asian] KlikXXi** | 1 | id | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 274 | **[Movies] KlonTVProvider** | 25 | uk | Anime, TvSeries, Cartoon, Movie | CakesTwix UK/UA | Unchanged |
-| 275 | **[Indian] KmMovies** | 6 | hi | Movie, TvSeries, Anime | Desi Extensions | Updated (verified by candidate policy) |
+| 275 | **[Indian] KmMovies** | 6 | hi | Movie, TvSeries, Anime | Desi Extensions | Unchanged |
 | 276 | **[Asian] KoreanTurk** | 7 | tr | AsianDrama | MegaRepo Verified Immutable Recovery | Unchanged |
 | 277 | **[Arabic] Krmzy** | 2 | ar | TvSeries | cs-karma | Unchanged |
 | 278 | **[Adult] KRX18** | 2 | en | NSFW | CXXX | Unchanged |
@@ -443,7 +443,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 372 | **[Asian] Pinoymoviepedia** | 5 | fil | Movie, TvSeries | Phisher Repo | Unchanged |
 | 373 | **[Indian] Piratexplay** | 5 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
 | 374 | **[Live] PlayFyProvider** | 21 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 375 | **[Live] PlayZTVProvider** | 49 | ta | Live | CNC Repo (All Language) | Unchanged |
+| 375 | **[Live] PlayZTVProvider** | 50 | ta | Live | CNC Repo (All Language) | Updated (verified by candidate policy) |
 | 376 | **[Asian] Pmsm** | 8 | id | Movie, TvSeries | Phisher Repo | Unchanged |
 | 377 | **[Other] Pokemon** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 378 | **[Adult] Porn4fans** | 5 | en | NSFW | CXXX | Unchanged |
@@ -716,6 +716,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | MoviesDrive | Phisher Repo v38 | CSX v33 (lower version) |
 | MoviesDrive | Phisher Repo v38 | Desi Extensions v19 (lower version) |
 | Moviesmod | Phisher Repo v38 | CSX v33 (lower version) |
+| Moviesmod | Phisher Repo v38 | Desi Extensions v2 (lower version) |
 | Mp4Moviez | Redowan CloudStream v4 | Cinephile v1 (lower version) |
 | NetflixMirror | MegaRepo Verified Immutable Recovery v32 | Turkish Providers Repository \| @KekikAkademi v32 (lower source priority) |
 | NetflixMirrorProvider | MegaRepo Verified Immutable Recovery v44 | StreamPlay Recovery Builds v44 (lower source priority) |

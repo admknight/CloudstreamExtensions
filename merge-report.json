@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16 11:44:51 UTC",
+  "generatedAt": "2026-12-17 05:48:56 UTC",
   "maintainer": "Adam Knight",
   "shortcode": "admknight",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
@@ -214,11 +214,11 @@
       "index": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/plugins.json",
       "priority": 25,
       "ok": true,
-      "rawCount": 35,
+      "rawCount": 40,
       "includedCount": 10,
       "packageFailed": 0,
-      "duplicateSkipped": 7,
-      "integrityExceptions": 27,
+      "duplicateSkipped": 8,
+      "integrityExceptions": 32,
       "deferredUnverified": 1
     },
     {
@@ -316,7 +316,7 @@
       "includedCount": 36,
       "packageFailed": 0,
       "duplicateSkipped": 1,
-      "integrityExceptions": 46,
+      "integrityExceptions": 45,
       "deferredUnverified": 0
     },
     {
@@ -545,17 +545,17 @@
   "previousPlugins": 543,
   "uniquePlugins": 543,
   "packageHealth": {
-    "reachable": 623,
+    "reachable": 627,
     "failed": 0
   },
   "integrityHealth": {
-    "candidateChecked": 623,
+    "candidateChecked": 627,
     "candidateAccepted": 121,
     "immutableOldRetained": 411,
     "pinnedPreviousRecovered": 411,
     "unverifiedPreviousCarried": 11,
     "quarantinedNotInProposal": 0,
-    "changedOrFailedCandidates": 502,
+    "changedOrFailedCandidates": 506,
     "sizeOnlyLegacyCandidateAccepted": 0,
     "previewPolicy": "compatibility",
     "releaseEligibleWithWarnings": true
@@ -1351,6 +1351,14 @@
       "selectedVersion": 38,
       "skippedSource": "CSX",
       "skippedVersion": 33,
+      "reason": "lower version"
+    },
+    {
+      "plugin": "Moviesmod",
+      "selectedSource": "Phisher Repo",
+      "selectedVersion": 38,
+      "skippedSource": "Desi Extensions",
+      "skippedVersion": 2,
       "reason": "lower version"
     },
     {
@@ -2692,6 +2700,14 @@
       "reason": "lower version"
     },
     {
+      "plugin": "Moviesmod",
+      "selectedSource": "Phisher Repo",
+      "selectedVersion": 38,
+      "skippedSource": "Desi Extensions",
+      "skippedVersion": 2,
+      "reason": "lower version"
+    },
+    {
       "plugin": "Mp4Moviez",
       "selectedSource": "Redowan CloudStream",
       "selectedVersion": 4,
@@ -3248,18 +3264,18 @@
     "recovered": [],
     "updated": [
       {
-        "plugin": "KmMovies",
-        "name": "KmMovies",
-        "version": 6,
-        "sourceId": "desi",
-        "sourceName": "Desi Extensions",
-        "category": "Indian",
-        "fromVersion": 5,
-        "toVersion": 6,
-        "fromSourceId": "desi",
-        "fromSource": "Desi Extensions",
-        "toSourceId": "desi",
-        "toSource": "Desi Extensions"
+        "plugin": "PlayZTVProvider",
+        "name": "PlayZTVProvider",
+        "version": 50,
+        "sourceId": "cnc",
+        "sourceName": "CNC Repo (All Language)",
+        "category": "Live",
+        "fromVersion": 49,
+        "toVersion": 50,
+        "fromSourceId": "cnc",
+        "fromSource": "CNC Repo (All Language)",
+        "toSourceId": "cnc",
+        "toSource": "CNC Repo (All Language)"
       }
     ],
     "removed": []
@@ -4107,8 +4123,8 @@
       "previousUrl": null,
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 90736,
-      "observedActualSHA256": "sha256-d4f367e86f9bb1371ef74cedb81d85035b783e8ef2662d44ca4dd2188e7d74ed",
+      "observedActualSize": 95931,
+      "observedActualSHA256": "sha256-115037f72d1e91da3bbc1b306faac4fbb0b5c7fc6c23ee4d36c23cc96b79cd39",
       "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
       "fallbackVerified": false,
       "fallbackPin": null,
@@ -4605,6 +4621,22 @@
       "observedVerification": "hash_verified",
       "observedActualSize": 59648,
       "observedActualSHA256": "sha256-dc18270bf9919e37a2cdd08d313c433a7f54382f4523c0f9a37e6e68756319ae",
+      "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
+      "fallbackVerified": false,
+      "fallbackPin": null,
+      "fallbackThroughRecoveryLock": false
+    },
+    {
+      "plugin": "asiaflix",
+      "disposition": "withheld_new",
+      "candidateSourceId": "desi",
+      "previousSourceId": null,
+      "candidateUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/AsiaFlix.cs3",
+      "previousUrl": null,
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 49402,
+      "observedActualSHA256": "sha256-04c9f723bbee318dddc3375d20a4a9d18ee2342f3aad2ed8ed04e8d73a0b4ba4",
       "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
       "fallbackVerified": false,
       "fallbackPin": null,
@@ -5683,6 +5715,22 @@
       "fallbackThroughRecoveryLock": false
     },
     {
+      "plugin": "desiremovies",
+      "disposition": "withheld_new",
+      "candidateSourceId": "desi",
+      "previousSourceId": null,
+      "candidateUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/DesireMovies.cs3",
+      "previousUrl": null,
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 62570,
+      "observedActualSHA256": "sha256-c94891113d04269503fe0d5b21114ab31296bfe30687d39f8cf4d15ec2d371d7",
+      "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
+      "fallbackVerified": false,
+      "fallbackPin": null,
+      "fallbackThroughRecoveryLock": false
+    },
+    {
       "plugin": "desiserialsprovider",
       "disposition": "retained_immutable_previous",
       "candidateSourceId": "cnc",
@@ -5921,6 +5969,22 @@
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/2985764f97818862c660f18aa22c1994eb2c4919/DoramyWorldProvider.cs3",
       "fallbackThroughRecoveryLock": true
+    },
+    {
+      "plugin": "dramacool",
+      "disposition": "withheld_new",
+      "candidateSourceId": "desi",
+      "previousSourceId": null,
+      "candidateUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/DramaCool.cs3",
+      "previousUrl": null,
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 35832,
+      "observedActualSHA256": "sha256-18ed218157830b4041e32b4cb82c29699685d9d90054f3f4d652de3d241f0119",
+      "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
+      "fallbackVerified": false,
+      "fallbackPin": null,
+      "fallbackThroughRecoveryLock": false
     },
     {
       "plugin": "dubbindo",
@@ -6227,6 +6291,22 @@
       "fallbackThroughRecoveryLock": true
     },
     {
+      "plugin": "filmfly",
+      "disposition": "withheld_new",
+      "candidateSourceId": "desi",
+      "previousSourceId": null,
+      "candidateUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/FilmFly.cs3",
+      "previousUrl": null,
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 39043,
+      "observedActualSHA256": "sha256-bc7a1e6102fb0f15f5216f229a9da0d553fc4f200b5722cc9d9a70cdff2878e9",
+      "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
+      "fallbackVerified": false,
+      "fallbackPin": null,
+      "fallbackThroughRecoveryLock": false
+    },
+    {
       "plugin": "fivemovierulz",
       "disposition": "retained_immutable_previous",
       "candidateSourceId": "phisher",
@@ -6267,8 +6347,8 @@
       "previousUrl": null,
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 24291,
-      "observedActualSHA256": "sha256-3edbb8d4baf55ff03563900886da48f143f12de390eeffba9eeacb64ee7cf567",
+      "observedActualSize": 26450,
+      "observedActualSHA256": "sha256-cd221948952a1ab4648cc4043b3487068e44b07e2225f6411dfaebc8c86574b9",
       "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
       "fallbackVerified": false,
       "fallbackPin": null,
@@ -7440,6 +7520,22 @@
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/1cae5ea2406c178b413aaca5f7193f5fcb7ceb76/KlonTVProvider.cs3",
+      "fallbackThroughRecoveryLock": true
+    },
+    {
+      "plugin": "kmmovies",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "desi",
+      "previousSourceId": "desi",
+      "candidateUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/KmMovies.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/58a03fb24eeba619a508bb25dd73aeb6f20982f3/KmMovies.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 69979,
+      "observedActualSHA256": "sha256-aed4c441cf76a181566b76dbb2fb583639bcfc65c3f524d1db897bf4afa63d24",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/Faisal0786/Desi/58a03fb24eeba619a508bb25dd73aeb6f20982f3/KmMovies.cs3",
       "fallbackThroughRecoveryLock": true
     },
     {
@@ -8915,22 +9011,6 @@
       "fallbackThroughRecoveryLock": true
     },
     {
-      "plugin": "playztvprovider",
-      "disposition": "retained_immutable_previous",
-      "candidateSourceId": "cnc",
-      "previousSourceId": "cnc",
-      "candidateUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PlayZTVProvider.cs3",
-      "previousUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/f629c7ce2f09e1643ac4149a793c20c0901c6f91/PlayZTVProvider.cs3",
-      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
-      "observedVerification": "hash_verified",
-      "observedActualSize": 118993,
-      "observedActualSHA256": "sha256-8541a6dbf0c8fdd6dbf698548e85a856cdd11be27d99db0ee3a1ccda5f4226b5",
-      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
-      "fallbackVerified": true,
-      "fallbackPin": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/f629c7ce2f09e1643ac4149a793c20c0901c6f91/PlayZTVProvider.cs3",
-      "fallbackThroughRecoveryLock": true
-    },
-    {
       "plugin": "plexwatch",
       "disposition": "withheld_new",
       "candidateSourceId": "diegon",
@@ -9787,8 +9867,8 @@
       "previousUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/0af83282ff9d36e0cc7447582b7152cc948fd1cc/StreamHubOne.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 1722711,
-      "observedActualSHA256": "sha256-9ea65493d4d3febaf824856f638949fd73019af89361de571e7fe4ac4b1ce890",
+      "observedActualSize": 1733129,
+      "observedActualSHA256": "sha256-22e09b687f5d8b586bf88a4dcb110b85b2910d696c19059084997cb713db2516",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/Faisal0786/Desi/0af83282ff9d36e0cc7447582b7152cc948fd1cc/StreamHubOne.cs3",
@@ -10283,8 +10363,8 @@
       "previousUrl": null,
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 27228,
-      "observedActualSHA256": "sha256-ca3eb99cd3094141ced26ab5f094990a14ad3039fd9d4b8e13f882365092c56b",
+      "observedActualSize": 40796,
+      "observedActualSHA256": "sha256-9d594b8a0d4480c7b0654b7eaaf40636f3cf0461dbc80b72f4a8da1b6f0d983a",
       "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
       "fallbackVerified": false,
       "fallbackPin": null,
@@ -10779,8 +10859,8 @@
       "previousUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Viu.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 38046,
-      "observedActualSHA256": "sha256-cfe2f00d6c432a168708832ac48464d17b18622512311f556cd6e18c9126f9e9",
+      "observedActualSize": 43155,
+      "observedActualSHA256": "sha256-ab223dbefa4c24d3fa002e74f2343ed4b6b9941355570b4879d636fb6f88e96e",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Viu.cs3",
@@ -11472,26 +11552,26 @@
       "fallbackAssessment": "candidate removal requires explicit review"
     }
   ],
-  "originalSourceReportDigest": "dae9baba0627e2d957cb080d9f05d1e64bcfc27cd17bcab9f6ca0c8d920e1265",
+  "originalSourceReportDigest": "0fe19f1e10e7d9130452f348739cb99ba24eaac8c75550cd5fa73e7de223c6fb",
   "inputSnapshotDigests": {
-    "candidate": "e3a7e5d027f126cb4677228461a6a1d864560d8a8a48ced8579a4941ecb76a17",
-    "previous": "6e11a832eabf0e5b01992c3a86abb1a8f739c2eea533f8b725e3f97ff18af1e1",
-    "candidateProvenance": "d05d2402f0e9018564f2d1394130a98f678ddce2371f7d298a23439f4bae3bca",
-    "previousProvenance": "18814a5cfc1a558c7b9039fa912e80f2cf280abbc409d119b7eb38753c9f866c"
+    "candidate": "c90acf1e06e52718776b985017cd4d7f6eb1504c78ea4a766412cf379d128a3d",
+    "previous": "b86a4f5d46308a5a78d08c6f39e83e4c4be40b180a6ee432f5d269758475d45a",
+    "candidateProvenance": "d156ef99f6a0aebb045bce763888a8bcc7582af0dd9862eb2baea70893a9cfae",
+    "previousProvenance": "1635e08a974de613f688937de76529907351fce2a940e28c27070d22e5bde6c9"
   },
   "trustedPolicyUpgrades": [
     {
       "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "kmmovies",
-      "sourceId": "desi",
-      "sourceRepository": "https://github.com/Faisal0786/Desi",
-      "originalUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/KmMovies.cs3",
-      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/58a03fb24eeba619a508bb25dd73aeb6f20982f3/KmMovies.cs3",
-      "version": 6,
-      "fileSize": 69979,
-      "fileHash": "sha256-aed4c441cf76a181566b76dbb2fb583639bcfc65c3f524d1db897bf4afa63d24",
-      "immutableCommit": "58a03fb24eeba619a508bb25dd73aeb6f20982f3",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/58a03fb24eeba619a508bb25dd73aeb6f20982f3/plugins.json",
+      "plugin": "playztvprovider",
+      "sourceId": "cnc",
+      "sourceRepository": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+      "originalUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/PlayZTVProvider.cs3",
+      "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9a0df3fa026baf5970815a3f9d619558be2fcb40/PlayZTVProvider.cs3",
+      "version": 50,
+      "fileSize": 118938,
+      "fileHash": "sha256-d86ed58c984a19128a5d4e138b039b870ac4e1b760b3aa1b8499f1a0fe1eb10b",
+      "immutableCommit": "9a0df3fa026baf5970815a3f9d619558be2fcb40",
+      "pinnedIndexUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9a0df3fa026baf5970815a3f9d619558be2fcb40/plugins.json",
       "pinnedIndexVerified": true,
       "separateBytesVerified": true
     }

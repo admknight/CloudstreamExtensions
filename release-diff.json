@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16 11:44:51 UTC",
+  "generatedAt": "2026-12-17 05:48:56 UTC",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
   "catalog": {
     "plugins": 543,
     "healthySources": 37,
     "failedSources": 0,
-    "reachablePackages": 623,
+    "reachablePackages": 627,
     "packageFailures": 0
   },
   "changes": {
@@ -19,18 +19,18 @@
     "recovered": [],
     "updated": [
       {
-        "plugin": "KmMovies",
-        "name": "KmMovies",
-        "version": 6,
-        "sourceId": "desi",
-        "sourceName": "Desi Extensions",
-        "category": "Indian",
-        "fromVersion": 5,
-        "toVersion": 6,
-        "fromSourceId": "desi",
-        "fromSource": "Desi Extensions",
-        "toSourceId": "desi",
-        "toSource": "Desi Extensions"
+        "plugin": "PlayZTVProvider",
+        "name": "PlayZTVProvider",
+        "version": 50,
+        "sourceId": "cnc",
+        "sourceName": "CNC Repo (All Language)",
+        "category": "Live",
+        "fromVersion": 49,
+        "toVersion": 50,
+        "fromSourceId": "cnc",
+        "fromSource": "CNC Repo (All Language)",
+        "toSourceId": "cnc",
+        "toSource": "CNC Repo (All Language)"
       }
     ],
     "removed": []
@@ -42,13 +42,13 @@
   },
   "customProviderChanges": [],
   "integrityHealth": {
-    "candidateChecked": 623,
+    "candidateChecked": 627,
     "candidateAccepted": 121,
     "immutableOldRetained": 411,
     "pinnedPreviousRecovered": 411,
     "unverifiedPreviousCarried": 11,
     "quarantinedNotInProposal": 0,
-    "changedOrFailedCandidates": 502,
+    "changedOrFailedCandidates": 506,
     "sizeOnlyLegacyCandidateAccepted": 0,
     "previewPolicy": "compatibility",
     "releaseEligibleWithWarnings": true
