@@ -5481,7 +5481,7 @@
     "publishedName": "[Movies] Movix",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 34,
+    "selectedVersion": 35,
     "sourceId": "cs-karma",
     "sourceName": "cs-karma",
     "sourceRepository": "https://github.com/Kraptor123/cs-Karma",
@@ -5490,7 +5490,7 @@
       "ByAyzen"
     ],
     "originalRepositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
-    "packageUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/Movix.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/Movix.cs3"
   },
   {
     "plugin": "Mp4Moviez",
@@ -7580,7 +7580,7 @@
     "publishedName": "[Movies] Supercartoons",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 2,
+    "selectedVersion": 3,
     "sourceId": "cs-karma",
     "sourceName": "cs-karma",
     "sourceRepository": "https://github.com/Kraptor123/cs-Karma",
@@ -7589,7 +7589,7 @@
       "ByAyzen"
     ],
     "originalRepositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
-    "packageUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/025e2bbe489fd125f476786a1c4e9e5c23002473/Supercartoons.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/Supercartoons.cs3"
   },
   {
     "plugin": "SuperFilmGeldi",
@@ -8705,7 +8705,7 @@
     "publishedName": "[Live] WatchWrestling",
     "category": "Live",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 20,
+    "selectedVersion": 21,
     "sourceId": "cs-karma",
     "sourceName": "cs-karma",
     "sourceRepository": "https://github.com/Kraptor123/cs-Karma",
@@ -8714,7 +8714,7 @@
       "kraptor"
     ],
     "originalRepositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
-    "packageUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/WatchWrestling.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/WatchWrestling.cs3"
   },
   {
     "plugin": "Wcoflix",
@@ -9046,7 +9046,7 @@
     "publishedName": "[Movies] Yablom",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 7,
+    "selectedVersion": 8,
     "sourceId": "cs-karma",
     "sourceName": "cs-karma",
     "sourceRepository": "https://github.com/Kraptor123/cs-Karma",
@@ -9055,7 +9055,7 @@
       "ByAyzen"
     ],
     "originalRepositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
-    "packageUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/Yablom.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/Yablom.cs3"
   },
   {
     "plugin": "Yacintv",

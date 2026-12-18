@@ -6679,16 +6679,16 @@
     "fileHash": "sha256-f051f5ecf103825c1941a3cbc64e67e209d2d66c0bf90b0d3235464e224b19fa"
   },
   {
-    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/Movix.cs3",
+    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/Movix.cs3",
     "status": 1,
-    "version": 34,
+    "version": 35,
     "name": "[Movies] Movix",
     "internalName": "Movix",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "Explorez les films, séries, collections, alertes et recommandations Movix.",
-    "fileSize": 212292,
+    "fileSize": 214751,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "fr",
     "tvTypes": [
@@ -6698,7 +6698,7 @@
     ],
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://movix.fun/&size=128",
     "apiVersion": 1,
-    "fileHash": "sha256-317982039e3373d3ea3521efeee88ff61a452ed6e0b012e29a7d6b3686d16bf5"
+    "fileHash": "sha256-ab5fa7ec74f997a736d4b54712ff33f10b65ae60db171a583110dbff75ef47ad"
   },
   {
     "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/6b0289627011f5a397255bae7b13db8d689e01a5/Mp4Moviez.cs3",
@@ -9253,16 +9253,16 @@
     "fileHash": "sha256-a318b63f10570e4946ab57870c5240d620629abc1600c0c95efe2c6ad5170709"
   },
   {
-    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/025e2bbe489fd125f476786a1c4e9e5c23002473/Supercartoons.cs3",
+    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/Supercartoons.cs3",
     "status": 1,
-    "version": 2,
+    "version": 3,
     "name": "[Movies] Supercartoons",
     "internalName": "Supercartoons",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "Watch Cartoons Online. Here you can Watch old Classical Cartoons like Bugs Bunny, Mickey Mouse, Pink Panther, Tom and Jerry and Many Many More!",
-    "fileSize": 11416,
+    "fileSize": 11117,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -9270,7 +9270,7 @@
     ],
     "iconUrl": "https://i.imgur.com/LBfX2k3.png",
     "apiVersion": 1,
-    "fileHash": "sha256-70b55d491bf7b012a9f0ba46161a3696314c52126a792b191c35eee7e5c1848b"
+    "fileHash": "sha256-96df09fc24f9f3bce77ebb1e1752395501b09a95b90b521ef0d249284c05e564"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.superfilmgeldi.info&sz=%size%",
@@ -10626,16 +10626,16 @@
     "fileHash": "sha256-4be443539b3a90261fffe671231cc9c048ce8bc93802c18ee395b4f0892755de"
   },
   {
-    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/WatchWrestling.cs3",
+    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/WatchWrestling.cs3",
     "status": 1,
-    "version": 20,
+    "version": 21,
     "name": "[Live] WatchWrestling",
     "internalName": "WatchWrestling",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "Watch WWE | WWE Raw | Smackdown Live",
-    "fileSize": 20303,
+    "fileSize": 23315,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -10643,7 +10643,7 @@
     ],
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://instapro.ac&size=32",
     "apiVersion": 1,
-    "fileHash": "sha256-a7f3f870017e1dec183dad3d75cdde2706312d5d3686f7089ae7ab930d250666"
+    "fileHash": "sha256-94584b7194eef5cadb768011e7f0f8a29f1e629a6f4b4934473084e31c5c8693"
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/025e2bbe489fd125f476786a1c4e9e5c23002473/Wcoflix.cs3",
@@ -11039,16 +11039,16 @@
     "fileHash": "sha256-698aec60ed9efa987c84192101e3d52de913aa08b25f8d306f117b185480d410"
   },
   {
-    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/Yablom.cs3",
+    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/Yablom.cs3",
     "status": 1,
-    "version": 7,
+    "version": 8,
     "name": "[Movies] Yablom",
     "internalName": "Yablom",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "French site.",
-    "fileSize": 16807,
+    "fileSize": 17384,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "fr",
     "tvTypes": [
@@ -11058,7 +11058,7 @@
     ],
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://zotrof.com/770fbb7/home/zotrof/&size=128",
     "apiVersion": 1,
-    "fileHash": "sha256-c99a033b82ff4bfa49d1dbcaff4aba4c0b6978e44de4b9eaa9f912c607a4edf6"
+    "fileHash": "sha256-936b3bf5435dc9d3c31f32f3d88e47c9bb5f32ee610b8a635bb46b25fd7c3883"
   },
   {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Yacintv.cs3",

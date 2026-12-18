@@ -78,18 +78,18 @@ This shortcode and manifest load the **entire published catalog**, not a persona
 
 ## 📊 Current dashboard
 
-Last successful refresh: **2026-12-17 05:48:56 UTC**
+Last successful refresh: **2026-12-18 05:17:13 UTC**
 
 | Available | Package failures | Active sources | Failed sources | Added | Updated | Removed |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 543 | 0 | 37 | 0 | 0 | 1 | 0 |
+| 543 | 0 | 37 | 0 | 0 | 4 | 0 |
 
 ## Integrity status — separate from package reachability
 
-- **627 candidate packages** inspected for declared length and SHA-256 when present.
-- **121 candidates** accepted under the published trust rules.
+- **629 candidate packages** inspected for declared length and SHA-256 when present.
+- **124 candidates** accepted under the published trust rules.
 - **11 existing plugin entries** retained with old metadata because newer upstream candidates were rejected.
-- **411 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
+- **408 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
 - **0 unchanged legacy entries** have size-only checks without an authenticated SHA-256.
 
 Unverified deferred plugin URLs are still mutable upstream links. Keeping an old manifest entry does **not** freeze the bytes it serves, and does not approve a changed binary. Unresolved incidents remain open for upstream correction and independent release verification.
@@ -128,7 +128,7 @@ Plugins are grouped with a display-name prefix in CloudStream. The prefix change
 | [CakesTwix UK/UA](https://github.com/CakesTwix/cloudstream-extensions-uk) | ✅ OK | 22 | 21 | 0 | 0 |
 | [CloudX-V2](https://github.com/Asm0d3usX/CloudX-V2) | ✅ OK | 18 | 0 | 0 | 18 |
 | [Storm-ext Fork by redblacker8](https://github.com/redblacker8/storm-ext) | ✅ OK | 39 | 34 | 0 | 0 |
-| [Desi Extensions](https://github.com/Faisal0786/Desi) | ✅ OK | 40 | 10 | 0 | 8 |
+| [Desi Extensions](https://github.com/Faisal0786/Desi) | ✅ OK | 42 | 10 | 0 | 8 |
 | [FLUMMOX Repo](https://github.com/FlummoxGamer/FLUMMOX-Repo) | ✅ OK | 2 | 2 | 0 | 0 |
 | [Ayu CloudStream Games](https://github.com/errorcode26/Ayu-CloudStream-Games) | ✅ OK | 21 | 0 | 0 | 21 |
 | [raghav repo](https://github.com/KSHITIJ8473/raghav) | ✅ OK | 38 | 26 | 0 | 3 |
@@ -243,7 +243,7 @@ CloudStream display prefix: `[Movies]`
 | 71 | **LibraryOfLadev** | 3 | en | Movie | Reflex Repo | Unchanged |
 | 72 | **Moviesmod** | 33 |  | TvSeries, Movie, AsianDrama, Anime | CSX | Unchanged |
 | 73 | **MoviPK** | 4 | en | Movie, TvSeries | Redowan CloudStream | Unchanged |
-| 74 | **Movix** | 34 | fr | Movie, TvSeries, Anime | cs-karma | Unchanged |
+| 74 | **Movix** | 35 | fr | Movie, TvSeries, Anime | cs-karma | Updated (verified by candidate policy) |
 | 75 | **Multimovies** | 15 | en | Movie, TvSeries, Anime | raghav repo | Unchanged |
 | 76 | **Netcinez** | 5 | pt-br | Movie, TvSeries | Phisher Repo | Unchanged |
 | 77 | **NetflixMirrorProvider** | 44 |  | Movie, TvSeries, AsianDrama, Anime | MegaRepo Verified Immutable Recovery | Unchanged |
@@ -277,7 +277,7 @@ CloudStream display prefix: `[Movies]`
 | 105 | **SoloLatinoProvider** | 12 | mx | Movie, TvSeries, Anime, Cartoon | Storm-ext Fork by redblacker8 | Unchanged |
 | 106 | **StreamingCommunity** | 54 | it | TvSeries, Movie, Documentary, Cartoon | DieGon Repository | Unchanged |
 | 107 | **StreamPlay** | 687 | en | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Unchanged |
-| 108 | **Supercartoons** | 2 | en | Cartoon | cs-karma | Unchanged |
+| 108 | **Supercartoons** | 3 | en | Cartoon | cs-karma | Updated (verified by candidate policy) |
 | 109 | **SuperFilmGeldi** | 22 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 110 | **SuperStream** | 38 | en | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Unchanged |
 | 111 | **T18** | 55 | fr | TvSeries, Movie | aslafy-z Stable Replay (Beta) | Unchanged |
@@ -303,7 +303,7 @@ CloudStream display prefix: `[Movies]`
 | 131 | **Wcoflix** | 10 | en | Anime, Cartoon | cs-karma | Unchanged |
 | 132 | **WebteIzle** | 15 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 133 | **XDMovies** | 26 | en | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Unchanged |
-| 134 | **Yablom** | 7 | fr | Movie, TvSeries, Documentary | cs-karma | Unchanged |
+| 134 | **Yablom** | 8 | fr | Movie, TvSeries, Documentary | cs-karma | Updated (verified by candidate policy) |
 | 135 | **YoTurkish** | 5 | en | TvSeries | cs-karma | Unchanged |
 | 136 | **YTS** | 11 | en | Movie, Torrent | Phisher Repo | Unchanged |
 
@@ -596,7 +596,7 @@ CloudStream display prefix: `[Live]`
 | 23 | **LivXowProvider** | 27 | ta | Live | CNC Repo (All Language) | Unchanged |
 | 24 | **NetNaija-box** | 8 | en | Movie, TvSeries, Live | raghav repo | Unchanged |
 | 25 | **PlayFyProvider** | 21 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 26 | **PlayZTVProvider** | 50 | ta | Live | CNC Repo (All Language) | Updated (verified by candidate policy) |
+| 26 | **PlayZTVProvider** | 50 | ta | Live | CNC Repo (All Language) | Unchanged |
 | 27 | **PublicSportsIPTV** | 5 | en | Live | Phisher Repo | Unchanged |
 | 28 | **QuickIPTV** | 8 | en | Live | Phisher Repo | Unchanged |
 | 29 | **RadioIndiaProvider** | 35 | ta | Live | CNC Repo (All Language) | Unchanged |
@@ -612,7 +612,7 @@ CloudStream display prefix: `[Live]`
 | 39 | **TVGarden** | 12 | en | Live | cs-karma | Unchanged |
 | 40 | **TwitchProvider** | 2 |  | Live | ReCloudStream Official Extensions | Unchanged |
 | 41 | **Vavoo** | 7 |  | Live | doGior's Had Enough | Unchanged |
-| 42 | **WatchWrestling** | 20 | en | Live | cs-karma | Unchanged |
+| 42 | **WatchWrestling** | 21 | en | Live | cs-karma | Updated (verified by candidate policy) |
 | 43 | **XtreamIPTVProvider** | 1 |  | Live | MegaRepo Verified Immutable Recovery | Unchanged |
 | 44 | **Yacintv** | 1 | ar | TvSeries, Live, Movie | Re-3arabi | Unchanged |
 | 45 | **YoutubeProvider** | 1 |  | Other, Live, TvSeries | ReCloudStream Official Extensions | Unchanged |

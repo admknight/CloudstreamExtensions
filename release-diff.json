@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-17 05:48:56 UTC",
+  "generatedAt": "2026-12-18 05:17:13 UTC",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
   "catalog": {
     "plugins": 543,
     "healthySources": 37,
     "failedSources": 0,
-    "reachablePackages": 627,
+    "reachablePackages": 629,
     "packageFailures": 0
   },
   "changes": {
     "added": 0,
-    "updated": 1,
-    "unchanged": 542,
+    "updated": 4,
+    "unchanged": 539,
     "removed": 0
   },
   "changeDetails": {
@@ -19,18 +19,60 @@
     "recovered": [],
     "updated": [
       {
-        "plugin": "PlayZTVProvider",
-        "name": "PlayZTVProvider",
-        "version": 50,
-        "sourceId": "cnc",
-        "sourceName": "CNC Repo (All Language)",
+        "plugin": "Movix",
+        "name": "Movix",
+        "version": 35,
+        "sourceId": "cs-karma",
+        "sourceName": "cs-karma",
+        "category": "Movies",
+        "fromVersion": 34,
+        "toVersion": 35,
+        "fromSourceId": "cs-karma",
+        "fromSource": "cs-karma",
+        "toSourceId": "cs-karma",
+        "toSource": "cs-karma"
+      },
+      {
+        "plugin": "Supercartoons",
+        "name": "Supercartoons",
+        "version": 3,
+        "sourceId": "cs-karma",
+        "sourceName": "cs-karma",
+        "category": "Movies",
+        "fromVersion": 2,
+        "toVersion": 3,
+        "fromSourceId": "cs-karma",
+        "fromSource": "cs-karma",
+        "toSourceId": "cs-karma",
+        "toSource": "cs-karma"
+      },
+      {
+        "plugin": "WatchWrestling",
+        "name": "WatchWrestling",
+        "version": 21,
+        "sourceId": "cs-karma",
+        "sourceName": "cs-karma",
         "category": "Live",
-        "fromVersion": 49,
-        "toVersion": 50,
-        "fromSourceId": "cnc",
-        "fromSource": "CNC Repo (All Language)",
-        "toSourceId": "cnc",
-        "toSource": "CNC Repo (All Language)"
+        "fromVersion": 20,
+        "toVersion": 21,
+        "fromSourceId": "cs-karma",
+        "fromSource": "cs-karma",
+        "toSourceId": "cs-karma",
+        "toSource": "cs-karma"
+      },
+      {
+        "plugin": "Yablom",
+        "name": "Yablom",
+        "version": 8,
+        "sourceId": "cs-karma",
+        "sourceName": "cs-karma",
+        "category": "Movies",
+        "fromVersion": 7,
+        "toVersion": 8,
+        "fromSourceId": "cs-karma",
+        "fromSource": "cs-karma",
+        "toSourceId": "cs-karma",
+        "toSource": "cs-karma"
       }
     ],
     "removed": []
@@ -42,13 +84,13 @@
   },
   "customProviderChanges": [],
   "integrityHealth": {
-    "candidateChecked": 627,
-    "candidateAccepted": 121,
-    "immutableOldRetained": 411,
-    "pinnedPreviousRecovered": 411,
+    "candidateChecked": 629,
+    "candidateAccepted": 124,
+    "immutableOldRetained": 408,
+    "pinnedPreviousRecovered": 408,
     "unverifiedPreviousCarried": 11,
     "quarantinedNotInProposal": 0,
-    "changedOrFailedCandidates": 506,
+    "changedOrFailedCandidates": 505,
     "sizeOnlyLegacyCandidateAccepted": 0,
     "previewPolicy": "compatibility",
     "releaseEligibleWithWarnings": true

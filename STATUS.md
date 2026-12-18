@@ -1,19 +1,19 @@
 # Production Aggregation Status
 
-Generated: **2026-12-17 05:48:56 UTC**
+Generated: **2026-12-18 05:17:13 UTC**
 
 Candidate status: **READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW**
 
 | Available | Package failures | Active sources | Failed sources | Added | Updated | Removed |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 543 | 0 | 37 | 0 | 0 | 1 | 0 |
+| 543 | 0 | 37 | 0 | 0 | 4 | 0 |
 
 ## Integrity status — separate from package reachability
 
-- **627 candidate packages** inspected for declared length and SHA-256 when present.
-- **121 candidates** accepted under the published trust rules.
+- **629 candidate packages** inspected for declared length and SHA-256 when present.
+- **124 candidates** accepted under the published trust rules.
 - **11 existing plugin entries** retained with old metadata because newer upstream candidates were rejected.
-- **411 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
+- **408 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
 - **0 unchanged legacy entries** have size-only checks without an authenticated SHA-256.
 
 Unverified deferred plugin URLs are still mutable upstream links. Keeping an old manifest entry does **not** freeze the bytes it serves, and does not approve a changed binary. Unresolved incidents remain open for upstream correction and independent release verification.
@@ -35,7 +35,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | [CakesTwix UK/UA](https://github.com/CakesTwix/cloudstream-extensions-uk) | ✅ OK | 22 | 21 | 0 | 0 |
 | [CloudX-V2](https://github.com/Asm0d3usX/CloudX-V2) | ✅ OK | 18 | 0 | 0 | 18 |
 | [Storm-ext Fork by redblacker8](https://github.com/redblacker8/storm-ext) | ✅ OK | 39 | 34 | 0 | 0 |
-| [Desi Extensions](https://github.com/Faisal0786/Desi) | ✅ OK | 40 | 10 | 0 | 8 |
+| [Desi Extensions](https://github.com/Faisal0786/Desi) | ✅ OK | 42 | 10 | 0 | 8 |
 | [FLUMMOX Repo](https://github.com/FlummoxGamer/FLUMMOX-Repo) | ✅ OK | 2 | 2 | 0 | 0 |
 | [Ayu CloudStream Games](https://github.com/errorcode26/Ayu-CloudStream-Games) | ✅ OK | 21 | 0 | 0 | 21 |
 | [raghav repo](https://github.com/KSHITIJ8473/raghav) | ✅ OK | 38 | 26 | 0 | 3 |
@@ -389,7 +389,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 318 | **[Movies] Moviesmod** | 33 |  | TvSeries, Movie, AsianDrama, Anime | CSX | Unchanged |
 | 319 | **[Indian] MoviezwapProvider** | 34 | te | Movie | CNC Repo (All Language) | Unchanged |
 | 320 | **[Movies] MoviPK** | 4 | en | Movie, TvSeries | Redowan CloudStream | Unchanged |
-| 321 | **[Movies] Movix** | 34 | fr | Movie, TvSeries, Anime | cs-karma | Unchanged |
+| 321 | **[Movies] Movix** | 35 | fr | Movie, TvSeries, Anime | cs-karma | Updated (verified by candidate policy) |
 | 322 | **[Indian] Mp4Moviez** | 3 | hi | Movie, TvSeries, NSFW | Redowan CloudStream | Unchanged |
 | 323 | **[Movies] Multimovies** | 15 | en | Movie, TvSeries, Anime | raghav repo | Unchanged |
 | 324 | **[Indian] MultiMoviesProvider** | 55 | hi | Movie, TvSeries, Anime | Phisher Repo | Unchanged |
@@ -443,7 +443,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 372 | **[Asian] Pinoymoviepedia** | 5 | fil | Movie, TvSeries | Phisher Repo | Unchanged |
 | 373 | **[Indian] Piratexplay** | 5 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
 | 374 | **[Live] PlayFyProvider** | 21 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 375 | **[Live] PlayZTVProvider** | 50 | ta | Live | CNC Repo (All Language) | Updated (verified by candidate policy) |
+| 375 | **[Live] PlayZTVProvider** | 50 | ta | Live | CNC Repo (All Language) | Unchanged |
 | 376 | **[Asian] Pmsm** | 8 | id | Movie, TvSeries | Phisher Repo | Unchanged |
 | 377 | **[Other] Pokemon** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 378 | **[Adult] Porn4fans** | 5 | en | NSFW | CXXX | Unchanged |
@@ -512,7 +512,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 441 | **[Tools] StremioX** | 27 | en | TvSeries, Movie | Phisher Repo | Unchanged |
 | 442 | **[Tools] SubscriptionManager** | 18 |  | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
 | 443 | **[Anime] Subsplease** | 4 | en | Anime | cs-karma | Unchanged |
-| 444 | **[Movies] Supercartoons** | 2 | en | Cartoon | cs-karma | Unchanged |
+| 444 | **[Movies] Supercartoons** | 3 | en | Cartoon | cs-karma | Updated (verified by candidate policy) |
 | 445 | **[Movies] SuperFilmGeldi** | 22 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 446 | **[Adult] SuperJav** | 7 | en | NSFW | CXXX | Unchanged |
 | 447 | **[Other] SuperMario** | 14 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
@@ -578,7 +578,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 507 | **[Movies] Watch32** | 37 | en | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
 | 508 | **[Movies] WatchDrama** | 1 | en | TvSeries, Anime, Movie | Desi Extensions | Unchanged |
 | 509 | **[Tools] WatchParty** | 5 |  | Others | DieGon Repository | Unchanged |
-| 510 | **[Live] WatchWrestling** | 20 | en | Live | cs-karma | Unchanged |
+| 510 | **[Live] WatchWrestling** | 21 | en | Live | cs-karma | Updated (verified by candidate policy) |
 | 511 | **[Movies] Wcoflix** | 10 | en | Anime, Cartoon | cs-karma | Unchanged |
 | 512 | **[Movies] WebteIzle** | 15 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 513 | **[Arabic] WeCima** | 1 | ar | Movie, tvTypes | Re-3arabi | Unchanged |
@@ -598,7 +598,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 527 | **[Adult] Xtapes** | 7 | en | NSFW | CXXX | Unchanged |
 | 528 | **[Live] XtreamIPTVProvider** | 1 |  | Live | MegaRepo Verified Immutable Recovery | Unchanged |
 | 529 | **[Adult] Xvideos** | 2 | en | NSFW | CXXX | Unchanged |
-| 530 | **[Movies] Yablom** | 7 | fr | Movie, TvSeries, Documentary | cs-karma | Unchanged |
+| 530 | **[Movies] Yablom** | 8 | fr | Movie, TvSeries, Documentary | cs-karma | Updated (verified by candidate policy) |
 | 531 | **[Live] Yacintv** | 1 | ar | TvSeries, Live, Movie | Re-3arabi | Unchanged |
 | 532 | **[Anime] YanHH3DProvider** | 16 |  | Anime, AnimeMovie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 533 | **[Adult] YesPornPlease** | 7 | en | NSFW | CXXX | Unchanged |
