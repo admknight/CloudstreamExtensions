@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18 05:17:13 UTC",
+  "updatedAt": "2026-12-19 05:06:16 UTC",
   "snapshots": [
     {
       "generatedAt": "2026-11-25 20:18:54 UTC",
@@ -1067,6 +1067,159 @@
     },
     {
       "generatedAt": "2026-12-18 05:17:13 UTC",
+      "sources": [
+        {
+          "id": "local-pinned-recovery",
+          "ok": true
+        },
+        {
+          "id": "phisher",
+          "ok": true
+        },
+        {
+          "id": "cinephile",
+          "ok": true
+        },
+        {
+          "id": "csx",
+          "ok": true
+        },
+        {
+          "id": "netmirror",
+          "ok": true
+        },
+        {
+          "id": "official",
+          "ok": true
+        },
+        {
+          "id": "redowan",
+          "ok": true
+        },
+        {
+          "id": "vietnam",
+          "ok": true
+        },
+        {
+          "id": "nontonindo",
+          "ok": true
+        },
+        {
+          "id": "rearabi",
+          "ok": true
+        },
+        {
+          "id": "alyss",
+          "ok": true
+        },
+        {
+          "id": "cakestwix",
+          "ok": true
+        },
+        {
+          "id": "cloudx",
+          "ok": true
+        },
+        {
+          "id": "storm-redblacker8",
+          "ok": true
+        },
+        {
+          "id": "desi",
+          "ok": true
+        },
+        {
+          "id": "flummox",
+          "ok": true
+        },
+        {
+          "id": "ayu-games",
+          "ok": true
+        },
+        {
+          "id": "raghav",
+          "ok": true
+        },
+        {
+          "id": "diegon",
+          "ok": true
+        },
+        {
+          "id": "reflex",
+          "ok": true
+        },
+        {
+          "id": "cs-karma",
+          "ok": true
+        },
+        {
+          "id": "cnc",
+          "ok": true
+        },
+        {
+          "id": "kekik",
+          "ok": true
+        },
+        {
+          "id": "cxxx",
+          "ok": true
+        },
+        {
+          "id": "kim-recovery",
+          "ok": true
+        },
+        {
+          "id": "nuyuls-recovery",
+          "ok": true
+        },
+        {
+          "id": "mega-provider",
+          "ok": true
+        },
+        {
+          "id": "rowdy-recovery",
+          "ok": true
+        },
+        {
+          "id": "cloudstreamhub-recovery",
+          "ok": true
+        },
+        {
+          "id": "adam-custom",
+          "ok": true
+        },
+        {
+          "id": "dogior",
+          "ok": true
+        },
+        {
+          "id": "gian-fr",
+          "ok": true
+        },
+        {
+          "id": "aniyomi-compat",
+          "ok": true
+        },
+        {
+          "id": "tearrs-vietnamese",
+          "ok": true
+        },
+        {
+          "id": "aslafy-z-replay",
+          "ok": true
+        },
+        {
+          "id": "bnyro-german-reviewed",
+          "ok": true
+        },
+        {
+          "id": "ahandro1-random-episode-reviewed",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-19 05:06:16 UTC",
       "sources": [
         {
           "id": "local-pinned-recovery",
