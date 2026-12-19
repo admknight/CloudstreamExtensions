@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18 05:17:13 UTC",
+  "generatedAt": "2026-12-19 05:06:16 UTC",
   "maintainer": "Adam Knight",
   "shortcode": "admknight",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
@@ -32,11 +32,11 @@
       "index": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/plugins.json",
       "priority": 10,
       "ok": true,
-      "rawCount": 94,
+      "rawCount": 96,
       "includedCount": 79,
       "packageFailed": 0,
       "duplicateSkipped": 7,
-      "integrityExceptions": 87,
+      "integrityExceptions": 89,
       "deferredUnverified": 1
     },
     {
@@ -176,7 +176,7 @@
       "includedCount": 21,
       "packageFailed": 0,
       "duplicateSkipped": 0,
-      "integrityExceptions": 22,
+      "integrityExceptions": 21,
       "deferredUnverified": 0
     },
     {
@@ -260,7 +260,7 @@
       "includedCount": 26,
       "packageFailed": 0,
       "duplicateSkipped": 3,
-      "integrityExceptions": 35,
+      "integrityExceptions": 34,
       "deferredUnverified": 3
     },
     {
@@ -302,7 +302,7 @@
       "includedCount": 30,
       "packageFailed": 0,
       "duplicateSkipped": 2,
-      "integrityExceptions": 28,
+      "integrityExceptions": 32,
       "deferredUnverified": 0
     },
     {
@@ -545,17 +545,17 @@
   "previousPlugins": 543,
   "uniquePlugins": 543,
   "packageHealth": {
-    "reachable": 629,
+    "reachable": 631,
     "failed": 0
   },
   "integrityHealth": {
-    "candidateChecked": 629,
-    "candidateAccepted": 124,
-    "immutableOldRetained": 408,
-    "pinnedPreviousRecovered": 408,
+    "candidateChecked": 631,
+    "candidateAccepted": 122,
+    "immutableOldRetained": 410,
+    "pinnedPreviousRecovered": 410,
     "unverifiedPreviousCarried": 11,
     "quarantinedNotInProposal": 0,
-    "changedOrFailedCandidates": 505,
+    "changedOrFailedCandidates": 509,
     "sizeOnlyLegacyCandidateAccepted": 0,
     "previewPolicy": "compatibility",
     "releaseEligibleWithWarnings": true
@@ -582,13 +582,13 @@
       "selectedSource": "CNC Repo (All Language)",
       "selectedVersion": 12,
       "skippedSource": "Phisher Repo",
-      "skippedVersion": 8,
+      "skippedVersion": 9,
       "reason": "lower version"
     },
     {
       "plugin": "Anilight",
       "selectedSource": "Phisher Repo",
-      "selectedVersion": 5,
+      "selectedVersion": 6,
       "skippedSource": "raghav repo",
       "skippedVersion": 2,
       "reason": "lower version"
@@ -1332,7 +1332,7 @@
     {
       "plugin": "MoviesDrive",
       "selectedSource": "Phisher Repo",
-      "selectedVersion": 38,
+      "selectedVersion": 39,
       "skippedSource": "CSX",
       "skippedVersion": 33,
       "reason": "lower version"
@@ -1340,7 +1340,7 @@
     {
       "plugin": "MoviesDrive",
       "selectedSource": "Phisher Repo",
-      "selectedVersion": 38,
+      "selectedVersion": 39,
       "skippedSource": "Desi Extensions",
       "skippedVersion": 19,
       "reason": "lower version"
@@ -1348,7 +1348,7 @@
     {
       "plugin": "Moviesmod",
       "selectedSource": "Phisher Repo",
-      "selectedVersion": 38,
+      "selectedVersion": 39,
       "skippedSource": "CSX",
       "skippedVersion": 33,
       "reason": "lower version"
@@ -1356,7 +1356,7 @@
     {
       "plugin": "Moviesmod",
       "selectedSource": "Phisher Repo",
-      "selectedVersion": 38,
+      "selectedVersion": 39,
       "skippedSource": "Desi Extensions",
       "skippedVersion": 2,
       "reason": "lower version"
@@ -1612,7 +1612,7 @@
     {
       "plugin": "StreamHubOne",
       "selectedSource": "Desi Extensions",
-      "selectedVersion": 102,
+      "selectedVersion": 104,
       "skippedSource": "MegaRepo Verified Immutable Recovery",
       "skippedVersion": 63,
       "reason": "lower version"
@@ -1764,7 +1764,7 @@
     {
       "plugin": "VegaMovies",
       "selectedSource": "Phisher Repo",
-      "selectedVersion": 88,
+      "selectedVersion": 89,
       "skippedSource": "CSX",
       "skippedVersion": 82,
       "reason": "lower version"
@@ -1772,7 +1772,7 @@
     {
       "plugin": "VegaMovies",
       "selectedSource": "Phisher Repo",
-      "selectedVersion": 88,
+      "selectedVersion": 89,
       "skippedSource": "Desi Extensions",
       "skippedVersion": 21,
       "reason": "lower version"
@@ -1780,7 +1780,7 @@
     {
       "plugin": "VegaMovies",
       "selectedSource": "Phisher Repo",
-      "selectedVersion": 88,
+      "selectedVersion": 89,
       "skippedSource": "raghav repo",
       "skippedVersion": 11,
       "reason": "lower version"
@@ -1928,13 +1928,13 @@
       "selectedSource": "CNC Repo (All Language)",
       "selectedVersion": 12,
       "skippedSource": "Phisher Repo",
-      "skippedVersion": 8,
+      "skippedVersion": 9,
       "reason": "lower version"
     },
     {
       "plugin": "Anilight",
       "selectedSource": "Phisher Repo",
-      "selectedVersion": 5,
+      "selectedVersion": 6,
       "skippedSource": "raghav repo",
       "skippedVersion": 2,
       "reason": "lower version"
@@ -2678,7 +2678,7 @@
     {
       "plugin": "MoviesDrive",
       "selectedSource": "Phisher Repo",
-      "selectedVersion": 38,
+      "selectedVersion": 39,
       "skippedSource": "CSX",
       "skippedVersion": 33,
       "reason": "lower version"
@@ -2686,7 +2686,7 @@
     {
       "plugin": "MoviesDrive",
       "selectedSource": "Phisher Repo",
-      "selectedVersion": 38,
+      "selectedVersion": 39,
       "skippedSource": "Desi Extensions",
       "skippedVersion": 19,
       "reason": "lower version"
@@ -2694,7 +2694,7 @@
     {
       "plugin": "Moviesmod",
       "selectedSource": "Phisher Repo",
-      "selectedVersion": 38,
+      "selectedVersion": 39,
       "skippedSource": "CSX",
       "skippedVersion": 33,
       "reason": "lower version"
@@ -2702,7 +2702,7 @@
     {
       "plugin": "Moviesmod",
       "selectedSource": "Phisher Repo",
-      "selectedVersion": 38,
+      "selectedVersion": 39,
       "skippedSource": "Desi Extensions",
       "skippedVersion": 2,
       "reason": "lower version"
@@ -2958,7 +2958,7 @@
     {
       "plugin": "StreamHubOne",
       "selectedSource": "Desi Extensions",
-      "selectedVersion": 102,
+      "selectedVersion": 104,
       "skippedSource": "MegaRepo Verified Immutable Recovery",
       "skippedVersion": 63,
       "reason": "lower version"
@@ -3110,7 +3110,7 @@
     {
       "plugin": "VegaMovies",
       "selectedSource": "Phisher Repo",
-      "selectedVersion": 88,
+      "selectedVersion": 89,
       "skippedSource": "CSX",
       "skippedVersion": 82,
       "reason": "lower version"
@@ -3118,7 +3118,7 @@
     {
       "plugin": "VegaMovies",
       "selectedSource": "Phisher Repo",
-      "selectedVersion": 88,
+      "selectedVersion": 89,
       "skippedSource": "Desi Extensions",
       "skippedVersion": 21,
       "reason": "lower version"
@@ -3126,7 +3126,7 @@
     {
       "plugin": "VegaMovies",
       "selectedSource": "Phisher Repo",
-      "selectedVersion": 88,
+      "selectedVersion": 89,
       "skippedSource": "raghav repo",
       "skippedVersion": 11,
       "reason": "lower version"
@@ -3255,8 +3255,8 @@
   "failedPlugins": [],
   "changes": {
     "added": 0,
-    "updated": 4,
-    "unchanged": 539,
+    "updated": 2,
+    "unchanged": 541,
     "removed": 0
   },
   "changeDetails": {
@@ -3264,60 +3264,32 @@
     "recovered": [],
     "updated": [
       {
-        "plugin": "Movix",
-        "name": "Movix",
-        "version": 35,
-        "sourceId": "cs-karma",
-        "sourceName": "cs-karma",
-        "category": "Movies",
-        "fromVersion": 34,
-        "toVersion": 35,
-        "fromSourceId": "cs-karma",
-        "fromSource": "cs-karma",
-        "toSourceId": "cs-karma",
-        "toSource": "cs-karma"
+        "plugin": "AnimeONProvider",
+        "name": "AnimeONProvider",
+        "version": 50,
+        "sourceId": "cakestwix",
+        "sourceName": "CakesTwix UK/UA",
+        "category": "Anime",
+        "fromVersion": 49,
+        "toVersion": 50,
+        "fromSourceId": "cakestwix",
+        "fromSource": "CakesTwix UK/UA",
+        "toSourceId": "cakestwix",
+        "toSource": "CakesTwix UK/UA"
       },
       {
-        "plugin": "Supercartoons",
-        "name": "Supercartoons",
-        "version": 3,
-        "sourceId": "cs-karma",
-        "sourceName": "cs-karma",
+        "plugin": "Kdesa",
+        "name": "Kdesa",
+        "version": 15,
+        "sourceId": "raghav",
+        "sourceName": "raghav repo",
         "category": "Movies",
-        "fromVersion": 2,
-        "toVersion": 3,
-        "fromSourceId": "cs-karma",
-        "fromSource": "cs-karma",
-        "toSourceId": "cs-karma",
-        "toSource": "cs-karma"
-      },
-      {
-        "plugin": "WatchWrestling",
-        "name": "WatchWrestling",
-        "version": 21,
-        "sourceId": "cs-karma",
-        "sourceName": "cs-karma",
-        "category": "Live",
-        "fromVersion": 20,
-        "toVersion": 21,
-        "fromSourceId": "cs-karma",
-        "fromSource": "cs-karma",
-        "toSourceId": "cs-karma",
-        "toSource": "cs-karma"
-      },
-      {
-        "plugin": "Yablom",
-        "name": "Yablom",
-        "version": 8,
-        "sourceId": "cs-karma",
-        "sourceName": "cs-karma",
-        "category": "Movies",
-        "fromVersion": 7,
-        "toVersion": 8,
-        "fromSourceId": "cs-karma",
-        "fromSource": "cs-karma",
-        "toSourceId": "cs-karma",
-        "toSource": "cs-karma"
+        "fromVersion": 12,
+        "toVersion": 15,
+        "fromSourceId": "raghav",
+        "fromSource": "raghav repo",
+        "toSourceId": "raghav",
+        "toSource": "raghav repo"
       }
     ],
     "removed": []
@@ -3493,8 +3465,8 @@
       "previousUrl": null,
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 41797,
-      "observedActualSHA256": "sha256-b048bfa130e08f20ac763d9dc52845babf2371a6b81d9b6b63d964ad70a95197",
+      "observedActualSize": 54715,
+      "observedActualSHA256": "sha256-3bf5f43e42e7968e6eb43b6612e077388d7e0a20134921f767a78979040ce774",
       "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
       "fallbackVerified": false,
       "fallbackPin": null,
@@ -3621,8 +3593,8 @@
       "previousUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/AllMovieLandProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 235467,
-      "observedActualSHA256": "sha256-f678e512228b1ad350b88b55d16f686c2622193475d313f75229bc53ed2df26e",
+      "observedActualSize": 235486,
+      "observedActualSHA256": "sha256-c82810ec81a8adfaf7aa437bf524c9808dee08f422777a3f756d891f4231b140",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/AllMovieLandProvider.cs3",
@@ -3830,7 +3802,7 @@
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
       "observedActualSize": 243880,
-      "observedActualSHA256": "sha256-5a34e908cfcab82cd2f786595c4b5c1816e8280f2e8c045e93d849176762462b",
+      "observedActualSHA256": "sha256-6b88703c462197c5523467f486c39392fdc5649148e02eba9d963b9a65ef8bde",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Anilight.cs3",
@@ -4133,27 +4105,11 @@
       "previousUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Animenosub.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 227782,
-      "observedActualSHA256": "sha256-9952d590548d138059ffedf155ed189385d83cfcfe62980d4b04d679438e8dd7",
+      "observedActualSize": 227862,
+      "observedActualSHA256": "sha256-40aec7a000db6153bd203406c1c538e6899f1a32b6aba2265dcd0e48f0df4e3b",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Animenosub.cs3",
-      "fallbackThroughRecoveryLock": true
-    },
-    {
-      "plugin": "animeonprovider",
-      "disposition": "retained_immutable_previous",
-      "candidateSourceId": "cakestwix",
-      "previousSourceId": "cakestwix",
-      "candidateUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/AnimeONProvider.cs3",
-      "previousUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/2985764f97818862c660f18aa22c1994eb2c4919/AnimeONProvider.cs3",
-      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
-      "observedVerification": "hash_verified",
-      "observedActualSize": 143500,
-      "observedActualSHA256": "sha256-c96c014f101f4361cb792f4adbc74a5095ebd39fdb0e04983acf09d2a99f1b2f",
-      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
-      "fallbackVerified": true,
-      "fallbackPin": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/2985764f97818862c660f18aa22c1994eb2c4919/AnimeONProvider.cs3",
       "fallbackThroughRecoveryLock": true
     },
     {
@@ -4263,6 +4219,22 @@
       "observedVerification": "hash_verified",
       "observedActualSize": 31841,
       "observedActualSHA256": "sha256-c7ee94f33c62fcbeb6f8586c4c843584e79586830f0ed27df435d063d2e353cc",
+      "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
+      "fallbackVerified": false,
+      "fallbackPin": null,
+      "fallbackThroughRecoveryLock": false
+    },
+    {
+      "plugin": "animesubs",
+      "disposition": "withheld_new",
+      "candidateSourceId": "phisher",
+      "previousSourceId": null,
+      "candidateUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AnimeSubs.cs3",
+      "previousUrl": null,
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 263151,
+      "observedActualSHA256": "sha256-b3a19f1a4440276ece8763fb9e207348a5be71f0c532306a0f69b904fcb9df5e",
       "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
       "fallbackVerified": false,
       "fallbackPin": null,
@@ -6325,8 +6297,8 @@
       "previousUrl": null,
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 357697,
-      "observedActualSHA256": "sha256-128af584fcee7cdc34cb11ce4ff46f43b3ed14c22802a18cd8db740ebf4c1da6",
+      "observedActualSize": 357760,
+      "observedActualSHA256": "sha256-f3d90893ad9d83be833d27e0077df7113ca29a6490c84fab33b82697967bea56",
       "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
       "fallbackVerified": false,
       "fallbackPin": null,
@@ -6373,8 +6345,8 @@
       "previousUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Fivemovierulz.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 215391,
-      "observedActualSHA256": "sha256-fd78c0b119cdbd5f3080fff3bef578ab27f3650216980b4e411f52b8a20920ca",
+      "observedActualSize": 215450,
+      "observedActualSHA256": "sha256-ccb4b669a32b12912cfa1c9428b9057831f784f8008457f6466d268c0c445930",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Fivemovierulz.cs3",
@@ -6453,8 +6425,8 @@
       "previousUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/FourKHDHub.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 238211,
-      "observedActualSHA256": "sha256-27a71c86374571265f389c3dd27f332471ae04618fa55b58e92537bb8793ad4c",
+      "observedActualSize": 238258,
+      "observedActualSHA256": "sha256-8f9d9d83c307cfffd0a5fbb1e1dd6b1df1acf20e26501e4dbeda18f75bd5c91e",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/FourKHDHub.cs3",
@@ -6613,8 +6585,8 @@
       "previousUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Goojara.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 219459,
-      "observedActualSHA256": "sha256-1a522f0cd69841ea2e87e520cce482836a4339fddf084962bb53fa34ca587d23",
+      "observedActualSize": 219530,
+      "observedActualSHA256": "sha256-a4d5e78ea446cee2eb32597a2d5689bedaf2e824f559129504bc0435f4041a2d",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Goojara.cs3",
@@ -7157,8 +7129,8 @@
       "previousUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/IStreamFlare.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 354838,
-      "observedActualSHA256": "sha256-d384276de86841f985a565c4f59a97021ffeb1004892a2d83d70fbf845ede725",
+      "observedActualSize": 354983,
+      "observedActualSHA256": "sha256-bdd5b3e6ad790f9fe8f64b5d5075d10fe76a6cde8677d5dc04fbffd27216702d",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/IStreamFlare.cs3",
@@ -7437,22 +7409,6 @@
       "fallbackThroughRecoveryLock": true
     },
     {
-      "plugin": "kdesa",
-      "disposition": "retained_immutable_previous",
-      "candidateSourceId": "raghav",
-      "previousSourceId": "raghav",
-      "candidateUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
-      "previousUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/Kdesa.cs3",
-      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
-      "observedVerification": "hash_verified",
-      "observedActualSize": 81702,
-      "observedActualSHA256": "sha256-cf0ecc9df56dc8aed74b5d168016c4b25f68691f6417a52b1f55423828d901b3",
-      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
-      "fallbackVerified": true,
-      "fallbackPin": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/Kdesa.cs3",
-      "fallbackThroughRecoveryLock": true
-    },
-    {
       "plugin": "kickassanime",
       "disposition": "retained_immutable_previous",
       "candidateSourceId": "phisher",
@@ -7557,8 +7513,8 @@
       "previousUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/KisskhProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 219433,
-      "observedActualSHA256": "sha256-9f72db0f1e4512ad13806cb83da61a66c7b93f1b3ca965926fa5365d6d881e80",
+      "observedActualSize": 219577,
+      "observedActualSHA256": "sha256-6093c41574bdefdcbd410d63f10bd65b79f248a9e4654f6297d43a71edf9c3d2",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/KisskhProvider.cs3",
@@ -8229,8 +8185,8 @@
       "previousUrl": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/923c5c05a07ea2fb70ae25530d068bf1fbd4da9f/MoviesDrive.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 239810,
-      "observedActualSHA256": "sha256-ff6be94571f39a8fc9bcc21b6c32f97978fb92ee6f7a8835969d20eebb9f5dd8",
+      "observedActualSize": 239871,
+      "observedActualSHA256": "sha256-e29dc22d7a22a3c6e21636530d67673256cbc89b407fa194cad9befc776fa5f1",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/923c5c05a07ea2fb70ae25530d068bf1fbd4da9f/MoviesDrive.cs3",
@@ -8261,8 +8217,8 @@
       "previousUrl": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/923c5c05a07ea2fb70ae25530d068bf1fbd4da9f/Moviesmod.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 243849,
-      "observedActualSHA256": "sha256-1445817a8eae540111257c648999107e879df80ff8451236d835e5efe126e3d2",
+      "observedActualSize": 243903,
+      "observedActualSHA256": "sha256-c46d138d60e36bc1d76b274ee63d826efa532a7dbf046a56d2898ae48e9aec78",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/923c5c05a07ea2fb70ae25530d068bf1fbd4da9f/Moviesmod.cs3",
@@ -8298,6 +8254,22 @@
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/6b0289627011f5a397255bae7b13db8d689e01a5/MoviPK.cs3",
+      "fallbackThroughRecoveryLock": true
+    },
+    {
+      "plugin": "movix",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "cs-karma",
+      "previousSourceId": "cs-karma",
+      "candidateUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Movix.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/Movix.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 214751,
+      "observedActualSHA256": "sha256-ab5fa7ec74f997a736d4b54712ff33f10b65ae60db171a583110dbff75ef47ad",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/Movix.cs3",
       "fallbackThroughRecoveryLock": true
     },
     {
@@ -8693,8 +8665,8 @@
       "previousUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/OneTouchTV.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 239815,
-      "observedActualSHA256": "sha256-c9f2d44b6f0b17843e8d5ee87b1478729cf4a3d13f66c573bf8eac785da43ab0",
+      "observedActualSize": 239952,
+      "observedActualSHA256": "sha256-6ae6526cd6ccfb41f5113252146a640e08c51cf227b8ed5cb8cdb587661056f3",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/OneTouchTV.cs3",
@@ -9869,6 +9841,22 @@
       "fallbackThroughRecoveryLock": true
     },
     {
+      "plugin": "streamboost",
+      "disposition": "withheld_new",
+      "candidateSourceId": "phisher",
+      "previousSourceId": null,
+      "candidateUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamBoost.cs3",
+      "previousUrl": null,
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 310396,
+      "observedActualSHA256": "sha256-c1a88a829e4aafa5d10f4a02da3d3bd70d4944df148043c1620790b362a840d6",
+      "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
+      "fallbackVerified": false,
+      "fallbackPin": null,
+      "fallbackThroughRecoveryLock": false
+    },
+    {
       "plugin": "streamcenter",
       "disposition": "retained_immutable_previous",
       "candidateSourceId": "dogior",
@@ -9925,8 +9913,8 @@
       "previousUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/0af83282ff9d36e0cc7447582b7152cc948fd1cc/StreamHubOne.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 1733129,
-      "observedActualSHA256": "sha256-22e09b687f5d8b586bf88a4dcb110b85b2910d696c19059084997cb713db2516",
+      "observedActualSize": 1747594,
+      "observedActualSHA256": "sha256-7b8b2c51279a77d0188299a0fc59a594a8712961364d43c11d27999e688ab686",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/Faisal0786/Desi/0af83282ff9d36e0cc7447582b7152cc948fd1cc/StreamHubOne.cs3",
@@ -9957,8 +9945,8 @@
       "previousUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/StreamPlay.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 2445531,
-      "observedActualSHA256": "sha256-7f08110414ad65c4ed33a937b1e64e5ad39876167e3a309d84f5c52b58687edc",
+      "observedActualSize": 2455833,
+      "observedActualSHA256": "sha256-5585debe996d612cd2679e1f5de0824dab192d625d5342c659cb6333eaed0ed5",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/StreamPlay.cs3",
@@ -10021,8 +10009,8 @@
       "previousUrl": null,
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 23327,
-      "observedActualSHA256": "sha256-f5f47e3ab83a32f7a8200cb2a0cac2f46a1aabf6b6385fc5850b1a7e025a5495",
+      "observedActualSize": 24637,
+      "observedActualSHA256": "sha256-39c1431bf3ff1225a247c859411551491c379ed65ee58680ed8b30a094c3db76",
       "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
       "fallbackVerified": false,
       "fallbackPin": null,
@@ -10058,6 +10046,22 @@
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/025e2bbe489fd125f476786a1c4e9e5c23002473/Subsplease.cs3",
+      "fallbackThroughRecoveryLock": true
+    },
+    {
+      "plugin": "supercartoons",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "cs-karma",
+      "previousSourceId": "cs-karma",
+      "candidateUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Supercartoons.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/Supercartoons.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 11117,
+      "observedActualSHA256": "sha256-96df09fc24f9f3bce77ebb1e1752395501b09a95b90b521ef0d249284c05e564",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/Supercartoons.cs3",
       "fallbackThroughRecoveryLock": true
     },
     {
@@ -10869,8 +10873,8 @@
       "previousUrl": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/923c5c05a07ea2fb70ae25530d068bf1fbd4da9f/VegaMovies.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 247514,
-      "observedActualSHA256": "sha256-84df81ddbd60e63df6a7b026510fb1f5ceb0a605a490c7a6529ba3834b178ea1",
+      "observedActualSize": 247530,
+      "observedActualSHA256": "sha256-04e8edf6c686ba97e955c90aa80449e46237190e52978217592ba24aaea95123",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/923c5c05a07ea2fb70ae25530d068bf1fbd4da9f/VegaMovies.cs3",
@@ -11002,6 +11006,22 @@
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/543c33667352605244e0d419cc09bd9e5b88660c/WatchParty.cs3",
+      "fallbackThroughRecoveryLock": true
+    },
+    {
+      "plugin": "watchwrestling",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "cs-karma",
+      "previousSourceId": "cs-karma",
+      "candidateUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/WatchWrestling.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/WatchWrestling.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 23315,
+      "observedActualSHA256": "sha256-94584b7194eef5cadb768011e7f0f8a29f1e629a6f4b4934473084e31c5c8693",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/WatchWrestling.cs3",
       "fallbackThroughRecoveryLock": true
     },
     {
@@ -11275,6 +11295,22 @@
       "fallbackVerified": false,
       "fallbackPin": null,
       "fallbackThroughRecoveryLock": false
+    },
+    {
+      "plugin": "yablom",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "cs-karma",
+      "previousSourceId": "cs-karma",
+      "candidateUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Yablom.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/Yablom.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 17384,
+      "observedActualSHA256": "sha256-936b3bf5435dc9d3c31f32f3d88e47c9bb5f32ee610b8a635bb46b25fd7c3883",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/Yablom.cs3",
+      "fallbackThroughRecoveryLock": true
     },
     {
       "plugin": "yacintv",
@@ -11578,71 +11614,41 @@
       "fallbackAssessment": "candidate removal requires explicit review"
     }
   ],
-  "originalSourceReportDigest": "15e048080aa3fea938e28d50938d3efddfeec28690ba5fecf2d976b395333d43",
+  "originalSourceReportDigest": "267d08c32e877e9e730cc17342e4421e6062352ca84df65d5040389c557cde51",
   "inputSnapshotDigests": {
-    "candidate": "78e6e4c180937fdf667e26a4273eaf17a220e7aba8979ef18c820c225e7374f0",
-    "previous": "da71390d8bc3bba25e54578060a824645ed010f10c74abb55ef9b0b102f43cde",
-    "candidateProvenance": "924d29c3dafb85e8b070c99c08e214b80169ef1a1a3ab5d29d17779ae4466ecb",
-    "previousProvenance": "6cd9cbf274de0bcfdd7989710138b7d54cdb5b200465c3b0037f31c8a749dc84"
+    "candidate": "ee71f6fccdeeba0deec733b0168189c2531878dde745061ccc9abb091427063a",
+    "previous": "e1f9866f1bac6d469206f7a56159dc71027fce4d0fa3c55ceded72f171e8363a",
+    "candidateProvenance": "fa3eb1f20509259bea7c3251d8f315f69dd0667014c150afa695b5440fedefc1",
+    "previousProvenance": "4aac651d59e0f939e477977ebf9b2ca730c6e3a7e0291573a6b2f8ac115dd3aa"
   },
   "trustedPolicyUpgrades": [
     {
       "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "movix",
-      "sourceId": "cs-karma",
-      "sourceRepository": "https://github.com/Kraptor123/cs-Karma",
-      "originalUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Movix.cs3",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/Movix.cs3",
-      "version": 35,
-      "fileSize": 214751,
-      "fileHash": "sha256-ab5fa7ec74f997a736d4b54712ff33f10b65ae60db171a583110dbff75ef47ad",
-      "immutableCommit": "c55fa441ec42730ee01120b39664ee95475b37ed",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/Kraptor123/cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/plugins.json",
+      "plugin": "animeonprovider",
+      "sourceId": "cakestwix",
+      "sourceRepository": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+      "originalUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/AnimeONProvider.cs3",
+      "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/e7b33c50f89b9c91dbc8a88af8d12fc1c25a2039/AnimeONProvider.cs3",
+      "version": 50,
+      "fileSize": 144897,
+      "fileHash": "sha256-fa46689cc0988a0d3e591171a4dea79737fba68858bcdcc477f0fe12936ee780",
+      "immutableCommit": "e7b33c50f89b9c91dbc8a88af8d12fc1c25a2039",
+      "pinnedIndexUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/e7b33c50f89b9c91dbc8a88af8d12fc1c25a2039/plugins.json",
       "pinnedIndexVerified": true,
       "separateBytesVerified": true
     },
     {
       "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "supercartoons",
-      "sourceId": "cs-karma",
-      "sourceRepository": "https://github.com/Kraptor123/cs-Karma",
-      "originalUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Supercartoons.cs3",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/Supercartoons.cs3",
-      "version": 3,
-      "fileSize": 11117,
-      "fileHash": "sha256-96df09fc24f9f3bce77ebb1e1752395501b09a95b90b521ef0d249284c05e564",
-      "immutableCommit": "c55fa441ec42730ee01120b39664ee95475b37ed",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/Kraptor123/cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/plugins.json",
-      "pinnedIndexVerified": true,
-      "separateBytesVerified": true
-    },
-    {
-      "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "watchwrestling",
-      "sourceId": "cs-karma",
-      "sourceRepository": "https://github.com/Kraptor123/cs-Karma",
-      "originalUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/WatchWrestling.cs3",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/WatchWrestling.cs3",
-      "version": 21,
-      "fileSize": 23315,
-      "fileHash": "sha256-94584b7194eef5cadb768011e7f0f8a29f1e629a6f4b4934473084e31c5c8693",
-      "immutableCommit": "c55fa441ec42730ee01120b39664ee95475b37ed",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/Kraptor123/cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/plugins.json",
-      "pinnedIndexVerified": true,
-      "separateBytesVerified": true
-    },
-    {
-      "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "yablom",
-      "sourceId": "cs-karma",
-      "sourceRepository": "https://github.com/Kraptor123/cs-Karma",
-      "originalUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Yablom.cs3",
-      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/Yablom.cs3",
-      "version": 8,
-      "fileSize": 17384,
-      "fileHash": "sha256-936b3bf5435dc9d3c31f32f3d88e47c9bb5f32ee610b8a635bb46b25fd7c3883",
-      "immutableCommit": "c55fa441ec42730ee01120b39664ee95475b37ed",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/Kraptor123/cs-Karma/c55fa441ec42730ee01120b39664ee95475b37ed/plugins.json",
+      "plugin": "kdesa",
+      "sourceId": "raghav",
+      "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
+      "originalUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
+      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/2fe65a7b91447e6a1a9c6071efa024136907945c/Kdesa.cs3",
+      "version": 15,
+      "fileSize": 82527,
+      "fileHash": "sha256-f6390e16e3666b1ada77cad6419a2df69bc8ba6e69d37554d32308cb9baa2e22",
+      "immutableCommit": "2fe65a7b91447e6a1a9c6071efa024136907945c",
+      "pinnedIndexUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/2fe65a7b91447e6a1a9c6071efa024136907945c/plugins.json",
       "pinnedIndexVerified": true,
       "separateBytesVerified": true
     }

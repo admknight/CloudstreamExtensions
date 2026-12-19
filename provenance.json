@@ -724,7 +724,7 @@
     "publishedName": "[Anime] AnimeONProvider",
     "category": "Anime",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 49,
+    "selectedVersion": 50,
     "sourceId": "cakestwix",
     "sourceName": "CakesTwix UK/UA",
     "sourceRepository": "https://github.com/CakesTwix/cloudstream-extensions-uk",
@@ -734,7 +734,7 @@
       "deleteBlack666"
     ],
     "originalRepositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
-    "packageUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/2985764f97818862c660f18aa22c1994eb2c4919/AnimeONProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/e7b33c50f89b9c91dbc8a88af8d12fc1c25a2039/AnimeONProvider.cs3"
   },
   {
     "plugin": "AnimePahe",
@@ -4526,7 +4526,7 @@
     "publishedName": "[Movies] Kdesa",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 12,
+    "selectedVersion": 15,
     "sourceId": "raghav",
     "sourceName": "raghav repo",
     "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
@@ -4535,7 +4535,7 @@
       "KSHITIJ8473"
     ],
     "originalRepositoryUrl": "https://github.com/KSHITIJ8473/raghav",
-    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/Kdesa.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/2fe65a7b91447e6a1a9c6071efa024136907945c/Kdesa.cs3"
   },
   {
     "plugin": "Kickassanime",

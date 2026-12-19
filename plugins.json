@@ -875,10 +875,10 @@
   },
   {
     "iconUrl": "https://animeon.club/assets/images/short-logo.png",
-    "fileHash": "sha256-c96c014f101f4361cb792f4adbc74a5095ebd39fdb0e04983acf09d2a99f1b2f",
+    "fileHash": "sha256-fa46689cc0988a0d3e591171a4dea79737fba68858bcdcc477f0fe12936ee780",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "fileSize": 143500,
+    "fileSize": 144897,
     "status": 1,
     "language": "uk",
     "authors": [
@@ -889,10 +889,10 @@
       "AnimeMovie",
       "OVA"
     ],
-    "version": 49,
+    "version": 50,
     "internalName": "AnimeONProvider",
     "description": "AnimeON - Дивитися аніме україньскою",
-    "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/2985764f97818862c660f18aa22c1994eb2c4919/AnimeONProvider.cs3",
+    "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/e7b33c50f89b9c91dbc8a88af8d12fc1c25a2039/AnimeONProvider.cs3",
     "name": "[Anime] AnimeONProvider"
   },
   {
@@ -5514,16 +5514,16 @@
     "fileHash": "sha256-271cf55372a3cb5ec1dc83ccc7718e45280b145e10cfe7c3bc6ec766d62201d4"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/Kdesa.cs3",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/2fe65a7b91447e6a1a9c6071efa024136907945c/Kdesa.cs3",
     "status": 1,
-    "version": 12,
+    "version": 15,
     "name": "[Movies] Kdesa",
     "internalName": "Kdesa",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "description": "KDesa - Movies, TV Shows & Anime Multi-source,Multi-audio",
-    "fileSize": 81702,
+    "description": "KDesa - Movies, TV Shows & Anime Multi-source,Multi-audio in hindi,english etc",
+    "fileSize": 82527,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -5533,7 +5533,7 @@
     ],
     "iconUrl": "https://kdesa.stream/android-chrome-192x192.png?v=6",
     "apiVersion": 1,
-    "fileHash": "sha256-cf0ecc9df56dc8aed74b5d168016c4b25f68691f6417a52b1f55423828d901b3"
+    "fileHash": "sha256-f6390e16e3666b1ada77cad6419a2df69bc8ba6e69d37554d32308cb9baa2e22"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Kickassanime.cs3",
