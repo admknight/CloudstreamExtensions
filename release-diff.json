@@ -1,52 +1,23 @@
 {
-  "generatedAt": "2026-12-19 05:06:16 UTC",
+  "generatedAt": "2026-12-20 04:56:42 UTC",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
   "catalog": {
     "plugins": 543,
     "healthySources": 37,
     "failedSources": 0,
-    "reachablePackages": 631,
+    "reachablePackages": 632,
     "packageFailures": 0
   },
   "changes": {
     "added": 0,
-    "updated": 2,
-    "unchanged": 541,
+    "updated": 0,
+    "unchanged": 543,
     "removed": 0
   },
   "changeDetails": {
     "added": [],
     "recovered": [],
-    "updated": [
-      {
-        "plugin": "AnimeONProvider",
-        "name": "AnimeONProvider",
-        "version": 50,
-        "sourceId": "cakestwix",
-        "sourceName": "CakesTwix UK/UA",
-        "category": "Anime",
-        "fromVersion": 49,
-        "toVersion": 50,
-        "fromSourceId": "cakestwix",
-        "fromSource": "CakesTwix UK/UA",
-        "toSourceId": "cakestwix",
-        "toSource": "CakesTwix UK/UA"
-      },
-      {
-        "plugin": "Kdesa",
-        "name": "Kdesa",
-        "version": 15,
-        "sourceId": "raghav",
-        "sourceName": "raghav repo",
-        "category": "Movies",
-        "fromVersion": 12,
-        "toVersion": 15,
-        "fromSourceId": "raghav",
-        "fromSource": "raghav repo",
-        "toSourceId": "raghav",
-        "toSource": "raghav repo"
-      }
-    ],
+    "updated": [],
     "removed": []
   },
   "sourceChanges": {
@@ -56,13 +27,13 @@
   },
   "customProviderChanges": [],
   "integrityHealth": {
-    "candidateChecked": 631,
-    "candidateAccepted": 122,
-    "immutableOldRetained": 410,
-    "pinnedPreviousRecovered": 410,
+    "candidateChecked": 632,
+    "candidateAccepted": 120,
+    "immutableOldRetained": 412,
+    "pinnedPreviousRecovered": 412,
     "unverifiedPreviousCarried": 11,
     "quarantinedNotInProposal": 0,
-    "changedOrFailedCandidates": 509,
+    "changedOrFailedCandidates": 512,
     "sizeOnlyLegacyCandidateAccepted": 0,
     "previewPolicy": "compatibility",
     "releaseEligibleWithWarnings": true
