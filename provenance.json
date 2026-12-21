@@ -724,7 +724,7 @@
     "publishedName": "[Anime] AnimeONProvider",
     "category": "Anime",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 50,
+    "selectedVersion": 51,
     "sourceId": "cakestwix",
     "sourceName": "CakesTwix UK/UA",
     "sourceRepository": "https://github.com/CakesTwix/cloudstream-extensions-uk",
@@ -734,7 +734,7 @@
       "deleteBlack666"
     ],
     "originalRepositoryUrl": "https://github.com/CakesTwix/cloudstream-extensions-uk",
-    "packageUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/e7b33c50f89b9c91dbc8a88af8d12fc1c25a2039/AnimeONProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/6c1652b1aeabf9a3ccdff891b79081bf33c8c144/AnimeONProvider.cs3"
   },
   {
     "plugin": "AnimePahe",

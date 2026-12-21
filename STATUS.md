@@ -1,19 +1,19 @@
 # Production Aggregation Status
 
-Generated: **2026-12-20 04:56:42 UTC**
+Generated: **2026-12-21 05:34:10 UTC**
 
 Candidate status: **READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW**
 
 | Available | Package failures | Active sources | Failed sources | Added | Updated | Removed |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 543 | 0 | 37 | 0 | 0 | 0 | 0 |
+| 543 | 0 | 37 | 0 | 0 | 1 | 0 |
 
 ## Integrity status — separate from package reachability
 
-- **632 candidate packages** inspected for declared length and SHA-256 when present.
-- **120 candidates** accepted under the published trust rules.
+- **634 candidate packages** inspected for declared length and SHA-256 when present.
+- **121 candidates** accepted under the published trust rules.
 - **11 existing plugin entries** retained with old metadata because newer upstream candidates were rejected.
-- **412 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
+- **411 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
 - **0 unchanged legacy entries** have size-only checks without an authenticated SHA-256.
 
 Unverified deferred plugin URLs are still mutable upstream links. Keeping an old manifest entry does **not** freeze the bytes it serves, and does not approve a changed binary. Unresolved incidents remain open for upstream correction and independent release verification.
@@ -22,7 +22,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | Source | Index | Raw | Published | Package failed | Duplicate-skipped |
 | --- | --- | ---: | ---: | ---: | ---: |
 | [MegaRepo Verified Immutable Recovery](https://github.com/admknight/CloudstreamExtensions) | ✅ OK | 116 | 116 | 0 | 5 |
-| [Phisher Repo](https://github.com/phisher98/cloudstream-extensions-phisher) | ✅ OK | 96 | 79 | 0 | 7 |
+| [Phisher Repo](https://github.com/phisher98/cloudstream-extensions-phisher) | ✅ OK | 97 | 79 | 0 | 7 |
 | [Cinephile](https://github.com/rockhero1234/cinephile) | ✅ OK | 5 | 0 | 0 | 3 |
 | [CSX](https://github.com/SaurabhKaperwan/CSX) | ✅ OK | 5 | 5 | 0 | 3 |
 | [NetMirror Extension](https://github.com/Sushan64/NetMirror-Extension) | ✅ OK | 1 | 1 | 0 | 0 |
@@ -35,7 +35,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | [CakesTwix UK/UA](https://github.com/CakesTwix/cloudstream-extensions-uk) | ✅ OK | 22 | 21 | 0 | 0 |
 | [CloudX-V2](https://github.com/Asm0d3usX/CloudX-V2) | ✅ OK | 18 | 0 | 0 | 18 |
 | [Storm-ext Fork by redblacker8](https://github.com/redblacker8/storm-ext) | ✅ OK | 39 | 34 | 0 | 0 |
-| [Desi Extensions](https://github.com/Faisal0786/Desi) | ✅ OK | 42 | 10 | 0 | 8 |
+| [Desi Extensions](https://github.com/Faisal0786/Desi) | ✅ OK | 43 | 10 | 0 | 8 |
 | [FLUMMOX Repo](https://github.com/FlummoxGamer/FLUMMOX-Repo) | ✅ OK | 2 | 2 | 0 | 0 |
 | [Ayu CloudStream Games](https://github.com/errorcode26/Ayu-CloudStream-Games) | ✅ OK | 21 | 0 | 0 | 21 |
 | [raghav repo](https://github.com/KSHITIJ8473/raghav) | ✅ OK | 39 | 26 | 0 | 3 |
@@ -111,7 +111,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 40 | **[Anime] AnimeJlProvider** | 5 | mx | Anime | Storm-ext Fork by redblacker8 | Unchanged |
 | 41 | **[Asian] Animekhor** | 13 | zh | AnimeMovie, Anime | Phisher Repo | Unchanged |
 | 42 | **[Anime] Animenosub** | 11 | en | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
-| 43 | **[Anime] AnimeONProvider** | 50 | uk | Anime, AnimeMovie, OVA | CakesTwix UK/UA | Unchanged |
+| 43 | **[Anime] AnimeONProvider** | 51 | uk | Anime, AnimeMovie, OVA | CakesTwix UK/UA | Updated (verified by candidate policy) |
 | 44 | **[Anime] AnimePahe** | 43 | en | AnimeMovie, Anime, OVA | Phisher Repo | Unchanged |
 | 45 | **[Arabic] Animerco** | 3 | ar | TvSeries, Movie | Re-3arabi | Unchanged |
 | 46 | **[Arabic] AnimeRift** | 1 | ar | TvSeries, Anime, Movie | Re-3arabi | Unchanged |
@@ -708,7 +708,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | MidasXXi | MegaRepo Verified Immutable Recovery v1 | CloudX-V2 v1 (lower source priority) |
 | MinishCap | MegaRepo Verified Immutable Recovery v1 | Ayu CloudStream Games v1 (lower source priority) |
 | MonPlayerProvider | MegaRepo Verified Immutable Recovery v9 | Tearrs Vietnamese Extension v9 (lower source priority) |
-| MovieBox | Desi Extensions v14 | Nonton Indo v4 (lower version) |
+| MovieBox | Desi Extensions v14 | Nonton Indo v5 (lower version) |
 | MovieBox | Desi Extensions v14 | CloudX-V2 v1 (lower version) |
 | MovieBoxProvider | CNC Repo (All Language) v56 | Phisher Repo v49 (lower version) |
 | MovieBoxProvider | CNC Repo (All Language) v56 | TheAlyss Repo v9 (lower version) |
@@ -748,7 +748,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | SinemaCX | MegaRepo Verified Immutable Recovery v18 | Turkish Providers Repository \| @KekikAkademi v18 (lower source priority) |
 | SkymoviesHD | MegaRepo Verified Immutable Recovery v1 | Cinephile v1 (lower source priority) |
 | Sokuja | Nonton Indo v4 | cs-karma v3 (lower version) |
-| StreamHubOne | Desi Extensions v105 | MegaRepo Verified Immutable Recovery v63 (lower version) |
+| StreamHubOne | Desi Extensions v107 | MegaRepo Verified Immutable Recovery v63 (lower version) |
 | StreamingCommunity | DieGon Repository v54 | doGior's Had Enough v35 (lower version) |
 | StremioProvider | MegaRepo Verified Immutable Recovery v7 | Tearrs Vietnamese Extension v7 (lower source priority) |
 | SuperFilmGeldi | MegaRepo Verified Immutable Recovery v22 | Turkish Providers Repository \| @KekikAkademi v22 (lower source priority) |

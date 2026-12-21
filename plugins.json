@@ -875,10 +875,10 @@
   },
   {
     "iconUrl": "https://animeon.club/assets/images/short-logo.png",
-    "fileHash": "sha256-fa46689cc0988a0d3e591171a4dea79737fba68858bcdcc477f0fe12936ee780",
+    "fileHash": "sha256-5c3e8a3db53f974002bfea773d0e7ba1fd99927706926908664547b8ac6a08ad",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "fileSize": 144897,
+    "fileSize": 145486,
     "status": 1,
     "language": "uk",
     "authors": [
@@ -889,10 +889,10 @@
       "AnimeMovie",
       "OVA"
     ],
-    "version": 50,
+    "version": 51,
     "internalName": "AnimeONProvider",
     "description": "AnimeON - Дивитися аніме україньскою",
-    "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/e7b33c50f89b9c91dbc8a88af8d12fc1c25a2039/AnimeONProvider.cs3",
+    "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/6c1652b1aeabf9a3ccdff891b79081bf33c8c144/AnimeONProvider.cs3",
     "name": "[Anime] AnimeONProvider"
   },
   {

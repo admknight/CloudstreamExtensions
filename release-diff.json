@@ -1,23 +1,38 @@
 {
-  "generatedAt": "2026-12-20 04:56:42 UTC",
+  "generatedAt": "2026-12-21 05:34:10 UTC",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
   "catalog": {
     "plugins": 543,
     "healthySources": 37,
     "failedSources": 0,
-    "reachablePackages": 632,
+    "reachablePackages": 634,
     "packageFailures": 0
   },
   "changes": {
     "added": 0,
-    "updated": 0,
-    "unchanged": 543,
+    "updated": 1,
+    "unchanged": 542,
     "removed": 0
   },
   "changeDetails": {
     "added": [],
     "recovered": [],
-    "updated": [],
+    "updated": [
+      {
+        "plugin": "AnimeONProvider",
+        "name": "AnimeONProvider",
+        "version": 51,
+        "sourceId": "cakestwix",
+        "sourceName": "CakesTwix UK/UA",
+        "category": "Anime",
+        "fromVersion": 50,
+        "toVersion": 51,
+        "fromSourceId": "cakestwix",
+        "fromSource": "CakesTwix UK/UA",
+        "toSourceId": "cakestwix",
+        "toSource": "CakesTwix UK/UA"
+      }
+    ],
     "removed": []
   },
   "sourceChanges": {
@@ -27,13 +42,13 @@
   },
   "customProviderChanges": [],
   "integrityHealth": {
-    "candidateChecked": 632,
-    "candidateAccepted": 120,
-    "immutableOldRetained": 412,
-    "pinnedPreviousRecovered": 412,
+    "candidateChecked": 634,
+    "candidateAccepted": 121,
+    "immutableOldRetained": 411,
+    "pinnedPreviousRecovered": 411,
     "unverifiedPreviousCarried": 11,
     "quarantinedNotInProposal": 0,
-    "changedOrFailedCandidates": 512,
+    "changedOrFailedCandidates": 513,
     "sizeOnlyLegacyCandidateAccepted": 0,
     "previewPolicy": "compatibility",
     "releaseEligibleWithWarnings": true

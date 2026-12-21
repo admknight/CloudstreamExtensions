@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20 04:56:42 UTC",
+  "generatedAt": "2026-12-21 05:34:10 UTC",
   "maintainer": "Adam Knight",
   "shortcode": "admknight",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
@@ -32,11 +32,11 @@
       "index": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/plugins.json",
       "priority": 10,
       "ok": true,
-      "rawCount": 96,
+      "rawCount": 97,
       "includedCount": 79,
       "packageFailed": 0,
       "duplicateSkipped": 7,
-      "integrityExceptions": 89,
+      "integrityExceptions": 90,
       "deferredUnverified": 1
     },
     {
@@ -176,7 +176,7 @@
       "includedCount": 21,
       "packageFailed": 0,
       "duplicateSkipped": 0,
-      "integrityExceptions": 22,
+      "integrityExceptions": 21,
       "deferredUnverified": 0
     },
     {
@@ -214,11 +214,11 @@
       "index": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/plugins.json",
       "priority": 25,
       "ok": true,
-      "rawCount": 42,
+      "rawCount": 43,
       "includedCount": 10,
       "packageFailed": 0,
       "duplicateSkipped": 8,
-      "integrityExceptions": 34,
+      "integrityExceptions": 35,
       "deferredUnverified": 1
     },
     {
@@ -545,17 +545,17 @@
   "previousPlugins": 543,
   "uniquePlugins": 543,
   "packageHealth": {
-    "reachable": 632,
+    "reachable": 634,
     "failed": 0
   },
   "integrityHealth": {
-    "candidateChecked": 632,
-    "candidateAccepted": 120,
-    "immutableOldRetained": 412,
-    "pinnedPreviousRecovered": 412,
+    "candidateChecked": 634,
+    "candidateAccepted": 121,
+    "immutableOldRetained": 411,
+    "pinnedPreviousRecovered": 411,
     "unverifiedPreviousCarried": 11,
     "quarantinedNotInProposal": 0,
-    "changedOrFailedCandidates": 512,
+    "changedOrFailedCandidates": 513,
     "sizeOnlyLegacyCandidateAccepted": 0,
     "previewPolicy": "compatibility",
     "releaseEligibleWithWarnings": true
@@ -1294,7 +1294,7 @@
       "selectedSource": "Desi Extensions",
       "selectedVersion": 14,
       "skippedSource": "Nonton Indo",
-      "skippedVersion": 4,
+      "skippedVersion": 5,
       "reason": "lower version"
     },
     {
@@ -1612,7 +1612,7 @@
     {
       "plugin": "StreamHubOne",
       "selectedSource": "Desi Extensions",
-      "selectedVersion": 105,
+      "selectedVersion": 107,
       "skippedSource": "MegaRepo Verified Immutable Recovery",
       "skippedVersion": 63,
       "reason": "lower version"
@@ -2640,7 +2640,7 @@
       "selectedSource": "Desi Extensions",
       "selectedVersion": 14,
       "skippedSource": "Nonton Indo",
-      "skippedVersion": 4,
+      "skippedVersion": 5,
       "reason": "lower version"
     },
     {
@@ -2958,7 +2958,7 @@
     {
       "plugin": "StreamHubOne",
       "selectedSource": "Desi Extensions",
-      "selectedVersion": 105,
+      "selectedVersion": 107,
       "skippedSource": "MegaRepo Verified Immutable Recovery",
       "skippedVersion": 63,
       "reason": "lower version"
@@ -3255,14 +3255,29 @@
   "failedPlugins": [],
   "changes": {
     "added": 0,
-    "updated": 0,
-    "unchanged": 543,
+    "updated": 1,
+    "unchanged": 542,
     "removed": 0
   },
   "changeDetails": {
     "added": [],
     "recovered": [],
-    "updated": [],
+    "updated": [
+      {
+        "plugin": "AnimeONProvider",
+        "name": "AnimeONProvider",
+        "version": 51,
+        "sourceId": "cakestwix",
+        "sourceName": "CakesTwix UK/UA",
+        "category": "Anime",
+        "fromVersion": 50,
+        "toVersion": 51,
+        "fromSourceId": "cakestwix",
+        "fromSource": "CakesTwix UK/UA",
+        "toSourceId": "cakestwix",
+        "toSource": "CakesTwix UK/UA"
+      }
+    ],
     "removed": []
   },
   "sourceChanges": {
@@ -4076,27 +4091,11 @@
       "previousUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Animenosub.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 212092,
-      "observedActualSHA256": "sha256-023b6d19624732280900b65c50e823cdbb2da006d182aeeec2e1f4f3f63a3708",
+      "observedActualSize": 221638,
+      "observedActualSHA256": "sha256-d37d241b9ab0589ab3fe3924499abee0c37dfa507f0c1ae12a2ab24ce1f86e41",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Animenosub.cs3",
-      "fallbackThroughRecoveryLock": true
-    },
-    {
-      "plugin": "animeonprovider",
-      "disposition": "retained_immutable_previous",
-      "candidateSourceId": "cakestwix",
-      "previousSourceId": "cakestwix",
-      "candidateUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/AnimeONProvider.cs3",
-      "previousUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/e7b33c50f89b9c91dbc8a88af8d12fc1c25a2039/AnimeONProvider.cs3",
-      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
-      "observedVerification": "hash_verified",
-      "observedActualSize": 144897,
-      "observedActualSHA256": "sha256-fa46689cc0988a0d3e591171a4dea79737fba68858bcdcc477f0fe12936ee780",
-      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
-      "fallbackVerified": true,
-      "fallbackPin": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/e7b33c50f89b9c91dbc8a88af8d12fc1c25a2039/AnimeONProvider.cs3",
       "fallbackThroughRecoveryLock": true
     },
     {
@@ -7612,8 +7611,8 @@
       "previousUrl": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/650c5059fb79afd8c0cf256ba6efcecdbf909c36/Kuramanime.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 25509,
-      "observedActualSHA256": "sha256-1b762b166ea170890febaecdfde68616a5b7ea1e18e3880b1f00b16a83b59217",
+      "observedActualSize": 27918,
+      "observedActualSHA256": "sha256-a2269ce649a81352bae8f08ed7ac0b341eecc3b4962b7330d852560c254c4805",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/650c5059fb79afd8c0cf256ba6efcecdbf909c36/Kuramanime.cs3",
@@ -7740,8 +7739,8 @@
       "previousUrl": null,
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 40163,
-      "observedActualSHA256": "sha256-7f1727d3deb3bca210f60853b4c7bd30882bbd6cb8283b604c2254c07f978880",
+      "observedActualSize": 40397,
+      "observedActualSHA256": "sha256-4b0714463ead0bbb2f8a5b6384faa01893320bf511cd9224dff26f855dd7e61b",
       "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
       "fallbackVerified": false,
       "fallbackPin": null,
@@ -8082,6 +8081,22 @@
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/MonoschinosProvider.cs3",
       "fallbackThroughRecoveryLock": true
+    },
+    {
+      "plugin": "movieblast",
+      "disposition": "withheld_new",
+      "candidateSourceId": "phisher",
+      "previousSourceId": null,
+      "candidateUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBlast.cs3",
+      "previousUrl": null,
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 196245,
+      "observedActualSHA256": "sha256-8998a1534ff986421493691e243c7123607634c4281014109ed8e885540be936",
+      "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
+      "fallbackVerified": false,
+      "fallbackPin": null,
+      "fallbackThroughRecoveryLock": false
     },
     {
       "plugin": "moviebox",
@@ -9932,8 +9947,8 @@
       "previousUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/0af83282ff9d36e0cc7447582b7152cc948fd1cc/StreamHubOne.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 1784251,
-      "observedActualSHA256": "sha256-fa2d83c45c7853e1ae898d4f9eb3cc27a5867ab21855b81f5c7463473d52f817",
+      "observedActualSize": 1808818,
+      "observedActualSHA256": "sha256-c490b3b76248ba8c3a6b2fe997560a568d210e28f74968898a54fcc25843767a",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/Faisal0786/Desi/0af83282ff9d36e0cc7447582b7152cc948fd1cc/StreamHubOne.cs3",
@@ -10484,6 +10499,22 @@
       "fallbackThroughRecoveryLock": true
     },
     {
+      "plugin": "toonworldforall",
+      "disposition": "withheld_new",
+      "candidateSourceId": "desi",
+      "previousSourceId": null,
+      "candidateUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/ToonWorldForAll.cs3",
+      "previousUrl": null,
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 89558,
+      "observedActualSHA256": "sha256-a6437ba966e6d040f9ac1fa5a3597e6666cf410f4211e167648bad70f85aa25d",
+      "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
+      "fallbackVerified": false,
+      "fallbackPin": null,
+      "fallbackThroughRecoveryLock": false
+    },
+    {
       "plugin": "topcartoons",
       "disposition": "retained_immutable_previous",
       "candidateSourceId": "phisher",
@@ -10604,8 +10635,8 @@
       "previousUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/df85fbb2cf5327588b6d9164a665eeb94ecbc6bc/TukTukcima.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 42931,
-      "observedActualSHA256": "sha256-c3269d7f149e53773adb026be70248cb9f88581f1eb9a7df8d670057e7bd1a31",
+      "observedActualSize": 43654,
+      "observedActualSHA256": "sha256-2ed068ac49c7f2c7d524f9732b151aaff2472caf9379d19ac2b61d47a2d845f6",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/df85fbb2cf5327588b6d9164a665eeb94ecbc6bc/TukTukcima.cs3",
@@ -11633,14 +11664,30 @@
       "fallbackAssessment": "candidate removal requires explicit review"
     }
   ],
-  "originalSourceReportDigest": "99a316790351253d1cd8434ffce8c75897331a5ded12f3ab9f18ecc22b6b3749",
+  "originalSourceReportDigest": "955903efba190a18d90a4f2faaa88a50061e39ce8d0a08d52998f172be033973",
   "inputSnapshotDigests": {
-    "candidate": "e43e3821e89b095747f070e2cd7df6b1ed877c7262a51c89d0fa0fe72036e1c7",
+    "candidate": "6f8df7fdea6d6cca5dd59c1152bf0eb24bd8ffa6ac83d2ab3ab3b26747a0626e",
     "previous": "db1ca80178b0be471c9133fe22cc013b27f62cb84f5b40b0f4fd2dd4212a6b8e",
-    "candidateProvenance": "94af11b8bc21ae48c8fa1d4d94e423e8d1f0a6f4b6293415095ab90f70f3c6e1",
+    "candidateProvenance": "d9fd4e76a47445545a35e84b41a1b3a67d40b61b6cbfc4c5564902b15063dede",
     "previousProvenance": "3cae554cf223c272e66f4a4d864f6d39f0d9baa5be854abe780ebc9f851b9599"
   },
-  "trustedPolicyUpgrades": [],
+  "trustedPolicyUpgrades": [
+    {
+      "authorizationKind": "trusted_upstream_policy_v1",
+      "plugin": "animeonprovider",
+      "sourceId": "cakestwix",
+      "sourceRepository": "https://github.com/CakesTwix/cloudstream-extensions-uk",
+      "originalUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/builds/AnimeONProvider.cs3",
+      "url": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/6c1652b1aeabf9a3ccdff891b79081bf33c8c144/AnimeONProvider.cs3",
+      "version": 51,
+      "fileSize": 145486,
+      "fileHash": "sha256-5c3e8a3db53f974002bfea773d0e7ba1fd99927706926908664547b8ac6a08ad",
+      "immutableCommit": "6c1652b1aeabf9a3ccdff891b79081bf33c8c144",
+      "pinnedIndexUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/6c1652b1aeabf9a3ccdff891b79081bf33c8c144/plugins.json",
+      "pinnedIndexVerified": true,
+      "separateBytesVerified": true
+    }
+  ],
   "releaseEligible": true,
   "publicationMethod": "guarded_per_plugin_compatibility",
   "candidateStatusDisclaimer": "A deferred mutable URL does NOT guarantee the old bytes remain available. Unverified metadata is held from the previous release only. Publication never approves a different binary on this basis."
