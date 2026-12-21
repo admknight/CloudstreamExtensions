@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20 06:52:50 UTC",
+  "generatedAt": "2026-12-21 07:39:19 UTC",
   "providerCount": 6,
   "summary": {
     "ok": 5,
@@ -92,14 +92,14 @@
       "url": "https://worldfree4u.blog",
       "state": "ok",
       "httpStatus": 200,
-      "finalUrl": "https://worldfree4u.talk/",
+      "finalUrl": "https://worldfree4u.here/",
       "error": "",
       "attempts": 1,
       "outcome": "ok",
       "redirected": true,
       "hostChanged": true,
       "configuredHost": "worldfree4u.blog",
-      "finalHost": "worldfree4u.talk"
+      "finalHost": "worldfree4u.here"
     }
   ]
 }
