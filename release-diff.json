@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-21 05:34:10 UTC",
+  "generatedAt": "2026-12-22 06:41:42 UTC",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
   "catalog": {
     "plugins": 543,
     "healthySources": 37,
     "failedSources": 0,
-    "reachablePackages": 634,
+    "reachablePackages": 640,
     "packageFailures": 0
   },
   "changes": {
     "added": 0,
-    "updated": 1,
-    "unchanged": 542,
+    "updated": 2,
+    "unchanged": 541,
     "removed": 0
   },
   "changeDetails": {
@@ -19,18 +19,32 @@
     "recovered": [],
     "updated": [
       {
-        "plugin": "AnimeONProvider",
-        "name": "AnimeONProvider",
-        "version": 51,
-        "sourceId": "cakestwix",
-        "sourceName": "CakesTwix UK/UA",
-        "category": "Anime",
+        "plugin": "PlayZTVProvider",
+        "name": "PlayZTVProvider",
+        "version": 52,
+        "sourceId": "cnc",
+        "sourceName": "CNC Repo (All Language)",
+        "category": "Live",
         "fromVersion": 50,
-        "toVersion": 51,
-        "fromSourceId": "cakestwix",
-        "fromSource": "CakesTwix UK/UA",
-        "toSourceId": "cakestwix",
-        "toSource": "CakesTwix UK/UA"
+        "toVersion": 52,
+        "fromSourceId": "cnc",
+        "fromSource": "CNC Repo (All Language)",
+        "toSourceId": "cnc",
+        "toSource": "CNC Repo (All Language)"
+      },
+      {
+        "plugin": "SportzxProvider",
+        "name": "SportzxProvider",
+        "version": 35,
+        "sourceId": "cnc",
+        "sourceName": "CNC Repo (All Language)",
+        "category": "Live",
+        "fromVersion": 33,
+        "toVersion": 35,
+        "fromSourceId": "cnc",
+        "fromSource": "CNC Repo (All Language)",
+        "toSourceId": "cnc",
+        "toSource": "CNC Repo (All Language)"
       }
     ],
     "removed": []
@@ -42,13 +56,13 @@
   },
   "customProviderChanges": [],
   "integrityHealth": {
-    "candidateChecked": 634,
-    "candidateAccepted": 121,
-    "immutableOldRetained": 411,
-    "pinnedPreviousRecovered": 411,
+    "candidateChecked": 640,
+    "candidateAccepted": 122,
+    "immutableOldRetained": 410,
+    "pinnedPreviousRecovered": 410,
     "unverifiedPreviousCarried": 11,
     "quarantinedNotInProposal": 0,
-    "changedOrFailedCandidates": 513,
+    "changedOrFailedCandidates": 518,
     "sizeOnlyLegacyCandidateAccepted": 0,
     "previewPolicy": "compatibility",
     "releaseEligibleWithWarnings": true
