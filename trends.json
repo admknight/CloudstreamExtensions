@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21 07:39:19 UTC",
+  "generatedAt": "2026-12-22 07:47:02 UTC",
   "windows": {
     "7d": {
       "days": 7,
@@ -99,15 +99,15 @@
       "days": 30,
       "snapshotCount": 16,
       "checks": 96,
-      "ok": 79,
+      "ok": 80,
       "restricted": 0,
-      "failed": 17,
-      "redirected": 43,
-      "hostChanged": 43,
+      "failed": 16,
+      "redirected": 44,
+      "hostChanged": 44,
       "dnsErrors": 16,
-      "timeouts": 1,
-      "healthyPct": 82.3,
-      "reachablePct": 82.3,
+      "timeouts": 0,
+      "healthyPct": 83.3,
+      "reachablePct": 83.3,
       "providers": [
         {
           "module": "Cinedoze",
@@ -115,8 +115,8 @@
           "ok": 16,
           "restricted": 0,
           "failed": 0,
-          "redirected": 11,
-          "hostChanged": 11,
+          "redirected": 12,
+          "hostChanged": 12,
           "dnsErrors": 0,
           "timeouts": 0,
           "healthyPct": 100.0,
@@ -138,15 +138,15 @@
         {
           "module": "CinevezProvider",
           "checks": 16,
-          "ok": 15,
+          "ok": 16,
           "restricted": 0,
-          "failed": 1,
+          "failed": 0,
           "redirected": 0,
           "hostChanged": 0,
           "dnsErrors": 0,
-          "timeouts": 1,
-          "healthyPct": 93.8,
-          "reachablePct": 93.8
+          "timeouts": 0,
+          "healthyPct": 100.0,
+          "reachablePct": 100.0
         },
         {
           "module": "Full4Movies",
@@ -191,14 +191,6 @@
     }
   },
   "recent": [
-    {
-      "generatedAt": "2026-12-12 15:53:37 UTC",
-      "ok": 5,
-      "restricted": 0,
-      "failed": 1,
-      "hostChanged": 3,
-      "redirected": 3
-    },
     {
       "generatedAt": "2026-12-13 14:48:13 UTC",
       "ok": 5,
@@ -265,6 +257,14 @@
     },
     {
       "generatedAt": "2026-12-21 07:39:19 UTC",
+      "ok": 5,
+      "restricted": 0,
+      "failed": 1,
+      "hostChanged": 3,
+      "redirected": 3
+    },
+    {
+      "generatedAt": "2026-12-22 07:47:02 UTC",
       "ok": 5,
       "restricted": 0,
       "failed": 1,
