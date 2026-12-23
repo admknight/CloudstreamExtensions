@@ -5514,16 +5514,16 @@
     "fileHash": "sha256-271cf55372a3cb5ec1dc83ccc7718e45280b145e10cfe7c3bc6ec766d62201d4"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/2fe65a7b91447e6a1a9c6071efa024136907945c/Kdesa.cs3",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/522420cd5d724cb8839324ab8102079066050edf/Kdesa.cs3",
     "status": 1,
-    "version": 15,
+    "version": 18,
     "name": "[Movies] Kdesa",
     "internalName": "Kdesa",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "KDesa - Movies, TV Shows & Anime Multi-source,Multi-audio in hindi,english etc",
-    "fileSize": 82527,
+    "fileSize": 92161,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -5533,7 +5533,7 @@
     ],
     "iconUrl": "https://kdesa.stream/android-chrome-192x192.png?v=6",
     "apiVersion": 1,
-    "fileHash": "sha256-f6390e16e3666b1ada77cad6419a2df69bc8ba6e69d37554d32308cb9baa2e22"
+    "fileHash": "sha256-587fa23ee4c8d92bba50767d7389c4725d1a36ca37d35d96a0eefa0f3a56da27"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Kickassanime.cs3",
@@ -6723,16 +6723,16 @@
     "fileHash": "sha256-3b2254838b38792f54f0b014fc8a4401a7e83f90d3d8ca12043a36b1c9c8c9b1"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/Multimovies.cs3",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/522420cd5d724cb8839324ab8102079066050edf/Multimovies.cs3",
     "status": 1,
-    "version": 15,
+    "version": 16,
     "name": "[Movies] Multimovies",
     "internalName": "Multimovies",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "description": "Multimovies - Movies, TV Shows & Anime. Sources: Cineverse (multi-server), GD Mirror, Vidout, Vidsync, Bingr, Filmu, VidBolt",
-    "fileSize": 150596,
+    "description": "Multimovies - Movies, TV Shows & Anime",
+    "fileSize": 163246,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -6740,9 +6740,9 @@
       "TvSeries",
       "Anime"
     ],
-    "iconUrl": "https://multimovies.garden/assets/img/logo.png",
+    "iconUrl": "https://m1.multimovies.courses/assets/img/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-1a293e6064938d4258727fd4bfddf24a22741b11e34c228063db6b8c2d89ad05"
+    "fileHash": "sha256-a19d1c96f91903242447066f0aa5d18598f9a391202c824aa8e911fe062d3a6d"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/MultiMoviesProvider.cs3",
@@ -7806,10 +7806,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/PlayZTVProvider/logo.jpg",
-    "fileHash": "sha256-c0c54adcfc1b90671377acec89a155a01b4c314316479e00f60cf721f96a934f",
+    "fileHash": "sha256-4a7ec94e922bbaee32f159d2cb6a514050fee550e6f4e50f521078d556e11429",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "fileSize": 121444,
+    "fileSize": 121435,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -7818,10 +7818,10 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 52,
+    "version": 53,
     "internalName": "PlayZTVProvider",
     "description": "Watch Live TV channels & sports via PlayZTV",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/c264fa025f4bbf2dce2bb5698bc85e939a07ceeb/PlayZTVProvider.cs3",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/a1428043ced0dac0e46fcbce81f3b347b3247d72/PlayZTVProvider.cs3",
     "name": "[Live] PlayZTVProvider"
   },
   {
@@ -8167,16 +8167,16 @@
     "name": "[Live] RadioIndiaProvider"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/7189e621b2ecffbf2ec339791c817ddec7fa4d52/RaghavAnime.cs3",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/522420cd5d724cb8839324ab8102079066050edf/RaghavAnime.cs3",
     "status": 1,
-    "version": 100,
+    "version": 101,
     "name": "[Anime] RaghavAnime",
     "internalName": "RaghavAnime",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources",
-    "fileSize": 735738,
+    "fileSize": 661560,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -8186,19 +8186,19 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-ad693967f00e3d81de237d7e714caab5eaac8d102cdd11778d4283d6a4453164"
+    "fileHash": "sha256-3190ebfb5a0a6d1da68af28ed1d333a57a249ed1e384926189c52f1ee0c4848a"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/7189e621b2ecffbf2ec339791c817ddec7fa4d52/RaghavAnimeKitsu.cs3",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/522420cd5d724cb8839324ab8102079066050edf/RaghavAnimeKitsu.cs3",
     "status": 1,
-    "version": 51,
+    "version": 52,
     "name": "[Anime] RaghavAnimeKitsu",
     "internalName": "RaghavAnimeKitsu",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources - Kitsu Catalog",
-    "fileSize": 722820,
+    "fileSize": 648468,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -8208,7 +8208,7 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-7066ef0e2a0853e60352a5dc069afe75b4332736c66e84762cb8e2da9e7f1c28"
+    "fileHash": "sha256-5a2cfd258a845e8220b0700eb33a944c3f8792b5e365d38420f24407cf82c102"
   },
   {
     "fileHash": "sha256-6bb6c79530d87c81f4cb72c6f120f4fad7ac8b71152e7f2d99dbf7c5494310df",
@@ -8969,10 +8969,10 @@
   },
   {
     "iconUrl": "https://sportzxlive.com/wp-content/uploads/2026/04/cropped-logo-1-2048x1611-1-1024x806.png",
-    "fileHash": "sha256-0491ac9ab8d8e0e2dd2af458ce24ab648734d1b2fe1e95c4270e9c7fa14151f9",
+    "fileHash": "sha256-4bcd39cd4f6fd47b94020262cec06cb51b83420e2322df6e91ff49a98ce91215",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "fileSize": 125077,
+    "fileSize": 125057,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -8981,10 +8981,10 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 35,
+    "version": 36,
     "internalName": "SportzxProvider",
     "description": "Watch Live Sports Events via SportzX",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/c264fa025f4bbf2dce2bb5698bc85e939a07ceeb/SportzxProvider.cs3",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/a1428043ced0dac0e46fcbce81f3b347b3247d72/SportzxProvider.cs3",
     "name": "[Live] SportzxProvider"
   },
   {

@@ -4526,7 +4526,7 @@
     "publishedName": "[Movies] Kdesa",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 15,
+    "selectedVersion": 18,
     "sourceId": "raghav",
     "sourceName": "raghav repo",
     "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
@@ -4535,7 +4535,7 @@
       "KSHITIJ8473"
     ],
     "originalRepositoryUrl": "https://github.com/KSHITIJ8473/raghav",
-    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/2fe65a7b91447e6a1a9c6071efa024136907945c/Kdesa.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/522420cd5d724cb8839324ab8102079066050edf/Kdesa.cs3"
   },
   {
     "plugin": "Kickassanime",
@@ -5515,7 +5515,7 @@
     "publishedName": "[Movies] Multimovies",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 15,
+    "selectedVersion": 16,
     "sourceId": "raghav",
     "sourceName": "raghav repo",
     "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
@@ -5524,7 +5524,7 @@
       "raghav,phisher,csksy"
     ],
     "originalRepositoryUrl": "https://github.com/KSHITIJ8473/raghav",
-    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/Multimovies.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/522420cd5d724cb8839324ab8102079066050edf/Multimovies.cs3"
   },
   {
     "plugin": "MultiMoviesProvider",
@@ -6400,7 +6400,7 @@
     "publishedName": "[Live] PlayZTVProvider",
     "category": "Live",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 52,
+    "selectedVersion": 53,
     "sourceId": "cnc",
     "sourceName": "CNC Repo (All Language)",
     "sourceRepository": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
@@ -6409,7 +6409,7 @@
       "NivinCNC"
     ],
     "originalRepositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "packageUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/c264fa025f4bbf2dce2bb5698bc85e939a07ceeb/PlayZTVProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/a1428043ced0dac0e46fcbce81f3b347b3247d72/PlayZTVProvider.cs3"
   },
   {
     "plugin": "Pmsm",
@@ -6706,7 +6706,7 @@
     "publishedName": "[Anime] RaghavAnime",
     "category": "Anime",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 100,
+    "selectedVersion": 101,
     "sourceId": "raghav",
     "sourceName": "raghav repo",
     "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
@@ -6715,7 +6715,7 @@
       "raghav"
     ],
     "originalRepositoryUrl": "https://github.com/KSHITIJ8473/raghav",
-    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/7189e621b2ecffbf2ec339791c817ddec7fa4d52/RaghavAnime.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/522420cd5d724cb8839324ab8102079066050edf/RaghavAnime.cs3"
   },
   {
     "plugin": "RaghavAnimeKitsu",
@@ -6723,7 +6723,7 @@
     "publishedName": "[Anime] RaghavAnimeKitsu",
     "category": "Anime",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 51,
+    "selectedVersion": 52,
     "sourceId": "raghav",
     "sourceName": "raghav repo",
     "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
@@ -6732,7 +6732,7 @@
       "raghav"
     ],
     "originalRepositoryUrl": "https://github.com/KSHITIJ8473/raghav",
-    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/7189e621b2ecffbf2ec339791c817ddec7fa4d52/RaghavAnimeKitsu.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/522420cd5d724cb8839324ab8102079066050edf/RaghavAnimeKitsu.cs3"
   },
   {
     "plugin": "RandomEpisode",
@@ -7357,7 +7357,7 @@
     "publishedName": "[Live] SportzxProvider",
     "category": "Live",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 35,
+    "selectedVersion": 36,
     "sourceId": "cnc",
     "sourceName": "CNC Repo (All Language)",
     "sourceRepository": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
@@ -7366,7 +7366,7 @@
       "NivinCNC"
     ],
     "originalRepositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "packageUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/c264fa025f4bbf2dce2bb5698bc85e939a07ceeb/SportzxProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/a1428043ced0dac0e46fcbce81f3b347b3247d72/SportzxProvider.cs3"
   },
   {
     "plugin": "StreamCenter",
