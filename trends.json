@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 07:47:02 UTC",
+  "generatedAt": "2026-12-23 07:38:46 UTC",
   "windows": {
     "7d": {
       "days": 7,
@@ -102,8 +102,8 @@
       "ok": 80,
       "restricted": 0,
       "failed": 16,
-      "redirected": 44,
-      "hostChanged": 44,
+      "redirected": 45,
+      "hostChanged": 45,
       "dnsErrors": 16,
       "timeouts": 0,
       "healthyPct": 83.3,
@@ -115,8 +115,8 @@
           "ok": 16,
           "restricted": 0,
           "failed": 0,
-          "redirected": 12,
-          "hostChanged": 12,
+          "redirected": 13,
+          "hostChanged": 13,
           "dnsErrors": 0,
           "timeouts": 0,
           "healthyPct": 100.0,
@@ -192,14 +192,6 @@
   },
   "recent": [
     {
-      "generatedAt": "2026-12-13 14:48:13 UTC",
-      "ok": 5,
-      "restricted": 0,
-      "failed": 1,
-      "hostChanged": 3,
-      "redirected": 3
-    },
-    {
       "generatedAt": "2026-12-14 16:04:33 UTC",
       "ok": 5,
       "restricted": 0,
@@ -265,6 +257,14 @@
     },
     {
       "generatedAt": "2026-12-22 07:47:02 UTC",
+      "ok": 5,
+      "restricted": 0,
+      "failed": 1,
+      "hostChanged": 3,
+      "redirected": 3
+    },
+    {
+      "generatedAt": "2026-12-23 07:38:46 UTC",
       "ok": 5,
       "restricted": 0,
       "failed": 1,
