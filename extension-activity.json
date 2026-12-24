@@ -1,0 +1,4001 @@
+{
+ "generatedAt": 1798152079,
+ "repositories": {
+  "abodabodd/re-3arabi": {
+   "packages": {
+    "3isk": {
+     "last": 1791288265,
+     "weeks": 1
+    },
+    "elif": {
+     "last": 1791288265,
+     "weeks": 1
+    },
+    "rate": {
+     "last": 1791288265,
+     "weeks": 1
+    }
+   },
+   "source": {
+    "3isk": {
+     "last": 1791237607,
+     "weeks": 2
+    },
+    "5tv": {
+     "last": 1797047375,
+     "weeks": 3
+    },
+    "aia2tv 2": {
+     "last": 1794231904,
+     "weeks": 1
+    },
+    "akwam": {
+     "last": 1793489544,
+     "weeks": 2
+    },
+    "alooytv": {
+     "last": 1798131360,
+     "weeks": 4
+    },
+    "anim3rb": {
+     "last": 1793465389,
+     "weeks": 1
+    },
+    "anime-phoenix": {
+     "last": 1792711393,
+     "weeks": 1
+    },
+    "anime4up": {
+     "last": 1795989488,
+     "weeks": 2
+    },
+    "animerift": {
+     "last": 1796399677,
+     "weeks": 4
+    },
+    "animewitcher": {
+     "last": 1794143425,
+     "weeks": 1
+    },
+    "arabseed": {
+     "last": 1788875551,
+     "weeks": 2
+    },
+    "bristege": {
+     "last": 1795620805,
+     "weeks": 1
+    },
+    "carateen": {
+     "last": 1793571882,
+     "weeks": 1
+    },
+    "cimaclub": {
+     "last": 1796463692,
+     "weeks": 2
+    },
+    "cimalight": {
+     "last": 1794956121,
+     "weeks": 1
+    },
+    "cimanowprovider": {
+     "last": 1775680034,
+     "weeks": 1
+    },
+    "cinemana": {
+     "last": 1796938502,
+     "weeks": 2
+    },
+    "egy": {
+     "last": 1795763436,
+     "weeks": 2
+    },
+    "egydead": {
+     "last": 1795952615,
+     "weeks": 2
+    },
+    "elif": {
+     "last": 1790507813,
+     "weeks": 1
+    },
+    "faselhd": {
+     "last": 1796230849,
+     "weeks": 5
+    },
+    "larozatv": {
+     "last": 1796082501,
+     "weeks": 1
+    },
+    "mycimaprovider": {
+     "last": 1795201614,
+     "weeks": 2
+    },
+    "oscartv": {
+     "last": 1797491166,
+     "weeks": 2
+    },
+    "rate": {
+     "last": 1791368898,
+     "weeks": 1
+    },
+    "replaymatch": {
+     "last": 1796561761,
+     "weeks": 1
+    },
+    "shahid4u": {
+     "last": 1796247596,
+     "weeks": 3
+    },
+    "syria-live": {
+     "last": 1796595143,
+     "weeks": 1
+    },
+    "topcinema": {
+     "last": 1791742393,
+     "weeks": 2
+    },
+    "tuktukcima": {
+     "last": 1797791031,
+     "weeks": 3
+    },
+    "tuniflexblog": {
+     "last": 1796416990,
+     "weeks": 1
+    },
+    "tvgarden": {
+     "last": 1794783893,
+     "weeks": 1
+    },
+    "viu": {
+     "last": 1797437707,
+     "weeks": 1
+    },
+    "vodu": {
+     "last": 1794864372,
+     "weeks": 1
+    },
+    "wecima": {
+     "last": 1794922683,
+     "weeks": 1
+    },
+    "witanime": {
+     "last": 1795992017,
+     "weeks": 3
+    },
+    "yacintv": {
+     "last": 1796395802,
+     "weeks": 4
+    },
+    "youtube": {
+     "last": 1789516124,
+     "weeks": 1
+    }
+   },
+   "stars": 122
+  },
+  "ahandro1/cloudstream-random-episode-plugin": {
+   "packages": {
+    "randomepisode": {
+     "last": 1796674566,
+     "weeks": 1
+    }
+   },
+   "source": {
+    "randomepisode": {
+     "last": 1796674333,
+     "weeks": 1
+    }
+   },
+   "stars": 0
+  },
+  "aslafy-z/cloudstream-plugins": {
+   "source": {
+    "arte": {
+     "last": 1792692641,
+     "weeks": 1
+    },
+    "francetv": {
+     "last": 1796257169,
+     "weeks": 2
+    },
+    "m6plus": {
+     "last": 1796257169,
+     "weeks": 3
+    },
+    "novo19": {
+     "last": 1796257169,
+     "weeks": 2
+    },
+    "rmcplus": {
+     "last": 1796257169,
+     "weeks": 3
+    },
+    "t18": {
+     "last": 1792766513,
+     "weeks": 1
+    },
+    "tf1plus": {
+     "last": 1796257168,
+     "weeks": 3
+    },
+    "tv5mondeplus": {
+     "last": 1796257169,
+     "weeks": 2
+    }
+   },
+   "stars": 0
+  },
+  "asm0d3usx/cloudx": {
+   "packages": {
+    "dutamovie": {
+     "last": 1784996444,
+     "weeks": 1
+    },
+    "filmkita": {
+     "last": 1784996458,
+     "weeks": 3
+    },
+    "filmlokal": {
+     "last": 1784996470,
+     "weeks": 2
+    },
+    "fufafilm": {
+     "last": 1784996481,
+     "weeks": 1
+    },
+    "funmovieslix": {
+     "last": 1784996494,
+     "weeks": 1
+    },
+    "idlix": {
+     "last": 1785182431,
+     "weeks": 2
+    },
+    "indomax": {
+     "last": 1784996519,
+     "weeks": 1
+    },
+    "kawanfilm": {
+     "last": 1784996530,
+     "weeks": 1
+    },
+    "klikxxi": {
+     "last": 1784996542,
+     "weeks": 1
+    },
+    "layarasia": {
+     "last": 1785343420,
+     "weeks": 1
+    },
+    "layarkaca": {
+     "last": 1789318568,
+     "weeks": 3
+    },
+    "layarwarna": {
+     "last": 1784996564,
+     "weeks": 2
+    },
+    "midasxxi": {
+     "last": 1784996585,
+     "weeks": 1
+    },
+    "moviebox": {
+     "last": 1789473797,
+     "weeks": 2
+    },
+    "ngefilm": {
+     "last": 1784996636,
+     "weeks": 1
+    },
+    "nomat": {
+     "last": 1784996647,
+     "weeks": 2
+    },
+    "nontonfilm": {
+     "last": 1784996657,
+     "weeks": 1
+    },
+    "pencurimovie": {
+     "last": 1784996666,
+     "weeks": 2
+    },
+    "pusatfilm": {
+     "last": 1784996675,
+     "weeks": 2
+    },
+    "pusatmovie": {
+     "last": 1784996684,
+     "weeks": 1
+    },
+    "sarangfilm": {
+     "last": 1785026997,
+     "weeks": 1
+    },
+    "savefilm": {
+     "last": 1784996706,
+     "weeks": 1
+    },
+    "wgfilm21": {
+     "last": 1784996733,
+     "weeks": 2
+    }
+   },
+   "source": {
+    "dutamovie": {
+     "last": 1784997116,
+     "weeks": 1
+    },
+    "filmkita": {
+     "last": 1784997116,
+     "weeks": 1
+    },
+    "filmlokal": {
+     "last": 1784997116,
+     "weeks": 1
+    },
+    "funmovieslix": {
+     "last": 1784996988,
+     "weeks": 1
+    },
+    "idlix": {
+     "last": 1784996978,
+     "weeks": 1
+    },
+    "indomax": {
+     "last": 1784997153,
+     "weeks": 1
+    },
+    "kawanfilm": {
+     "last": 1784997153,
+     "weeks": 1
+    },
+    "klikxxi": {
+     "last": 1784997153,
+     "weeks": 1
+    },
+    "layarkaca": {
+     "last": 1784996954,
+     "weeks": 1
+    },
+    "layarwarna": {
+     "last": 1784997191,
+     "weeks": 1
+    },
+    "moviebox": {
+     "last": 1784996932,
+     "weeks": 1
+    },
+    "ngefilm": {
+     "last": 1784997191,
+     "weeks": 1
+    },
+    "nomat": {
+     "last": 1784997191,
+     "weeks": 1
+    },
+    "pencurimovie": {
+     "last": 1784997226,
+     "weeks": 1
+    },
+    "pusatfilm": {
+     "last": 1784997226,
+     "weeks": 1
+    },
+    "pusatmovie": {
+     "last": 1784997226,
+     "weeks": 1
+    },
+    "sarangfilm": {
+     "last": 1784997261,
+     "weeks": 1
+    },
+    "savefilm": {
+     "last": 1784997261,
+     "weeks": 1
+    },
+    "sflix": {
+     "last": 1784996870,
+     "weeks": 2
+    },
+    "wgfilm21": {
+     "last": 1784997261,
+     "weeks": 1
+    }
+   },
+   "stars": 73
+  },
+  "bnyro/germanproviders": {
+   "packages": {},
+   "source": {
+    "aniworld": {
+     "last": 1796765044,
+     "weeks": 2
+    },
+    "ard": {
+     "last": 1773506124,
+     "weeks": 2
+    },
+    "arte": {
+     "last": 1782982906,
+     "weeks": 1
+    },
+    "c3tv": {
+     "last": 1768559241,
+     "weeks": 1
+    },
+    "discovery": {
+     "last": 1778596766,
+     "weeks": 2
+    },
+    "einschaltenin": {
+     "last": 1773062608,
+     "weeks": 1
+    },
+    "filmfrei24": {
+     "last": 1792659580,
+     "weeks": 2
+    },
+    "filmo": {
+     "last": 1787402361,
+     "weeks": 1
+    },
+    "flixitv": {
+     "last": 1787484847,
+     "weeks": 1
+    },
+    "hdfilme": {
+     "last": 1792749511,
+     "weeks": 2
+    },
+    "huhuto": {
+     "last": 1792493658,
+     "weeks": 2
+    },
+    "iptvorg": {
+     "last": 1767994069,
+     "weeks": 2
+    },
+    "kellerkino": {
+     "last": 1787414197,
+     "weeks": 1
+    },
+    "kinoger": {
+     "last": 1787332411,
+     "weeks": 5
+    },
+    "kinoking": {
+     "last": 1797112076,
+     "weeks": 3
+    },
+    "megakino": {
+     "last": 1779609414,
+     "weeks": 3
+    },
+    "moflix": {
+     "last": 1792690144,
+     "weeks": 3
+    },
+    "plutotv": {
+     "last": 1783285251,
+     "weeks": 1
+    },
+    "serienstream": {
+     "last": 1796765044,
+     "weeks": 3
+    },
+    "spiegeltv": {
+     "last": 1768769380,
+     "weeks": 1
+    },
+    "welt": {
+     "last": 1776672383,
+     "weeks": 2
+    },
+    "xcine": {
+     "last": 1798117567,
+     "weeks": 6
+    },
+    "zdf": {
+     "last": 1792936186,
+     "weeks": 1
+    },
+    "zeromovies": {
+     "last": 1783069555,
+     "weeks": 2
+    }
+   },
+   "stars": 57
+  },
+  "cakestwix/cloudstream-extensions-uk": {
+   "packages": {},
+   "source": {
+    "animeonprovider": {
+     "last": 1797778297,
+     "weeks": 17
+    },
+    "animeuaprovider": {
+     "last": 1785938087,
+     "weeks": 4
+    },
+    "anitubeinuaprovider": {
+     "last": 1790921340,
+     "weeks": 5
+    },
+    "bamboouaprovider": {
+     "last": 1796242422,
+     "weeks": 4
+    },
+    "banderakinoprovider": {
+     "last": 1786737373,
+     "weeks": 2
+    },
+    "cikavaideyaprovider": {
+     "last": 1785942045,
+     "weeks": 1
+    },
+    "coaninetprovider": {
+     "last": 1796242422,
+     "weeks": 3
+    },
+    "common": {
+     "last": 1796888048,
+     "weeks": 2
+    },
+    "doramyworldprovider": {
+     "last": 1796242422,
+     "weeks": 2
+    },
+    "eneyidaprovider": {
+     "last": 1785943373,
+     "weeks": 3
+    },
+    "kinostrainprovider": {
+     "last": 1796242422,
+     "weeks": 3
+    },
+    "kinotronprovider": {
+     "last": 1794141415,
+     "weeks": 5
+    },
+    "kinovezhaprovider": {
+     "last": 1785944267,
+     "weeks": 1
+    },
+    "klontvprovider": {
+     "last": 1792154265,
+     "weeks": 8
+    },
+    "serialnoprovider": {
+     "last": 1785944261,
+     "weeks": 1
+    },
+    "simpsonsuatvprovider": {
+     "last": 1796242422,
+     "weeks": 6
+    },
+    "syncplugin": {
+     "last": 1796234314,
+     "weeks": 5
+    },
+    "teleportalprovider": {
+     "last": 1768241497,
+     "weeks": 1
+    },
+    "uaflixprovider": {
+     "last": 1796242423,
+     "weeks": 13
+    },
+    "uakinocxprovider": {
+     "last": 1794474685,
+     "weeks": 2
+    },
+    "uakinoprovider": {
+     "last": 1796893995,
+     "weeks": 12
+    },
+    "uaserialprovider": {
+     "last": 1781641477,
+     "weeks": 2
+    },
+    "uaserialsproprovider": {
+     "last": 1796925014,
+     "weeks": 11
+    },
+    "uatutfunprovider": {
+     "last": 1781636741,
+     "weeks": 2
+    },
+    "ufdubprovider": {
+     "last": 1792226040,
+     "weeks": 2
+    },
+    "unimayprovider": {
+     "last": 1785937714,
+     "weeks": 1
+    }
+   },
+   "stars": 186
+  },
+  "cranberrysoup/aniyomicompatextension": {
+   "packages": {
+    "aniyomiprovider": {
+     "last": 1773594286,
+     "weeks": 1
+    }
+   },
+   "source": {
+    "aniyomiprovider": {
+     "last": 1773594135,
+     "weeks": 1
+    }
+   },
+   "stars": 116
+  },
+  "diegon7771/italiainstreaming": {
+   "packages": {},
+   "source": {
+    "altadefinizione": {
+     "last": 1772924635,
+     "weeks": 7
+    },
+    "animesaturn": {
+     "last": 1780247767,
+     "weeks": 2
+    },
+    "animeunion": {
+     "last": 1795714388,
+     "weeks": 2
+    },
+    "animeunity": {
+     "last": 1794938492,
+     "weeks": 3
+    },
+    "animeworld": {
+     "last": 1780247618,
+     "weeks": 3
+    },
+    "arte": {
+     "last": 1769330252,
+     "weeks": 2
+    },
+    "autoextensions": {
+     "last": 1792618722,
+     "weeks": 1
+    },
+    "calciostreaming": {
+     "last": 1794436249,
+     "weeks": 9
+    },
+    "cb01": {
+     "last": 1776097958,
+     "weeks": 3
+    },
+    "guardaplay": {
+     "last": 1794759796,
+     "weeks": 2
+    },
+    "guardaserie": {
+     "last": 1776549712,
+     "weeks": 4
+    },
+    "huhu": {
+     "last": 1783378322,
+     "weeks": 1
+    },
+    "ilgeniodellostreaming": {
+     "last": 1773003544,
+     "weeks": 1
+    },
+    "la7play": {
+     "last": 1795714388,
+     "weeks": 1
+    },
+    "nuvio": {
+     "last": 1794692176,
+     "weeks": 1
+    },
+    "onlineserietv": {
+     "last": 1792700863,
+     "weeks": 4
+    },
+    "plexwatch": {
+     "last": 1795714388,
+     "weeks": 1
+    },
+    "sectionorganizer": {
+     "last": 1775680254,
+     "weeks": 2
+    },
+    "sleepguard": {
+     "last": 1794759796,
+     "weeks": 2
+    },
+    "streamingcommunity": {
+     "last": 1794437784,
+     "weeks": 14
+    },
+    "stremio": {
+     "last": 1794597349,
+     "weeks": 6
+    },
+    "syncstream": {
+     "last": 1795196567,
+     "weeks": 6
+    },
+    "syncstream.beta": {
+     "last": 1768837287,
+     "weeks": 1
+    },
+    "torrentio": {
+     "last": 1780740407,
+     "weeks": 2
+    },
+    "watchparty": {
+     "last": 1790519891,
+     "weeks": 3
+    },
+    "wrapped": {
+     "last": 1792700863,
+     "weeks": 1
+    }
+   },
+   "stars": 33
+  },
+  "dogior/dogiorshadenough": {
+   "packages": {},
+   "source": {
+    "altadefinizione": {
+     "last": 1776455703,
+     "weeks": 3
+    },
+    "animeunity": {
+     "last": 1794924277,
+     "weeks": 7
+    },
+    "animeworld": {
+     "last": 1785177988,
+     "weeks": 2
+    },
+    "arte": {
+     "last": 1784082538,
+     "weeks": 1
+    },
+    "calciostreaming": {
+     "last": 1789835989,
+     "weeks": 8
+    },
+    "cb01": {
+     "last": 1771444379,
+     "weeks": 2
+    },
+    "hub": {
+     "last": 1777758386,
+     "weeks": 2
+    },
+    "ilcorsaroviola": {
+     "last": 1775790638,
+     "weeks": 1
+    },
+    "iptv": {
+     "last": 1775682393,
+     "weeks": 1
+    },
+    "simklprovider": {
+     "last": 1775350353,
+     "weeks": 1
+    },
+    "streamcenter": {
+     "last": 1798147372,
+     "weeks": 13
+    },
+    "streamingcommunity": {
+     "last": 1794150129,
+     "weeks": 12
+    },
+    "vavoo": {
+     "last": 1783647480,
+     "weeks": 4
+    },
+    "youtube": {
+     "last": 1788317535,
+     "weeks": 3
+    }
+   },
+   "stars": 90
+  },
+  "emre-kahveci/cloudstreamhub": {
+   "packages": {
+    "cloudstreamhub": {
+     "last": 1793010670,
+     "weeks": 5
+    },
+    "diziizle": {
+     "last": 1791973652,
+     "weeks": 1
+    },
+    "filmmodu": {
+     "last": 1789822442,
+     "weeks": 1
+    },
+    "hdfilmcehennemi": {
+     "last": 1789822442,
+     "weeks": 1
+    },
+    "kultfilmler": {
+     "last": 1789822442,
+     "weeks": 2
+    },
+    "startv": {
+     "last": 1791973652,
+     "weeks": 1
+    },
+    "yesilcamtv": {
+     "last": 1789822442,
+     "weeks": 2
+    }
+   },
+   "source": {
+    "animeler": {
+     "last": 1790636208,
+     "weeks": 1
+    },
+    "cloudstreamhub": {
+     "last": 1796908676,
+     "weeks": 6
+    },
+    "core": {
+     "last": 1796908676,
+     "weeks": 6
+    },
+    "diziizle": {
+     "last": 1791973359,
+     "weeks": 1
+    },
+    "dizilla": {
+     "last": 1789579533,
+     "weeks": 1
+    },
+    "dizimom": {
+     "last": 1789579533,
+     "weeks": 1
+    },
+    "diziyou": {
+     "last": 1790504622,
+     "weeks": 3
+    },
+    "filmmakinesi": {
+     "last": 1790712211,
+     "weeks": 1
+    },
+    "filmmodu": {
+     "last": 1789822197,
+     "weeks": 1
+    },
+    "fourkhdhub": {
+     "last": 1792056291,
+     "weeks": 1
+    },
+    "fullhdfilmizlesene": {
+     "last": 1789675555,
+     "weeks": 1
+    },
+    "hdfilmcehennemi": {
+     "last": 1790712211,
+     "weeks": 2
+    },
+    "jetfilmizle": {
+     "last": 1791051690,
+     "weeks": 1
+    },
+    "kultfilmler": {
+     "last": 1789822197,
+     "weeks": 2
+    },
+    "sezonlukdizi": {
+     "last": 1789579533,
+     "weeks": 1
+    },
+    "sinemacx": {
+     "last": 1790712211,
+     "weeks": 2
+    },
+    "startv": {
+     "last": 1791973359,
+     "weeks": 1
+    },
+    "yesilcamtv": {
+     "last": 1789822197,
+     "weeks": 2
+    },
+    "yts": {
+     "last": 1792056291,
+     "weeks": 3
+    }
+   },
+   "stars": 9
+  },
+  "extremeboygg/nonton-indo": {
+   "packages": {},
+   "source": {
+    "anichin": {
+     "last": 1796486093,
+     "weeks": 3
+    },
+    "animasu": {
+     "last": 1791567023,
+     "weeks": 2
+    },
+    "animeindo": {
+     "last": 1791567023,
+     "weeks": 4
+    },
+    "arrowtv": {
+     "last": 1795263624,
+     "weeks": 1
+    },
+    "blurayufr": {
+     "last": 1791703754,
+     "weeks": 1
+    },
+    "ca3d": {
+     "last": 1795015627,
+     "weeks": 1
+    },
+    "donghub": {
+     "last": 1791570813,
+     "weeks": 2
+    },
+    "gfymultimedx": {
+     "last": 1792818331,
+     "weeks": 2
+    },
+    "hanime": {
+     "last": 1795263589,
+     "weeks": 4
+    },
+    "idlix": {
+     "last": 1795263579,
+     "weeks": 7
+    },
+    "kuramanime": {
+     "last": 1797745020,
+     "weeks": 5
+    },
+    "kuronime": {
+     "last": 1796782050,
+     "weeks": 3
+    },
+    "layarasia": {
+     "last": 1797745019,
+     "weeks": 2
+    },
+    "lk21": {
+     "last": 1792252098,
+     "weeks": 2
+    },
+    "moviebox": {
+     "last": 1797745019,
+     "weeks": 6
+    },
+    "nekopoi": {
+     "last": 1795263590,
+     "weeks": 4
+    },
+    "ngefilm": {
+     "last": 1797096064,
+     "weeks": 1
+    },
+    "nimegami": {
+     "last": 1780477617,
+     "weeks": 3
+    },
+    "oploverz": {
+     "last": 1795133712,
+     "weeks": 4
+    },
+    "oppadrama": {
+     "last": 1797096064,
+     "weeks": 1
+    },
+    "otakudesu": {
+     "last": 1796226763,
+     "weeks": 5
+    },
+    "pahe": {
+     "last": 1791567023,
+     "weeks": 2
+    },
+    "pusatfilm": {
+     "last": 1794856183,
+     "weeks": 2
+    },
+    "rebahin": {
+     "last": 1780470732,
+     "weeks": 3
+    },
+    "semirebahin": {
+     "last": 1780473520,
+     "weeks": 1
+    },
+    "sokuja": {
+     "last": 1791539676,
+     "weeks": 1
+    },
+    "tokusatsuindo": {
+     "last": 1796226762,
+     "weeks": 1
+    },
+    "yunshanid": {
+     "last": 1795015627,
+     "weeks": 1
+    }
+   },
+   "stars": 28
+  },
+  "faisal0786/desi": {
+   "packages": {
+    "18+": {
+     "last": 1797076457,
+     "weeks": 3
+    },
+    "4khdhub": {
+     "last": 1794432131,
+     "weeks": 1
+    },
+    "9xflix": {
+     "last": 1797617490,
+     "weeks": 1
+    },
+    "anidap": {
+     "last": 1794342018,
+     "weeks": 1
+    },
+    "animedubhindi": {
+     "last": 1796068950,
+     "weeks": 3
+    },
+    "animegg": {
+     "last": 1792255724,
+     "weeks": 1
+    },
+    "animeplay": {
+     "last": 1797444955,
+     "weeks": 3
+    },
+    "animesky": {
+     "last": 1794438936,
+     "weeks": 2
+    },
+    "animevilla": {
+     "last": 1794078866,
+     "weeks": 3
+    },
+    "anizone": {
+     "last": 1795122942,
+     "weeks": 2
+    },
+    "aryavidya": {
+     "last": 1793810794,
+     "weeks": 1
+    },
+    "asiaflix": {
+     "last": 1797450879,
+     "weeks": 1
+    },
+    "cinedoz": {
+     "last": 1792531252,
+     "weeks": 1
+    },
+    "cinemacity": {
+     "last": 1790282661,
+     "weeks": 2
+    },
+    "ctg stream": {
+     "last": 1791306052,
+     "weeks": 1
+    },
+    "desiremovies": {
+     "last": 1797458607,
+     "weeks": 1
+    },
+    "dramacool": {
+     "last": 1797458607,
+     "weeks": 1
+    },
+    "filmfly": {
+     "last": 1797444955,
+     "weeks": 4
+    },
+    "floxanimeindia": {
+     "last": 1797421424,
+     "weeks": 3
+    },
+    "hdhub4u": {
+     "last": 1794596092,
+     "weeks": 2
+    },
+    "hdplay4u": {
+     "last": 1797529188,
+     "weeks": 2
+    },
+    "india4movies": {
+     "last": 1797193400,
+     "weeks": 2
+    },
+    "joya9": {
+     "last": 1792314812,
+     "weeks": 1
+    },
+    "justanime": {
+     "last": 1796065988,
+     "weeks": 1
+    },
+    "kmmovies": {
+     "last": 1797370632,
+     "weeks": 6
+    },
+    "lunarx": {
+     "last": 1794342018,
+     "weeks": 1
+    },
+    "mkvbase": {
+     "last": 1796249378,
+     "weeks": 1
+    },
+    "moviebox": {
+     "last": 1792316003,
+     "weeks": 4
+    },
+    "movies4u": {
+     "last": 1792452656,
+     "weeks": 1
+    },
+    "moviesdrive": {
+     "last": 1794425772,
+     "weeks": 2
+    },
+    "movieshunt": {
+     "last": 1794083721,
+     "weeks": 2
+    },
+    "moviesmod": {
+     "last": 1797873613,
+     "weeks": 2
+    },
+    "netmovie": {
+     "last": 1791575067,
+     "weeks": 1
+    },
+    "ottsource": {
+     "last": 1796752654,
+     "weeks": 4
+    },
+    "reelfren": {
+     "last": 1793746611,
+     "weeks": 2
+    },
+    "sdmovies": {
+     "last": 1795214719,
+     "weeks": 3
+    },
+    "streamhubone": {
+     "last": 1797900636,
+     "weeks": 14
+    },
+    "subdubanime": {
+     "last": 1797617490,
+     "weeks": 1
+    },
+    "tamilblaster": {
+     "last": 1796068950,
+     "weeks": 1
+    },
+    "tamiltoon": {
+     "last": 1794438936,
+     "weeks": 3
+    },
+    "the movie flix": {
+     "last": 1797193400,
+     "weeks": 9
+    },
+    "toonplay": {
+     "last": 1797458607,
+     "weeks": 2
+    },
+    "toonworldforall": {
+     "last": 1797813187,
+     "weeks": 2
+    },
+    "uhdmovies": {
+     "last": 1790710388,
+     "weeks": 1
+    },
+    "vegamovies": {
+     "last": 1792447226,
+     "weeks": 4
+    },
+    "watchdrama": {
+     "last": 1792447226,
+     "weeks": 2
+    },
+    "xanime": {
+     "last": 1794342018,
+     "weeks": 1
+    },
+    "zeefliz": {
+     "last": 1797873613,
+     "weeks": 4
+    },
+    "zeefliz4k": {
+     "last": 1796259357,
+     "weeks": 3
+    }
+   },
+   "source": {},
+   "stars": 11
+  },
+  "flummoxgamer/flummox-repo": {
+   "packages": {
+    "bingecloud": {
+     "last": 1790697415,
+     "weeks": 3
+    },
+    "otakutsu": {
+     "last": 1791165284,
+     "weeks": 2
+    }
+   },
+   "source": {
+    "bingecloud": {
+     "last": 1790695620,
+     "weeks": 3
+    },
+    "otakutsu": {
+     "last": 1791165092,
+     "weeks": 2
+    }
+   },
+   "stars": 6
+  },
+  "gian-fr/italianprovider": {
+   "stars": 16
+  },
+  "kim20598/cloudstream-extensions-test": {
+   "stars": 1
+  },
+  "kraptor123/cs-karma": {
+   "packages": {},
+   "source": {
+    "7ebtv": {
+     "last": 1775989967,
+     "weeks": 1
+    },
+    "__new": {
+     "last": 1783883068,
+     "weeks": 1
+    },
+    "__temel": {
+     "last": 1782951924,
+     "weeks": 3
+    },
+    "animeav": {
+     "last": 1791108569,
+     "weeks": 8
+    },
+    "animejara": {
+     "last": 1788795862,
+     "weeks": 1
+    },
+    "animeworld": {
+     "last": 1781095816,
+     "weeks": 1
+    },
+    "animeytx": {
+     "last": 1791214453,
+     "weeks": 7
+    },
+    "basketballreplays": {
+     "last": 1774126896,
+     "weeks": 2
+    },
+    "basketballvideo": {
+     "last": 1774126896,
+     "weeks": 2
+    },
+    "cinemacity": {
+     "last": 1778971515,
+     "weeks": 1
+    },
+    "crichd": {
+     "last": 1779383956,
+     "weeks": 4
+    },
+    "doramaslatinox": {
+     "last": 1785600946,
+     "weeks": 2
+    },
+    "dramaizle": {
+     "last": 1787943115,
+     "weeks": 6
+    },
+    "esheaq": {
+     "last": 1795985118,
+     "weeks": 17
+    },
+    "exampleprovider": {
+     "last": 1784844649,
+     "weeks": 1
+    },
+    "f1fullraces": {
+     "last": 1791801649,
+     "weeks": 5
+    },
+    "filmatek": {
+     "last": 1787939835,
+     "weeks": 1
+    },
+    "filmbol": {
+     "last": 1768419391,
+     "weeks": 1
+    },
+    "filmmiras\u0131m": {
+     "last": 1787939835,
+     "weeks": 2
+    },
+    "flixlatam": {
+     "last": 1780740320,
+     "weeks": 4
+    },
+    "footballia": {
+     "last": 1775679607,
+     "weeks": 1
+    },
+    "footreplays": {
+     "last": 1781270216,
+     "weeks": 1
+    },
+    "fstv": {
+     "last": 1768107755,
+     "weeks": 1
+    },
+    "full4kizle": {
+     "last": 1787943115,
+     "weeks": 13
+    },
+    "fullmatchshows": {
+     "last": 1780740320,
+     "weeks": 1
+    },
+    "fullraces": {
+     "last": 1791209634,
+     "weeks": 7
+    },
+    "gnulahd": {
+     "last": 1798123079,
+     "weeks": 9
+    },
+    "henaojara": {
+     "last": 1788795862,
+     "weeks": 2
+    },
+    "iwatchtheoffice": {
+     "last": 1774128438,
+     "weeks": 2
+    },
+    "jpfilms": {
+     "last": 1788921331,
+     "weeks": 6
+    },
+    "kisskh": {
+     "last": 1789278547,
+     "weeks": 2
+    },
+    "krmzy": {
+     "last": 1768938741,
+     "weeks": 1
+    },
+    "latanime": {
+     "last": 1788922061,
+     "weeks": 3
+    },
+    "layarkaca": {
+     "last": 1797868472,
+     "weeks": 11
+    },
+    "monochrome": {
+     "last": 1777897359,
+     "weeks": 2
+    },
+    "movix": {
+     "last": 1797525887,
+     "weeks": 15
+    },
+    "nbareplay": {
+     "last": 1776304720,
+     "weeks": 1
+    },
+    "nekokun": {
+     "last": 1788603138,
+     "weeks": 2
+    },
+    "ok": {
+     "last": 1789230985,
+     "weeks": 6
+    },
+    "onshort": {
+     "last": 1791214620,
+     "weeks": 3
+    },
+    "soccerfullmatch": {
+     "last": 1776222966,
+     "weeks": 2
+    },
+    "sokuja": {
+     "last": 1784125079,
+     "weeks": 1
+    },
+    "streamed": {
+     "last": 1789230187,
+     "weeks": 7
+    },
+    "supercartoons": {
+     "last": 1797525887,
+     "weeks": 2
+    },
+    "tokybook": {
+     "last": 1775989967,
+     "weeks": 2
+    },
+    "tvgarden": {
+     "last": 1783512109,
+     "weeks": 5
+    },
+    "watchwrestling": {
+     "last": 1797525887,
+     "weeks": 12
+    },
+    "wcoflix": {
+     "last": 1791328101,
+     "weeks": 7
+    },
+    "webcric": {
+     "last": 1780740320,
+     "weeks": 5
+    },
+    "yablom": {
+     "last": 1797525887,
+     "weeks": 4
+    },
+    "yoturkish": {
+     "last": 1776581562,
+     "weeks": 3
+    }
+   },
+   "stars": 56
+  },
+  "kshitij8473/raghav": {
+   "packages": {},
+   "source": {
+    "anichan": {
+     "last": 1789245222,
+     "weeks": 2
+    },
+    "anidap": {
+     "last": 1789927119,
+     "weeks": 1
+    },
+    "anihosts": {
+     "last": 1796110443,
+     "weeks": 1
+    },
+    "anikotoanime": {
+     "last": 1794912491,
+     "weeks": 2
+    },
+    "anilight": {
+     "last": 1794515593,
+     "weeks": 1
+    },
+    "animeinweb": {
+     "last": 1796683007,
+     "weeks": 2
+    },
+    "animekai": {
+     "last": 1790935969,
+     "weeks": 2
+    },
+    "animeshrinedownloader": {
+     "last": 1785685375,
+     "weeks": 1
+    },
+    "animestream": {
+     "last": 1797684682,
+     "weeks": 1
+    },
+    "animeth": {
+     "last": 1791580728,
+     "weeks": 1
+    },
+    "animeworldindia": {
+     "last": 1789510709,
+     "weeks": 2
+    },
+    "animo": {
+     "last": 1792104327,
+     "weeks": 2
+    },
+    "anipm": {
+     "last": 1794734127,
+     "weeks": 4
+    },
+    "anisuge": {
+     "last": 1794912491,
+     "weeks": 2
+    },
+    "aniwaves": {
+     "last": 1790442546,
+     "weeks": 2
+    },
+    "anv": {
+     "last": 1792133015,
+     "weeks": 2
+    },
+    "bintv": {
+     "last": 1786455713,
+     "weeks": 1
+    },
+    "cinestream": {
+     "last": 1785684490,
+     "weeks": 1
+    },
+    "cno": {
+     "last": 1798059067,
+     "weeks": 1
+    },
+    "damitvprovider": {
+     "last": 1794220395,
+     "weeks": 1
+    },
+    "elitestreams": {
+     "last": 1792920696,
+     "weeks": 2
+    },
+    "enma": {
+     "last": 1790935969,
+     "weeks": 3
+    },
+    "gotaku": {
+     "last": 1793821521,
+     "weeks": 4
+    },
+    "hdghartv": {
+     "last": 1788846245,
+     "weeks": 2
+    },
+    "hdhub4u": {
+     "last": 1796033836,
+     "weeks": 1
+    },
+    "hicine": {
+     "last": 1796994512,
+     "weeks": 3
+    },
+    "justplay": {
+     "last": 1798060778,
+     "weeks": 11
+    },
+    "kdesa": {
+     "last": 1798060778,
+     "weeks": 4
+    },
+    "kuroanime": {
+     "last": 1790413476,
+     "weeks": 3
+    },
+    "livetgtv": {
+     "last": 1794556728,
+     "weeks": 2
+    },
+    "livetgtv + m3u player": {
+     "last": 1794556728,
+     "weeks": 1
+    },
+    "livetvprovider": {
+     "last": 1795189800,
+     "weeks": 4
+    },
+    "miruro": {
+     "last": 1792437619,
+     "weeks": 2
+    },
+    "movy": {
+     "last": 1797888406,
+     "weeks": 2
+    },
+    "multimovies": {
+     "last": 1797962075,
+     "weeks": 8
+    },
+    "nepu": {
+     "last": 1792952621,
+     "weeks": 2
+    },
+    "netnaija": {
+     "last": 1791827880,
+     "weeks": 3
+    },
+    "netnaija (app)": {
+     "last": 1790644827,
+     "weeks": 1
+    },
+    "netnaija-box": {
+     "last": 1791126157,
+     "weeks": 2
+    },
+    "nineanime": {
+     "last": 1789063828,
+     "weeks": 1
+    },
+    "play4u": {
+     "last": 1797896040,
+     "weeks": 2
+    },
+    "playfyprovider": {
+     "last": 1785685780,
+     "weeks": 1
+    },
+    "raghavanime": {
+     "last": 1798137574,
+     "weeks": 15
+    },
+    "raghavanimekitsu": {
+     "last": 1798137574,
+     "weeks": 13
+    },
+    "rareanimesindia": {
+     "last": 1795088111,
+     "weeks": 4
+    },
+    "reanime": {
+     "last": 1798137574,
+     "weeks": 5
+    },
+    "replayzone": {
+     "last": 1792437619,
+     "weeks": 1
+    },
+    "senshi": {
+     "last": 1796034918,
+     "weeks": 4
+    },
+    "streameast": {
+     "last": 1790884305,
+     "weeks": 1
+    },
+    "streamedpk": {
+     "last": 1793783170,
+     "weeks": 3
+    },
+    "themoviesflix": {
+     "last": 1794422074,
+     "weeks": 4
+    },
+    "timstreams": {
+     "last": 1790884305,
+     "weeks": 4
+    },
+    "toonix": {
+     "last": 1792939177,
+     "weeks": 3
+    },
+    "torrentsv1": {
+     "last": 1791582066,
+     "weeks": 2
+    },
+    "twodhive": {
+     "last": 1789548662,
+     "weeks": 1
+    },
+    "vegamovies": {
+     "last": 1795534475,
+     "weeks": 3
+    },
+    "yupflix": {
+     "last": 1785500551,
+     "weeks": 1
+    }
+   },
+   "stars": 20
+  },
+  "maarrem/cs-kekik": {
+   "stars": 95
+  },
+  "nivincnc/cncverse-cloud-stream-extension": {
+   "packages": {},
+   "source": {
+    "animesuge": {
+     "last": 1783092361,
+     "weeks": 1
+    },
+    "bilibiliprovider": {
+     "last": 1778480581,
+     "weeks": 3
+    },
+    "cinetvprovider": {
+     "last": 1778933168,
+     "weeks": 4
+    },
+    "cnc verse": {
+     "last": 1781071129,
+     "weeks": 8
+    },
+    "cricifyprovider": {
+     "last": 1779017877,
+     "weeks": 6
+    },
+    "desiserialsprovider": {
+     "last": 1772880246,
+     "weeks": 1
+    },
+    "doflixprovider": {
+     "last": 1770739945,
+     "weeks": 2
+    },
+    "einthusanprovider": {
+     "last": 1778480581,
+     "weeks": 1
+    },
+    "hdoprovider": {
+     "last": 1779290128,
+     "weeks": 1
+    },
+    "hdrezkaprovider": {
+     "last": 1772375658,
+     "weeks": 1
+    },
+    "librivoxaudiobook": {
+     "last": 1782905762,
+     "weeks": 3
+    },
+    "livxowprovider": {
+     "last": 1783092361,
+     "weeks": 1
+    },
+    "m3uplaylistplayerprovider": {
+     "last": 1783092361,
+     "weeks": 1
+    },
+    "mlsbdprovider": {
+     "last": 1780793781,
+     "weeks": 3
+    },
+    "movieboxprovider": {
+     "last": 1779290128,
+     "weeks": 2
+    },
+    "movieboxproviderin": {
+     "last": 1779290128,
+     "weeks": 2
+    },
+    "movielinkbdprovider": {
+     "last": 1781188130,
+     "weeks": 1
+    },
+    "moviezwapprovider": {
+     "last": 1771165500,
+     "weeks": 1
+    },
+    "playztvprovider": {
+     "last": 1779628876,
+     "weeks": 1
+    },
+    "radioindiaprovider": {
+     "last": 1772375658,
+     "weeks": 1
+    },
+    "rtally": {
+     "last": 1775106239,
+     "weeks": 2
+    },
+    "sktechprovider": {
+     "last": 1779017877,
+     "weeks": 6
+    },
+    "sportzxprovider": {
+     "last": 1783092361,
+     "weeks": 1
+    },
+    "streamflixprovider": {
+     "last": 1779290128,
+     "weeks": 1
+    },
+    "sungoprovider": {
+     "last": 1778480581,
+     "weeks": 1
+    },
+    "tamildhoolprovider": {
+     "last": 1775572491,
+     "weeks": 1
+    },
+    "tamilultraprovider": {
+     "last": 1781248759,
+     "weeks": 3
+    },
+    "watch32": {
+     "last": 1779290128,
+     "weeks": 2
+    },
+    "xonprovider": {
+     "last": 1780655632,
+     "weeks": 3
+    }
+   },
+   "stars": 519
+  },
+  "nuyuls79/streamplay-movie": {
+   "packages": {},
+   "source": {
+    "animeindo": {
+     "last": 1778910597,
+     "weeks": 1
+    },
+    "bilibiliprovider": {
+     "last": 1771559733,
+     "weeks": 1
+    },
+    "cinemax21": {
+     "last": 1771735255,
+     "weeks": 1
+    },
+    "cnc verse": {
+     "last": 1771559733,
+     "weeks": 1
+    },
+    "drakor": {
+     "last": 1771735255,
+     "weeks": 1
+    },
+    "hdoprovider": {
+     "last": 1771559733,
+     "weeks": 1
+    },
+    "idlixprovider": {
+     "last": 1778909615,
+     "weeks": 1
+    },
+    "indoasia": {
+     "last": 1778907567,
+     "weeks": 1
+    },
+    "indotv": {
+     "last": 1771449442,
+     "weeks": 1
+    },
+    "sontolfilmprovider": {
+     "last": 1778910189,
+     "weeks": 1
+    },
+    "streamflixprovider": {
+     "last": 1771559733,
+     "weeks": 1
+    },
+    "yflix": {
+     "last": 1771559733,
+     "weeks": 1
+    }
+   },
+   "stars": 1
+  },
+  "phisher98/cloudstream-extensions-phisher": {
+   "packages": {
+    "allmovielandprovider": {
+     "last": 1784964809,
+     "weeks": 3
+    },
+    "allwish": {
+     "last": 1795004582,
+     "weeks": 3
+    },
+    "anichi": {
+     "last": 1795892176,
+     "weeks": 6
+    },
+    "anidb": {
+     "last": 1790663414,
+     "weeks": 4
+    },
+    "anikage": {
+     "last": 1788886538,
+     "weeks": 3
+    },
+    "anikoto": {
+     "last": 1797580044,
+     "weeks": 4
+    },
+    "anilight": {
+     "last": 1791474231,
+     "weeks": 2
+    },
+    "animedekhoprovider": {
+     "last": 1793258371,
+     "weeks": 3
+    },
+    "animedubhindi": {
+     "last": 1793423578,
+     "weeks": 1
+    },
+    "animekhor": {
+     "last": 1798082598,
+     "weeks": 2
+    },
+    "animenosub": {
+     "last": 1797761067,
+     "weeks": 2
+    },
+    "animepahe": {
+     "last": 1795239499,
+     "weeks": 9
+    },
+    "animesalt": {
+     "last": 1790909303,
+     "weeks": 4
+    },
+    "animesubs": {
+     "last": 1797580044,
+     "weeks": 1
+    },
+    "animexin": {
+     "last": 1788282643,
+     "weeks": 1
+    },
+    "anineko": {
+     "last": 1789115753,
+     "weeks": 1
+    },
+    "anipm": {
+     "last": 1797305342,
+     "weeks": 2
+    },
+    "anisnatch": {
+     "last": 1794223937,
+     "weeks": 2
+    },
+    "anivortex": {
+     "last": 1789013678,
+     "weeks": 2
+    },
+    "aniworld": {
+     "last": 1796154394,
+     "weeks": 2
+    },
+    "anizone": {
+     "last": 1790490552,
+     "weeks": 4
+    },
+    "bapphim": {
+     "last": 1797942547,
+     "weeks": 1
+    },
+    "blogdepelis": {
+     "last": 1797943340,
+     "weeks": 1
+    },
+    "chikianimation": {
+     "last": 1788868715,
+     "weeks": 1
+    },
+    "cinefreak": {
+     "last": 1796378709,
+     "weeks": 7
+    },
+    "cinemacity": {
+     "last": 1787241727,
+     "weeks": 5
+    },
+    "cloudflare": {
+     "last": 1783865835,
+     "weeks": 1
+    },
+    "cloudplay": {
+     "last": 1789112514,
+     "weeks": 2
+    },
+    "coflix": {
+     "last": 1794292150,
+     "weeks": 3
+    },
+    "comix": {
+     "last": 1796790977,
+     "weeks": 4
+    },
+    "desicinemas": {
+     "last": 1790520725,
+     "weeks": 1
+    },
+    "dorabash": {
+     "last": 1787031797,
+     "weeks": 3
+    },
+    "dudefilms": {
+     "last": 1792995860,
+     "weeks": 1
+    },
+    "fibwatch": {
+     "last": 1797517913,
+     "weeks": 4
+    },
+    "film4k": {
+     "last": 1796796292,
+     "weeks": 1
+    },
+    "fivemovierulz": {
+     "last": 1794225525,
+     "weeks": 1
+    },
+    "fourkhdhub": {
+     "last": 1790765522,
+     "weeks": 1
+    },
+    "gotaku": {
+     "last": 1795194554,
+     "weeks": 1
+    },
+    "hdhub4u": {
+     "last": 1791133917,
+     "weeks": 3
+    },
+    "hdmovie2": {
+     "last": 1796975667,
+     "weeks": 4
+    },
+    "hianime": {
+     "last": 1789473732,
+     "weeks": 1
+    },
+    "idlixprovider": {
+     "last": 1795541120,
+     "weeks": 2
+    },
+    "istreamflare": {
+     "last": 1795876043,
+     "weeks": 3
+    },
+    "jellyfin": {
+     "last": 1794378547,
+     "weeks": 1
+    },
+    "kartoons": {
+     "last": 1791950689,
+     "weeks": 2
+    },
+    "kayifamilytv": {
+     "last": 1786897301,
+     "weeks": 1
+    },
+    "kickassanime": {
+     "last": 1792145207,
+     "weeks": 3
+    },
+    "kimera": {
+     "last": 1796043995,
+     "weeks": 1
+    },
+    "kisskhprovider": {
+     "last": 1792583146,
+     "weeks": 2
+    },
+    "layarkacaprovider": {
+     "last": 1788962045,
+     "weeks": 1
+    },
+    "microtv": {
+     "last": 1790841807,
+     "weeks": 2
+    },
+    "motchill": {
+     "last": 1797849734,
+     "weeks": 1
+    },
+    "movieblast": {
+     "last": 1797837189,
+     "weeks": 1
+    },
+    "movieboxprovider": {
+     "last": 1797950440,
+     "weeks": 9
+    },
+    "movienestbd": {
+     "last": 1795464376,
+     "weeks": 1
+    },
+    "movierulzhd": {
+     "last": 1785142970,
+     "weeks": 1
+    },
+    "movies4u": {
+     "last": 1796870938,
+     "weeks": 4
+    },
+    "moviesmod": {
+     "last": 1795887711,
+     "weeks": 1
+    },
+    "mplayerprovider": {
+     "last": 1795239499,
+     "weeks": 3
+    },
+    "multimoviesprovider": {
+     "last": 1791179083,
+     "weeks": 2
+    },
+    "obejrzyjto": {
+     "last": 1789611118,
+     "weeks": 2
+    },
+    "ohli24": {
+     "last": 1786195417,
+     "weeks": 1
+    },
+    "onepace": {
+     "last": 1793258371,
+     "weeks": 2
+    },
+    "onetouchtv": {
+     "last": 1790841807,
+     "weeks": 2
+    },
+    "pencurimovie": {
+     "last": 1788189443,
+     "weeks": 1
+    },
+    "piratexplay": {
+     "last": 1786687226,
+     "weeks": 1
+    },
+    "pmsm": {
+     "last": 1790417345,
+     "weeks": 2
+    },
+    "reanime": {
+     "last": 1798015461,
+     "weeks": 4
+    },
+    "ringz": {
+     "last": 1786117138,
+     "weeks": 1
+    },
+    "rophim": {
+     "last": 1797849734,
+     "weeks": 1
+    },
+    "showbox": {
+     "last": 1790341615,
+     "weeks": 1
+    },
+    "streamboost": {
+     "last": 1797707126,
+     "weeks": 1
+    },
+    "streamplay": {
+     "last": 1798043283,
+     "weeks": 23
+    },
+    "superstream": {
+     "last": 1790341615,
+     "weeks": 1
+    },
+    "tamilblasters": {
+     "last": 1796734654,
+     "weeks": 3
+    },
+    "tamilmv": {
+     "last": 1796392786,
+     "weeks": 1
+    },
+    "tokusatsuultimate": {
+     "last": 1786897062,
+     "weeks": 1
+    },
+    "tokuzilla": {
+     "last": 1786897062,
+     "weeks": 1
+    },
+    "toonstream": {
+     "last": 1794225525,
+     "weeks": 3
+    },
+    "torrastream": {
+     "last": 1788950964,
+     "weeks": 2
+    },
+    "uhdmoviesprovider": {
+     "last": 1794378547,
+     "weeks": 4
+    },
+    "ultima": {
+     "last": 1796788183,
+     "weeks": 8
+    },
+    "vegamovies": {
+     "last": 1795887711,
+     "weeks": 1
+    },
+    "vistaar": {
+     "last": 1797161230,
+     "weeks": 1
+    },
+    "watchparty": {
+     "last": 1791693018,
+     "weeks": 1
+    },
+    "xdmovies": {
+     "last": 1794378547,
+     "weeks": 8
+    },
+    "xonprovider": {
+     "last": 1794738831,
+     "weeks": 1
+    },
+    "yts": {
+     "last": 1783603307,
+     "weeks": 1
+    },
+    "zdkserials": {
+     "last": 1791450867,
+     "weeks": 1
+    },
+    "zinkmovies": {
+     "last": 1789057908,
+     "weeks": 3
+    }
+   },
+   "source": {},
+   "stars": 584
+  },
+  "phisher98/cxxx": {
+   "packages": {},
+   "source": {
+    "aflamk1": {
+     "last": 1795695959,
+     "weeks": 1
+    },
+    "archivebate": {
+     "last": 1793237208,
+     "weeks": 2
+    },
+    "beeg": {
+     "last": 1793413590,
+     "weeks": 1
+    },
+    "blumovies": {
+     "last": 1793694746,
+     "weeks": 1
+    },
+    "chatrubate": {
+     "last": 1783217624,
+     "weeks": 1
+    },
+    "cine18": {
+     "last": 1795108582,
+     "weeks": 1
+    },
+    "cornhubprovider": {
+     "last": 1771836080,
+     "weeks": 1
+    },
+    "desihub": {
+     "last": 1793416801,
+     "weeks": 1
+    },
+    "desimaal": {
+     "last": 1793540993,
+     "weeks": 1
+    },
+    "eporner": {
+     "last": 1792822051,
+     "weeks": 1
+    },
+    "familypornhd": {
+     "last": 1793349168,
+     "weeks": 2
+    },
+    "freeuseporn": {
+     "last": 1793185586,
+     "weeks": 1
+    },
+    "fxprnhd": {
+     "last": 1797263162,
+     "weeks": 1
+    },
+    "hahomoe": {
+     "last": 1790930878,
+     "weeks": 1
+    },
+    "hanime": {
+     "last": 1795695959,
+     "weeks": 1
+    },
+    "incestflix": {
+     "last": 1795694634,
+     "weeks": 1
+    },
+    "javguru": {
+     "last": 1795695959,
+     "weeks": 1
+    },
+    "javhd": {
+     "last": 1782473233,
+     "weeks": 3
+    },
+    "missav": {
+     "last": 1795695959,
+     "weeks": 1
+    },
+    "mmsvibex": {
+     "last": 1793184988,
+     "weeks": 1
+    },
+    "onlyjerk": {
+     "last": 1775543399,
+     "weeks": 1
+    },
+    "opjav": {
+     "last": 1790931200,
+     "weeks": 1
+    },
+    "perverzija": {
+     "last": 1790931200,
+     "weeks": 1
+    },
+    "porneec": {
+     "last": 1793494097,
+     "weeks": 1
+    },
+    "pornhits": {
+     "last": 1771836080,
+     "weeks": 1
+    },
+    "pornobae": {
+     "last": 1795694634,
+     "weeks": 1
+    },
+    "spankbang": {
+     "last": 1795694634,
+     "weeks": 2
+    },
+    "superjav": {
+     "last": 1793200147,
+     "weeks": 1
+    },
+    "sxyprn": {
+     "last": 1795695959,
+     "weeks": 2
+    },
+    "taboodaddy": {
+     "last": 1793494097,
+     "weeks": 1
+    },
+    "tabooporn": {
+     "last": 1793494097,
+     "weeks": 1
+    },
+    "tollypro": {
+     "last": 1795855294,
+     "weeks": 1
+    },
+    "xfantazy": {
+     "last": 1793413590,
+     "weeks": 1
+    },
+    "xnxx": {
+     "last": 1790930878,
+     "weeks": 1
+    },
+    "xprimehub": {
+     "last": 1795867365,
+     "weeks": 3
+    },
+    "xvideos": {
+     "last": 1790930878,
+     "weeks": 1
+    },
+    "xxxtube": {
+     "last": 1793413590,
+     "weeks": 1
+    },
+    "ymaal": {
+     "last": 1790930878,
+     "weeks": 1
+    },
+    "youperv": {
+     "last": 1793494097,
+     "weeks": 1
+    }
+   },
+   "stars": 75
+  },
+  "recloudstream/extensions": {
+   "packages": {
+    "dailymotionprovider": {
+     "last": 1779491501,
+     "weeks": 1
+    },
+    "internetarchiveprovider": {
+     "last": 1779491501,
+     "weeks": 1
+    },
+    "invidiousprovider": {
+     "last": 1779491501,
+     "weeks": 1
+    },
+    "twitchprovider": {
+     "last": 1779491501,
+     "weeks": 1
+    },
+    "youtubeprovider": {
+     "last": 1779491501,
+     "weeks": 1
+    }
+   },
+   "source": {
+    "dailymotionprovider": {
+     "last": 1771460091,
+     "weeks": 1
+    },
+    "internetarchiveprovider": {
+     "last": 1771460091,
+     "weeks": 1
+    },
+    "invidiousprovider": {
+     "last": 1771460091,
+     "weeks": 1
+    },
+    "twitchprovider": {
+     "last": 1771460091,
+     "weeks": 1
+    },
+    "youtubeprovider": {
+     "last": 1779491373,
+     "weeks": 1
+    }
+   },
+   "stars": 164
+  },
+  "redblacker8/storm-ext": {
+   "packages": {},
+   "source": {
+    "allcalidadprovider": {
+     "last": 1785564765,
+     "weeks": 1
+    },
+    "angulismotvprovider": {
+     "last": 1794367280,
+     "weeks": 1
+    },
+    "animeav1provider": {
+     "last": 1783359399,
+     "weeks": 1
+    },
+    "animejlprovider": {
+     "last": 1781074344,
+     "weeks": 2
+    },
+    "animensionprovider": {
+     "last": 1770489091,
+     "weeks": 1
+    },
+    "areadocumentalprovider": {
+     "last": 1782801818,
+     "weeks": 1
+    },
+    "catalogogeneral": {
+     "last": 1795772870,
+     "weeks": 2
+    },
+    "catalogohbomax": {
+     "last": 1795772870,
+     "weeks": 2
+    },
+    "catalogoinfantil": {
+     "last": 1795772870,
+     "weeks": 3
+    },
+    "catalogonetflix": {
+     "last": 1795772870,
+     "weeks": 2
+    },
+    "cinecalidadprovider": {
+     "last": 1791939323,
+     "weeks": 2
+    },
+    "cinehdplusprovider": {
+     "last": 1785311971,
+     "weeks": 2
+    },
+    "cuevanaprovider": {
+     "last": 1795774482,
+     "weeks": 4
+    },
+    "deportvprovider": {
+     "last": 1794367280,
+     "weeks": 15
+    },
+    "disneyplusprovider": {
+     "last": 1793912790,
+     "weeks": 2
+    },
+    "documaniatvprovider": {
+     "last": 1782804554,
+     "weeks": 1
+    },
+    "entrepeliculasyseriesprovider": {
+     "last": 1794601279,
+     "weeks": 5
+    },
+    "hdfullprovider": {
+     "last": 1780989069,
+     "weeks": 1
+    },
+    "izzigoprovider": {
+     "last": 1796332368,
+     "weeks": 5
+    },
+    "jkanimeprovider": {
+     "last": 1795774314,
+     "weeks": 1
+    },
+    "lacartoonsprovider": {
+     "last": 1794035655,
+     "weeks": 1
+    },
+    "lamovieprovider": {
+     "last": 1782596032,
+     "weeks": 1
+    },
+    "latanimeprovider": {
+     "last": 1767633411,
+     "weeks": 1
+    },
+    "monoschinosprovider": {
+     "last": 1794037697,
+     "weeks": 2
+    },
+    "netflixcatalogolatam": {
+     "last": 1786688386,
+     "weeks": 3
+    },
+    "peliculasflixprovider": {
+     "last": 1794046491,
+     "weeks": 1
+    },
+    "pelispediaprovider": {
+     "last": 1767633411,
+     "weeks": 1
+    },
+    "pelisplus4kprovider": {
+     "last": 1789870993,
+     "weeks": 2
+    },
+    "pelisplushdprovider": {
+     "last": 1794601279,
+     "weeks": 4
+    },
+    "pelisplusorgprovider": {
+     "last": 1787018073,
+     "weeks": 1
+    },
+    "playdedeprovider": {
+     "last": 1780989069,
+     "weeks": 2
+    },
+    "ppvprovider": {
+     "last": 1795481282,
+     "weeks": 3
+    },
+    "primevideoprovider": {
+     "last": 1794639289,
+     "weeks": 1
+    },
+    "seriesflixprovider": {
+     "last": 1785311971,
+     "weeks": 1
+    },
+    "sololatinoprovider": {
+     "last": 1794601279,
+     "weeks": 6
+    },
+    "sportsbiteprovider": {
+     "last": 1794367280,
+     "weeks": 1
+    },
+    "streamedprovider": {
+     "last": 1794367280,
+     "weeks": 2
+    }
+   },
+   "stars": 30
+  },
+  "redowan99/redowan-cloudstream": {
+   "packages": {},
+   "source": {
+    "9kmovies": {
+     "last": 1796360716,
+     "weeks": 2
+    },
+    "banglaplex": {
+     "last": 1796353693,
+     "weeks": 2
+    },
+    "bdixbdiptv": {
+     "last": 1788520197,
+     "weeks": 2
+    },
+    "bdixcircleftp": {
+     "last": 1796318293,
+     "weeks": 2
+    },
+    "bdixcloudtv": {
+     "last": 1788380187,
+     "weeks": 1
+    },
+    "bdixdflix": {
+     "last": 1788382121,
+     "weeks": 1
+    },
+    "bdixdhakaflix": {
+     "last": 1788381295,
+     "weeks": 2
+    },
+    "bdixroarzone": {
+     "last": 1796320517,
+     "weeks": 1
+    },
+    "cinedoze": {
+     "last": 1796299053,
+     "weeks": 1
+    },
+    "emwbd": {
+     "last": 1796317497,
+     "weeks": 1
+    },
+    "mlsbd": {
+     "last": 1796297129,
+     "weeks": 1
+    },
+    "movipk": {
+     "last": 1796303562,
+     "weeks": 1
+    },
+    "themoviesflix": {
+     "last": 1796300143,
+     "weeks": 1
+    }
+   },
+   "stars": 64
+  },
+  "reflex755/reflexrepo": {
+   "packages": {
+    "divicast": {
+     "last": 1783370967,
+     "weeks": 1
+    },
+    "libraryofladev": {
+     "last": 1783370967,
+     "weeks": 1
+    }
+   },
+   "source": {
+    "divicast": {
+     "last": 1784339844,
+     "weeks": 1
+    },
+    "libraryofladev": {
+     "last": 1784339844,
+     "weeks": 1
+    },
+    "providertemplate": {
+     "last": 1784339844,
+     "weeks": 1
+    }
+   },
+   "stars": 11
+  },
+  "rockhero1234/cinephile": {
+   "packages": {
+    "bingedreview": {
+     "last": 1770740310,
+     "weeks": 1
+    },
+    "cinevood": {
+     "last": 1770740310,
+     "weeks": 1
+    },
+    "mp4moviez": {
+     "last": 1770740310,
+     "weeks": 1
+    },
+    "skymovieshd": {
+     "last": 1770740310,
+     "weeks": 1
+    },
+    "tamilblasters": {
+     "last": 1770740310,
+     "weeks": 1
+    }
+   },
+   "source": {
+    "bingedreview": {
+     "last": 1769842299,
+     "weeks": 2
+    },
+    "cinevood": {
+     "last": 1767030125,
+     "weeks": 1
+    },
+    "mp4moviez": {
+     "last": 1770739738,
+     "weeks": 2
+    },
+    "skymovieshd": {
+     "last": 1767030125,
+     "weeks": 1
+    },
+    "tamilblasters": {
+     "last": 1767030125,
+     "weeks": 1
+    }
+   },
+   "stars": 16
+  },
+  "rushi-chavan/rowdy-cs-extensions": {
+   "stars": 2
+  },
+  "saurabhkaperwan/csx": {
+   "packages": {
+    "bollyflix": {
+     "last": 1788849619,
+     "weeks": 1
+    },
+    "cinestream": {
+     "last": 1788849619,
+     "weeks": 1
+    },
+    "moviesdrive": {
+     "last": 1788849619,
+     "weeks": 1
+    },
+    "moviesmod": {
+     "last": 1788849619,
+     "weeks": 1
+    },
+    "vegamovies": {
+     "last": 1788849619,
+     "weeks": 1
+    }
+   },
+   "source": {
+    "bollyflix": {
+     "last": 1782971904,
+     "weeks": 9
+    },
+    "cinestream": {
+     "last": 1788849464,
+     "weeks": 35
+    },
+    "cinevezprovider": {
+     "last": 1766814261,
+     "weeks": 1
+    },
+    "extractors": {
+     "last": 1772866307,
+     "weeks": 8
+    },
+    "gdindex": {
+     "last": 1788153980,
+     "weeks": 2
+    },
+    "moviesdrive": {
+     "last": 1782971904,
+     "weeks": 10
+    },
+    "moviesmod": {
+     "last": 1785841804,
+     "weeks": 6
+    },
+    "netflixmirrorprovider": {
+     "last": 1777551034,
+     "weeks": 5
+    },
+    "onlinemovieshinditprovider": {
+     "last": 1788153980,
+     "weeks": 1
+    },
+    "vegamovies": {
+     "last": 1782490919,
+     "weeks": 8
+    },
+    "world4ufree": {
+     "last": 1766814261,
+     "weeks": 1
+    }
+   },
+   "stars": 152
+  },
+  "self-similarity/megarepo": {
+   "source": {
+    "megaprovider": {
+     "last": 1794152919,
+     "weeks": 1
+    }
+   },
+   "stars": 165
+  },
+  "sushan64/netmirror-extension": {
+   "packages": {
+    "netmirror": {
+     "last": 1794279483,
+     "weeks": 13
+    }
+   },
+   "source": {
+    "netmirror": {
+     "last": 1794075754,
+     "weeks": 11
+    }
+   },
+   "stars": 82
+  },
+  "thealyss/cloudstream-alyssrepo": {
+   "packages": {
+    "alysstestprovider": {
+     "last": 1786207777,
+     "weeks": 1
+    },
+    "animasuprovider": {
+     "last": 1788335263,
+     "weeks": 1
+    },
+    "filmapikprovider": {
+     "last": 1797834446,
+     "weeks": 4
+    },
+    "movieboxprovider": {
+     "last": 1797861151,
+     "weeks": 3
+    },
+    "samehadakuprovider": {
+     "last": 1797837983,
+     "weeks": 1
+    },
+    "ylnimeprovider": {
+     "last": 1788341894,
+     "weeks": 1
+    }
+   },
+   "source": {
+    "alysstestprovider": {
+     "last": 1786254600,
+     "weeks": 1
+    },
+    "animasuprovider": {
+     "last": 1788336170,
+     "weeks": 1
+    },
+    "filmapikprovider": {
+     "last": 1797834337,
+     "weeks": 4
+    },
+    "movieboxprovider": {
+     "last": 1797861050,
+     "weeks": 3
+    },
+    "samehadakuprovider": {
+     "last": 1797837870,
+     "weeks": 1
+    },
+    "ylnimeprovider": {
+     "last": 1788341729,
+     "weeks": 1
+    }
+   },
+   "stars": 1
+  }
+ },
+ "versions": {
+  "18+": {
+   "last": 1791434588,
+   "weeks": 1
+  },
+  "aia2tv 2": {
+   "last": 1795637648,
+   "weeks": 1
+  },
+  "allanimeprovider": {
+   "last": 1780365885,
+   "weeks": 1
+  },
+  "allmovielandprovider": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "allpornstream": {
+   "last": 1797078206,
+   "weeks": 1
+  },
+  "allwish": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "anichan": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "anichi": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "anichin": {
+   "last": 1791570158,
+   "weeks": 1
+  },
+  "anidap": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "anikage": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "anikoto": {
+   "last": 1795637089,
+   "weeks": 2
+  },
+  "anikotoanime": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "anilight": {
+   "last": 1791506836,
+   "weeks": 1
+  },
+  "animasu": {
+   "last": 1791570158,
+   "weeks": 1
+  },
+  "animeav": {
+   "last": 1791915185,
+   "weeks": 1
+  },
+  "animeav1": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "animecloud": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "animedekhoprovider": {
+   "last": 1791434588,
+   "weeks": 5
+  },
+  "animedubhindi": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "animeflvioprovider": {
+   "last": 1791071478,
+   "weeks": 1
+  },
+  "animeflvprovider": {
+   "last": 1791114260,
+   "weeks": 2
+  },
+  "animeindo": {
+   "last": 1791570158,
+   "weeks": 1
+  },
+  "animeinweb": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "animejlprovider": {
+   "last": 1791114260,
+   "weeks": 1
+  },
+  "animekhor": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "animenosub": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "animeonprovider": {
+   "last": 1797831258,
+   "weeks": 3
+  },
+  "animepahe": {
+   "last": 1791114260,
+   "weeks": 2
+  },
+  "animesalt": {
+   "last": 1791071478,
+   "weeks": 4
+  },
+  "animesuge": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "animeunity": {
+   "last": 1795637648,
+   "weeks": 2
+  },
+  "animevilla": {
+   "last": 1797078206,
+   "weeks": 1
+  },
+  "animeworldindia": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "animexin": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "animeytx": {
+   "last": 1797078206,
+   "weeks": 3
+  },
+  "anipm": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "anisuge": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "anitubeinuaprovider": {
+   "last": 1791135437,
+   "weeks": 1
+  },
+  "aniwaveprovider": {
+   "last": 1780358894,
+   "weeks": 1
+  },
+  "aniwaves": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "aniworld": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "ask4movie": {
+   "last": 1780370134,
+   "weeks": 1
+  },
+  "bamboouaprovider": {
+   "last": 1797078206,
+   "weeks": 1
+  },
+  "banglaplex": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "basketballreplays": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "bflixprovider": {
+   "last": 1791071478,
+   "weeks": 1
+  },
+  "bilibiliprovider": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "bingedreview": {
+   "last": 1780352668,
+   "weeks": 1
+  },
+  "bollyflix": {
+   "last": 1783049809,
+   "weeks": 2
+  },
+  "cablevisionhdprovider": {
+   "last": 1791114260,
+   "weeks": 2
+  },
+  "calciostreaming": {
+   "last": 1795637648,
+   "weeks": 1
+  },
+  "castletvprovider": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "catalogogeneral": {
+   "last": 1797078206,
+   "weeks": 1
+  },
+  "catalogohbomax": {
+   "last": 1797078206,
+   "weeks": 1
+  },
+  "catalogoinfantil": {
+   "last": 1797078206,
+   "weeks": 1
+  },
+  "catalogonetflix": {
+   "last": 1797078206,
+   "weeks": 1
+  },
+  "cinecalidadprovider": {
+   "last": 1792055999,
+   "weeks": 2
+  },
+  "cinefreak": {
+   "last": 1791347544,
+   "weeks": 4
+  },
+  "cinemacity": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "cinestream": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "cinetvprovider": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "cinevood": {
+   "last": 1791254205,
+   "weeks": 2
+  },
+  "cloudplay": {
+   "last": 1782531955,
+   "weeks": 2
+  },
+  "cnc verse": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "cnc verse mobile": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "coaninetprovider": {
+   "last": 1797078206,
+   "weeks": 1
+  },
+  "coflix": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "comamosramenprovider": {
+   "last": 1780432576,
+   "weeks": 1
+  },
+  "cricifyprovider": {
+   "last": 1795637089,
+   "weeks": 2
+  },
+  "crunchyroll": {
+   "last": 1780370134,
+   "weeks": 1
+  },
+  "cuevanaprovider": {
+   "last": 1791114260,
+   "weeks": 1
+  },
+  "damitvprovider": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "deportvprovider": {
+   "last": 1792083860,
+   "weeks": 1
+  },
+  "desicinemas": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "desiserialsprovider": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "donghuastream": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "donghub": {
+   "last": 1791578642,
+   "weeks": 1
+  },
+  "dorabash": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "doramasflixprovider": {
+   "last": 1791114260,
+   "weeks": 2
+  },
+  "doramaslatinox": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "doramasytprovider": {
+   "last": 1791114260,
+   "weeks": 2
+  },
+  "doramyworldprovider": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "dudefilms": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "einthusanprovider": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "eneyidaprovider": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "entrepeliculasyseriesprovider": {
+   "last": 1795637089,
+   "weeks": 3
+  },
+  "eporner": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "esheaq": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "estrenosdoramasprovider": {
+   "last": 1791071478,
+   "weeks": 1
+  },
+  "fibwatch": {
+   "last": 1791434588,
+   "weeks": 4
+  },
+  "filmfly": {
+   "last": 1791915185,
+   "weeks": 1
+  },
+  "fivemovierulz": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "flixlatam": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "fourkhdhub": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "fullraces": {
+   "last": 1791915185,
+   "weeks": 2
+  },
+  "fxprnhd": {
+   "last": 1797363059,
+   "weeks": 1
+  },
+  "gdindex": {
+   "last": 1780352668,
+   "weeks": 1
+  },
+  "gnulahd": {
+   "last": 1797078206,
+   "weeks": 3
+  },
+  "goldenaudiobook": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "goojara": {
+   "last": 1791071478,
+   "weeks": 1
+  },
+  "gotaku": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "hanime": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "hdhub4u": {
+   "last": 1791135437,
+   "weeks": 4
+  },
+  "hdoprovider": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "hdrezkaprovider": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "hindmoviez": {
+   "last": 1791071478,
+   "weeks": 4
+  },
+  "idlix": {
+   "last": 1791542232,
+   "weeks": 1
+  },
+  "idlixprovider": {
+   "last": 1791347544,
+   "weeks": 2
+  },
+  "incestflix": {
+   "last": 1797078206,
+   "weeks": 1
+  },
+  "iptvplayer": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "ixiporn": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "izzigoprovider": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "javguru": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "javhd": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "javpoint": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "javtiful": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "javx": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "jellyfin": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "jkanimeprovider": {
+   "last": 1791114260,
+   "weeks": 1
+  },
+  "jpfilms": {
+   "last": 1797078206,
+   "weeks": 1
+  },
+  "justplay": {
+   "last": 1791582431,
+   "weeks": 2
+  },
+  "kayifamilytv": {
+   "last": 1781756390,
+   "weeks": 2
+  },
+  "kdesa": {
+   "last": 1798091999,
+   "weeks": 3
+  },
+  "kickassanime": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "kinostrainprovider": {
+   "last": 1797078206,
+   "weeks": 1
+  },
+  "kinotronprovider": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "kisskhprovider": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "klontvprovider": {
+   "last": 1795637089,
+   "weeks": 2
+  },
+  "kmmovies": {
+   "last": 1797421499,
+   "weeks": 1
+  },
+  "krmzy": {
+   "last": 1791114260,
+   "weeks": 1
+  },
+  "kuramanime": {
+   "last": 1791570158,
+   "weeks": 1
+  },
+  "kuronime": {
+   "last": 1791570158,
+   "weeks": 1
+  },
+  "lacartoonsprovider": {
+   "last": 1795637089,
+   "weeks": 3
+  },
+  "latanime": {
+   "last": 1791114260,
+   "weeks": 3
+  },
+  "latanimeprovider": {
+   "last": 1791114260,
+   "weeks": 1
+  },
+  "layarkaca": {
+   "last": 1797078206,
+   "weeks": 3
+  },
+  "layarkacaprovider": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "librivoxaudiobook": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "livetvprovider": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "livxowprovider": {
+   "last": 1795637089,
+   "weeks": 2
+  },
+  "lk21": {
+   "last": 1791570158,
+   "weeks": 1
+  },
+  "m3uplaylistplayerprovider": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "masstamilanprovider": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "megakino": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "missav": {
+   "last": 1797078206,
+   "weeks": 1
+  },
+  "mlsbdprovider": {
+   "last": 1795637089,
+   "weeks": 2
+  },
+  "monoschinosprovider": {
+   "last": 1795637089,
+   "weeks": 3
+  },
+  "movieblast": {
+   "last": 1781756390,
+   "weeks": 2
+  },
+  "moviebox": {
+   "last": 1797078206,
+   "weeks": 3
+  },
+  "movieboxprovider": {
+   "last": 1798091999,
+   "weeks": 6
+  },
+  "movieboxproviderin": {
+   "last": 1798091999,
+   "weeks": 3
+  },
+  "movielinkbdprovider": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "movierulzhd": {
+   "last": 1781756390,
+   "weeks": 2
+  },
+  "movies4u": {
+   "last": 1791506836,
+   "weeks": 5
+  },
+  "moviesdrive": {
+   "last": 1783049809,
+   "weeks": 3
+  },
+  "moviesmod": {
+   "last": 1785897877,
+   "weeks": 3
+  },
+  "moviezwapprovider": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "movix": {
+   "last": 1797571041,
+   "weeks": 4
+  },
+  "mp4moviez": {
+   "last": 1791072597,
+   "weeks": 1
+  },
+  "mplayerprovider": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "multimovies": {
+   "last": 1798005452,
+   "weeks": 3
+  },
+  "multimoviesprovider": {
+   "last": 1791243833,
+   "weeks": 3
+  },
+  "mundodonghuaprovider": {
+   "last": 1791114260,
+   "weeks": 1
+  },
+  "nekokun": {
+   "last": 1791915185,
+   "weeks": 1
+  },
+  "netcinez": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "netmirror": {
+   "last": 1797078206,
+   "weeks": 3
+  },
+  "netnaija": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "netnaija-box": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "nginxprovider": {
+   "last": 1780432576,
+   "weeks": 1
+  },
+  "nimegami": {
+   "last": 1791542232,
+   "weeks": 1
+  },
+  "nineanime": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "ohli24": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "ok": {
+   "last": 1791915185,
+   "weeks": 1
+  },
+  "onepace": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "onetouchtv": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "onlinemovieshinditprovider": {
+   "last": 1780352668,
+   "weeks": 1
+  },
+  "onlineserietv": {
+   "last": 1795637648,
+   "weeks": 1
+  },
+  "onshort": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "oploverz": {
+   "last": 1791542232,
+   "weeks": 1
+  },
+  "otakutsu": {
+   "last": 1791173835,
+   "weeks": 1
+  },
+  "ottsource": {
+   "last": 1797078206,
+   "weeks": 1
+  },
+  "pahe": {
+   "last": 1791570158,
+   "weeks": 1
+  },
+  "peliculasflixprovider": {
+   "last": 1795637089,
+   "weeks": 2
+  },
+  "pelispediaprovider": {
+   "last": 1791114260,
+   "weeks": 2
+  },
+  "pelisplus4kprovider": {
+   "last": 1791114260,
+   "weeks": 1
+  },
+  "pelisplushd": {
+   "last": 1780352668,
+   "weeks": 1
+  },
+  "pelisplushdprovider": {
+   "last": 1795637089,
+   "weeks": 4
+  },
+  "pelisplussoprovider": {
+   "last": 1780432576,
+   "weeks": 1
+  },
+  "pencurimovie": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "pikashowprovider": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "pinoymoviepedia": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "piratexplay": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "playfyprovider": {
+   "last": 1795637089,
+   "weeks": 2
+  },
+  "playztvprovider": {
+   "last": 1798005452,
+   "weeks": 3
+  },
+  "pmsm": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "pornmz": {
+   "last": 1797078206,
+   "weeks": 1
+  },
+  "pornobae": {
+   "last": 1797078206,
+   "weeks": 1
+  },
+  "publicsportsiptv": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "quickiptv": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "radioindiaprovider": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "raghavanime": {
+   "last": 1798005452,
+   "weeks": 3
+  },
+  "raghavanimekitsu": {
+   "last": 1798005452,
+   "weeks": 3
+  },
+  "rareanimesindia": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "rarefilmm": {
+   "last": 1791125698,
+   "weeks": 1
+  },
+  "reanime": {
+   "last": 1797256780,
+   "weeks": 3
+  },
+  "ringz": {
+   "last": 1791071478,
+   "weeks": 4
+  },
+  "rtally": {
+   "last": 1795637089,
+   "weeks": 2
+  },
+  "senshi": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "seriesflixprovider": {
+   "last": 1791114260,
+   "weeks": 2
+  },
+  "seriesmetroprovider": {
+   "last": 1791114260,
+   "weeks": 1
+  },
+  "showbox": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "showflixprovider": {
+   "last": 1780352668,
+   "weeks": 1
+  },
+  "simpsonsuatvprovider": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "sktechprovider": {
+   "last": 1795637089,
+   "weeks": 2
+  },
+  "sokuja": {
+   "last": 1791542232,
+   "weeks": 1
+  },
+  "sololatinoprovider": {
+   "last": 1795637089,
+   "weeks": 3
+  },
+  "spankbang": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "sportzxprovider": {
+   "last": 1798005452,
+   "weeks": 3
+  },
+  "streamcenter": {
+   "last": 1795637648,
+   "weeks": 2
+  },
+  "streamed": {
+   "last": 1797078206,
+   "weeks": 1
+  },
+  "streamflixprovider": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "streamhubone": {
+   "last": 1791582431,
+   "weeks": 2
+  },
+  "streamingcommunity": {
+   "last": 1795637648,
+   "weeks": 1
+  },
+  "streamplay": {
+   "last": 1791506836,
+   "weeks": 3
+  },
+  "stremioaddon": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "stremioprovider": {
+   "last": 1791155067,
+   "weeks": 2
+  },
+  "stremiox": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "subscriptionmanager": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "supercartoons": {
+   "last": 1797571041,
+   "weeks": 1
+  },
+  "superembedprovider": {
+   "last": 1780352668,
+   "weeks": 1
+  },
+  "superjav": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "superstream": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "sxyprn": {
+   "last": 1797078206,
+   "weeks": 1
+  },
+  "syncplugin": {
+   "last": 1797078206,
+   "weeks": 1
+  },
+  "tamilblasters": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "tamildhoolprovider": {
+   "last": 1795637089,
+   "weeks": 2
+  },
+  "tamilian": {
+   "last": 1795637089,
+   "weeks": 3
+  },
+  "tamiltoon": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "tamilultraprovider": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "the movie flix": {
+   "last": 1797256780,
+   "weeks": 3
+  },
+  "themoviesflix": {
+   "last": 1795637089,
+   "weeks": 2
+  },
+  "tioanimeprovider": {
+   "last": 1791114260,
+   "weeks": 1
+  },
+  "tokusatsuultimate": {
+   "last": 1781756390,
+   "weeks": 1
+  },
+  "tokuzilla": {
+   "last": 1781756390,
+   "weeks": 1
+  },
+  "toonhub": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "toonstream": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "toontales": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "topcartoons": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "topstreamfilm": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "torrastream": {
+   "last": 1791071478,
+   "weeks": 2
+  },
+  "torrentsv1": {
+   "last": 1791582431,
+   "weeks": 2
+  },
+  "tvgarden": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "twodhive": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "uaflixprovider": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "uakinoprovider": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "uaserialsproprovider": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "ufdubprovider": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "uhdmoviesprovider": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "ultima": {
+   "last": 1791071478,
+   "weeks": 1
+  },
+  "vegamovies": {
+   "last": 1791114681,
+   "weeks": 4
+  },
+  "vidsrcprovider": {
+   "last": 1780365885,
+   "weeks": 1
+  },
+  "watch32": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "watchwrestling": {
+   "last": 1797571041,
+   "weeks": 2
+  },
+  "wcoflix": {
+   "last": 1791347544,
+   "weeks": 1
+  },
+  "whoreshub": {
+   "last": 1797078206,
+   "weeks": 1
+  },
+  "xanime": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "xonprovider": {
+   "last": 1795637089,
+   "weeks": 1
+  },
+  "xprimehub": {
+   "last": 1797078206,
+   "weeks": 2
+  },
+  "yablom": {
+   "last": 1797571041,
+   "weeks": 3
+  },
+  "yoturkish": {
+   "last": 1791915185,
+   "weeks": 1
+  },
+  "youtube": {
+   "last": 1791155067,
+   "weeks": 1
+  },
+  "yts": {
+   "last": 1791071478,
+   "weeks": 3
+  },
+  "zinkmovies": {
+   "last": 1791071478,
+   "weeks": 2
+  }
+ }
+}
