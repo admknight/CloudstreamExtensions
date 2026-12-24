@@ -16,6 +16,7 @@ from pathlib import Path
 from audit_package_integrity import DIGEST_RE, plugin_identity
 from plan_integrity_recovery import issue_key
 from guarded_candidate_issue_evidence import issue_candidate_resolution
+from issue_inventory import list_issues
 
 REPO = "admknight/CloudstreamExtensions"
 MANAGED = "<!-- megarepo-integrity:managed -->"
@@ -215,13 +216,7 @@ def resolve(audit, guarded_verdict, report, plugins, provenance, *,
         audit, guarded_verdict, report, plugins, provenance
     )
     allowed = set(eligible)
-    raw = runner([
-        "gh", "issue", "list", "--repo", REPO, "--state", "open",
-        "--limit", "1000", "--json", "number,title,body,state"
-    ])
-    issues = json.loads(raw)
-    if not isinstance(issues, list) or len(issues) >= 1000:
-        raise ValueError("Issue inventory is not a complete list")
+    issues = list_issues(runner, REPO, "open")
     actions = []
     skipped = []
     seen = set()

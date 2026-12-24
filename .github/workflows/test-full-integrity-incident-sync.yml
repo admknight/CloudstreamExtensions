@@ -5,6 +5,8 @@ on:
     paths:
       - 'tools/sync_candidate_integrity_issues.py'
       - 'tools/sync_integrity_issues.py'
+      - 'tools/issue_inventory.py'
+      - 'tests/test_issue_inventory.py'
       - 'tools/validate_integrity_review_origin.py'
       - 'tests/test_sync_candidate_integrity_issues.py'
       - '.github/workflows/sync-full-integrity-incidents.yml'
@@ -25,6 +27,7 @@ jobs:
       - name: Offline original issue and new candidate-sync regression tests
         run: |
           python3 -m unittest discover -s tests -p test_integrity_recovery.py -v
+          python3 -m unittest discover -s tests -p test_issue_inventory.py -v
           python3 -m unittest discover -s tests -p test_sync_candidate_integrity_issues.py -v
           python3 -m py_compile tools/sync_candidate_integrity_issues.py tools/sync_integrity_issues.py tools/validate_integrity_review_origin.py
       - name: Verify workflow definitions and read/write boundaries
