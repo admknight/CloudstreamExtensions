@@ -1,0 +1,54 @@
+{
+  "schema": "upgrade_waiting_v1",
+  "hours": 48,
+  "waiting": [
+    {
+      "plugin": "gnulahd",
+      "sourceId": "cs-karma",
+      "version": 14,
+      "fileHash": "sha256-8515e008608eddc3351cf9eac2b3bbc0823ed8fcfded5f7148fa3d9edff182e7",
+      "firstSeen": "2026-12-24T22:02:03Z",
+      "restarts": 0
+    },
+    {
+      "plugin": "gotaku",
+      "sourceId": "raghav",
+      "version": 15,
+      "fileHash": "sha256-ebb023225e6b34671b483c28b8b6eafa8669d54f8d578a230aaa23126d5d9d5d",
+      "firstSeen": "2026-12-24T22:02:03Z",
+      "restarts": 0
+    },
+    {
+      "plugin": "layarkaca",
+      "sourceId": "cs-karma",
+      "version": 18,
+      "fileHash": "sha256-e3ed64f6c533c8f47fe6c8252c322656f1f40b90b501cd19dd639403ff0abad2",
+      "firstSeen": "2026-12-24T22:02:03Z",
+      "restarts": 0
+    },
+    {
+      "plugin": "raghavanime",
+      "sourceId": "raghav",
+      "version": 105,
+      "fileHash": "sha256-2c86a418ea3c6ce8eb1de83e854c93be9a94ae755e008d607577f724c8111324",
+      "firstSeen": "2026-12-24T22:02:03Z",
+      "restarts": 0
+    },
+    {
+      "plugin": "raghavanimekitsu",
+      "sourceId": "raghav",
+      "version": 56,
+      "fileHash": "sha256-c1890524a1b9145ae473a2e5ca1e46a0c8791d8c4b9aa49424128e2a81bba77a",
+      "firstSeen": "2026-12-24T22:02:03Z",
+      "restarts": 0
+    },
+    {
+      "plugin": "reanime",
+      "sourceId": "raghav",
+      "version": 15,
+      "fileHash": "sha256-fccd7bd1b29dce8d8c9a325ea19bccf66af6d8e72fe51ebb4893d911f6b9aadc",
+      "firstSeen": "2026-12-24T22:02:03Z",
+      "restarts": 0
+    }
+  ]
+}

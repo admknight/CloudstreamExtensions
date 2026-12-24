@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24 05:59:54 UTC",
+  "generatedAt": "2026-12-24 22:03:00 UTC",
   "maintainer": "Adam Knight",
   "shortcode": "admknight",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
@@ -260,7 +260,7 @@
       "includedCount": 26,
       "packageFailed": 0,
       "duplicateSkipped": 3,
-      "integrityExceptions": 36,
+      "integrityExceptions": 37,
       "deferredUnverified": 3
     },
     {
@@ -316,7 +316,7 @@
       "includedCount": 36,
       "packageFailed": 0,
       "duplicateSkipped": 1,
-      "integrityExceptions": 47,
+      "integrityExceptions": 49,
       "deferredUnverified": 0
     },
     {
@@ -550,12 +550,12 @@
   },
   "integrityHealth": {
     "candidateChecked": 643,
-    "candidateAccepted": 123,
-    "immutableOldRetained": 409,
-    "pinnedPreviousRecovered": 409,
+    "candidateAccepted": 120,
+    "immutableOldRetained": 412,
+    "pinnedPreviousRecovered": 412,
     "unverifiedPreviousCarried": 11,
     "quarantinedNotInProposal": 0,
-    "changedOrFailedCandidates": 520,
+    "changedOrFailedCandidates": 523,
     "sizeOnlyLegacyCandidateAccepted": 0,
     "previewPolicy": "compatibility",
     "releaseEligibleWithWarnings": true
@@ -988,7 +988,7 @@
     {
       "plugin": "GoTaku",
       "selectedSource": "raghav repo",
-      "selectedVersion": 14,
+      "selectedVersion": 15,
       "skippedSource": "Phisher Repo",
       "skippedVersion": 4,
       "reason": "lower version"
@@ -1220,7 +1220,7 @@
     {
       "plugin": "LayarKaca",
       "selectedSource": "cs-karma",
-      "selectedVersion": 17,
+      "selectedVersion": 18,
       "skippedSource": "CloudX-V2",
       "skippedVersion": 1,
       "reason": "lower version"
@@ -1524,7 +1524,7 @@
     {
       "plugin": "ReAnime",
       "selectedSource": "raghav repo",
-      "selectedVersion": 12,
+      "selectedVersion": 15,
       "skippedSource": "Phisher Repo",
       "skippedVersion": 7,
       "reason": "lower version"
@@ -2334,7 +2334,7 @@
     {
       "plugin": "GoTaku",
       "selectedSource": "raghav repo",
-      "selectedVersion": 14,
+      "selectedVersion": 15,
       "skippedSource": "Phisher Repo",
       "skippedVersion": 4,
       "reason": "lower version"
@@ -2566,7 +2566,7 @@
     {
       "plugin": "LayarKaca",
       "selectedSource": "cs-karma",
-      "selectedVersion": 17,
+      "selectedVersion": 18,
       "skippedSource": "CloudX-V2",
       "skippedVersion": 1,
       "reason": "lower version"
@@ -2870,7 +2870,7 @@
     {
       "plugin": "ReAnime",
       "selectedSource": "raghav repo",
-      "selectedVersion": 12,
+      "selectedVersion": 15,
       "skippedSource": "Phisher Repo",
       "skippedVersion": 7,
       "reason": "lower version"
@@ -3255,57 +3255,14 @@
   "failedPlugins": [],
   "changes": {
     "added": 0,
-    "updated": 3,
-    "unchanged": 540,
+    "updated": 0,
+    "unchanged": 543,
     "removed": 0
   },
   "changeDetails": {
     "added": [],
     "recovered": [],
-    "updated": [
-      {
-        "plugin": "Kdesa",
-        "name": "Kdesa",
-        "version": 19,
-        "sourceId": "raghav",
-        "sourceName": "raghav repo",
-        "category": "Movies",
-        "fromVersion": 18,
-        "toVersion": 19,
-        "fromSourceId": "raghav",
-        "fromSource": "raghav repo",
-        "toSourceId": "raghav",
-        "toSource": "raghav repo"
-      },
-      {
-        "plugin": "MovieBoxProvider",
-        "name": "MovieBoxProvider",
-        "version": 57,
-        "sourceId": "cnc",
-        "sourceName": "CNC Repo (All Language)",
-        "category": "Indian",
-        "fromVersion": 56,
-        "toVersion": 57,
-        "fromSourceId": "cnc",
-        "fromSource": "CNC Repo (All Language)",
-        "toSourceId": "cnc",
-        "toSource": "CNC Repo (All Language)"
-      },
-      {
-        "plugin": "MovieBoxProviderIN",
-        "name": "MovieBoxProviderIN",
-        "version": 59,
-        "sourceId": "cnc",
-        "sourceName": "CNC Repo (All Language)",
-        "category": "Indian",
-        "fromVersion": 58,
-        "toVersion": 59,
-        "fromSourceId": "cnc",
-        "fromSource": "CNC Repo (All Language)",
-        "toSourceId": "cnc",
-        "toSource": "CNC Repo (All Language)"
-      }
-    ],
+    "updated": [],
     "removed": []
   },
   "sourceChanges": {
@@ -3655,8 +3612,8 @@
       "previousUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Alooytv.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 17951,
-      "observedActualSHA256": "sha256-25391a3382ff5c9e3b19612795ee15d825991b027ff175e3b45362409e4d8497",
+      "observedActualSize": 18509,
+      "observedActualSHA256": "sha256-a790b057a3dbf9672ff3ec2cbb504adbeb65600bb82eb9c46732af97653c5c20",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Alooytv.cs3",
@@ -4375,8 +4332,8 @@
       "previousUrl": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/31c79e490597bffe98c2fd2fd250be1ca67d62a8/AnimeUnity.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 151029,
-      "observedActualSHA256": "sha256-285f4d34eb72f0d7ea3fd3702c0209540abffd6f99e0ca33db64ea32f55166ab",
+      "observedActualSize": 151023,
+      "observedActualSHA256": "sha256-134a167055ebe2c51c1093900c1ded7e3e5eda6d15e579d4d4ec9caee639f638",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/31c79e490597bffe98c2fd2fd250be1ca67d62a8/AnimeUnity.cs3",
@@ -6679,8 +6636,8 @@
       "previousUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/Gnulahd.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 74408,
-      "observedActualSHA256": "sha256-4c57118add1d28744e25177de7b18e4ae5fd2f93be1ee74821d0fae709161d0c",
+      "observedActualSize": 80681,
+      "observedActualSHA256": "sha256-8515e008608eddc3351cf9eac2b3bbc0823ed8fcfded5f7148fa3d9edff182e7",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/Gnulahd.cs3",
@@ -6744,7 +6701,7 @@
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
       "observedActualSize": 72452,
-      "observedActualSHA256": "sha256-790da407529867811a456e561ae722b6603d776b6bad20c8ae5e6d744dbb6899",
+      "observedActualSHA256": "sha256-ebb023225e6b34671b483c28b8b6eafa8669d54f8d578a230aaa23126d5d9d5d",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/GoTaku.cs3",
@@ -7551,6 +7508,22 @@
       "fallbackThroughRecoveryLock": true
     },
     {
+      "plugin": "kdesa",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "raghav",
+      "previousSourceId": "raghav",
+      "candidateUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/c82d3008ccaa0b2278c34c4b37bfbcb983d24b6f/Kdesa.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 92222,
+      "observedActualSHA256": "sha256-2b5162026afd5cb467b4f4f9c92a930838146a62902c19a01de5c73bbdb34c14",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/c82d3008ccaa0b2278c34c4b37bfbcb983d24b6f/Kdesa.cs3",
+      "fallbackThroughRecoveryLock": true
+    },
+    {
       "plugin": "kickassanime",
       "disposition": "retained_immutable_previous",
       "candidateSourceId": "phisher",
@@ -7879,8 +7852,8 @@
       "previousUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/LayarKaca.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 69907,
-      "observedActualSHA256": "sha256-cf87d075af9e675fd98a3f66c654e16f143d551d698025414adbfdfe041e62d4",
+      "observedActualSize": 69906,
+      "observedActualSHA256": "sha256-e3ed64f6c533c8f47fe6c8252c322656f1f40b90b501cd19dd639403ff0abad2",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/LayarKaca.cs3",
@@ -8252,6 +8225,38 @@
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/Faisal0786/Desi/510c9a6d2553797c01821409d98d81167f9a63e2/MovieBox.cs3",
+      "fallbackThroughRecoveryLock": true
+    },
+    {
+      "plugin": "movieboxprovider",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "cnc",
+      "previousSourceId": "cnc",
+      "candidateUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProvider.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/MovieBoxProvider.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 94089,
+      "observedActualSHA256": "sha256-278fd9c744f70f0940a7f204cea7a366922c8682a04d8d9d759d7a288167cb35",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/MovieBoxProvider.cs3",
+      "fallbackThroughRecoveryLock": true
+    },
+    {
+      "plugin": "movieboxproviderin",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "cnc",
+      "previousSourceId": "cnc",
+      "candidateUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProviderIN.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/MovieBoxProviderIN.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 91776,
+      "observedActualSHA256": "sha256-3a2c5f787b485f035c551e1deb40f0b04e22221c121783cb145ef5f967089217",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/MovieBoxProviderIN.cs3",
       "fallbackThroughRecoveryLock": true
     },
     {
@@ -9479,8 +9484,8 @@
       "previousUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/522420cd5d724cb8839324ab8102079066050edf/RaghavAnime.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 661560,
-      "observedActualSHA256": "sha256-3190ebfb5a0a6d1da68af28ed1d333a57a249ed1e384926189c52f1ee0c4848a",
+      "observedActualSize": 677993,
+      "observedActualSHA256": "sha256-2c86a418ea3c6ce8eb1de83e854c93be9a94ae755e008d607577f724c8111324",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/522420cd5d724cb8839324ab8102079066050edf/RaghavAnime.cs3",
@@ -9495,8 +9500,8 @@
       "previousUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/522420cd5d724cb8839324ab8102079066050edf/RaghavAnimeKitsu.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 648468,
-      "observedActualSHA256": "sha256-5a2cfd258a845e8220b0700eb33a944c3f8792b5e365d38420f24407cf82c102",
+      "observedActualSize": 666031,
+      "observedActualSHA256": "sha256-c1890524a1b9145ae473a2e5ca1e46a0c8791d8c4b9aa49424128e2a81bba77a",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/522420cd5d724cb8839324ab8102079066050edf/RaghavAnimeKitsu.cs3",
@@ -9559,8 +9564,8 @@
       "previousUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/7189e621b2ecffbf2ec339791c817ddec7fa4d52/ReAnime.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 64863,
-      "observedActualSHA256": "sha256-2c38d059a21f7a3bfc0acd43419993e49ef905dfaf5dffcb8d90a30d257846ad",
+      "observedActualSize": 79344,
+      "observedActualSHA256": "sha256-fccd7bd1b29dce8d8c9a325ea19bccf66af6d8e72fe51ebb4893d911f6b9aadc",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/7189e621b2ecffbf2ec339791c817ddec7fa4d52/ReAnime.cs3",
@@ -10039,8 +10044,8 @@
       "previousUrl": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/31c79e490597bffe98c2fd2fd250be1ca67d62a8/StreamCenter.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 5954189,
-      "observedActualSHA256": "sha256-de0a52aab63e43446b96dc3c364711c2253136def629988c689dc7409a93b0d8",
+      "observedActualSize": 3605587,
+      "observedActualSHA256": "sha256-e1a6cb4c84305d6bbe88f1ea32bcdb1bfb29292fe291fc87c69bee0494a378ae",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/31c79e490597bffe98c2fd2fd250be1ca67d62a8/StreamCenter.cs3",
@@ -11804,60 +11809,14 @@
       "fallbackAssessment": "candidate removal requires explicit review"
     }
   ],
-  "originalSourceReportDigest": "f2cf1740238c0c0373397269de89f2436c8843414dba6f4208b25e6925c08249",
+  "originalSourceReportDigest": "e1a01125c57155a9f7f1b3ae5506ee296552d4ea87d429e41abe31fd7b86bd5b",
   "inputSnapshotDigests": {
-    "candidate": "a1b2e04ceb4b9ab70f561ee0cabd163db808bc43e75fd1dc652415c82e5ee7d2",
-    "previous": "db7b1b9c7ca12fee4c2140f78bd46a9c9420e1e2486f5d0078a8e30064b49abe",
-    "candidateProvenance": "25ffa6811e1f45490aa7368ec172adbd8c246f8f018699cce047df3c54e6a85f",
-    "previousProvenance": "b23321d6ed107d6b87ffa1dcaa4b776de5cc4af85fc804091618223b7ce52b4c"
+    "candidate": "87b0708bf45ce90605fd40a2370fd68f5779b20620c9436479f6a1468d0ea439",
+    "previous": "993519d55f2bf8edceaaf1e6c7775117e962d1ea87127cc949bf10f4a7f9c29f",
+    "candidateProvenance": "d03604bda50e741a9ab17cabebb08d08e351f6b0b96f8580048ebe0dabfd6ebc",
+    "previousProvenance": "39d12415c68211f05cb9cb05c3053c008c27c115d3c363c17b12f39912d68ea7"
   },
-  "trustedPolicyUpgrades": [
-    {
-      "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "kdesa",
-      "sourceId": "raghav",
-      "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
-      "originalUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/Kdesa.cs3",
-      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/c82d3008ccaa0b2278c34c4b37bfbcb983d24b6f/Kdesa.cs3",
-      "version": 19,
-      "fileSize": 92222,
-      "fileHash": "sha256-2b5162026afd5cb467b4f4f9c92a930838146a62902c19a01de5c73bbdb34c14",
-      "immutableCommit": "c82d3008ccaa0b2278c34c4b37bfbcb983d24b6f",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/c82d3008ccaa0b2278c34c4b37bfbcb983d24b6f/plugins.json",
-      "pinnedIndexVerified": true,
-      "separateBytesVerified": true
-    },
-    {
-      "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "movieboxprovider",
-      "sourceId": "cnc",
-      "sourceRepository": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-      "originalUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProvider.cs3",
-      "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/MovieBoxProvider.cs3",
-      "version": 57,
-      "fileSize": 94089,
-      "fileHash": "sha256-278fd9c744f70f0940a7f204cea7a366922c8682a04d8d9d759d7a288167cb35",
-      "immutableCommit": "9d1a6bccb5f04342a864e15da4378881e275f92a",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/plugins.json",
-      "pinnedIndexVerified": true,
-      "separateBytesVerified": true
-    },
-    {
-      "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "movieboxproviderin",
-      "sourceId": "cnc",
-      "sourceRepository": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-      "originalUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProviderIN.cs3",
-      "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/MovieBoxProviderIN.cs3",
-      "version": 59,
-      "fileSize": 91776,
-      "fileHash": "sha256-3a2c5f787b485f035c551e1deb40f0b04e22221c121783cb145ef5f967089217",
-      "immutableCommit": "9d1a6bccb5f04342a864e15da4378881e275f92a",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/plugins.json",
-      "pinnedIndexVerified": true,
-      "separateBytesVerified": true
-    }
-  ],
+  "trustedPolicyUpgrades": [],
   "releaseEligible": true,
   "publicationMethod": "guarded_per_plugin_compatibility",
   "candidateStatusDisclaimer": "A deferred mutable URL does NOT guarantee the old bytes remain available. Unverified metadata is held from the previous release only. Publication never approves a different binary on this basis."
