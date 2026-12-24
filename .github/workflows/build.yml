@@ -28,6 +28,7 @@ on:
       - 'reviewed_plugin_retirements.json'
       - 'tools/upgrade_waiting_period.py'
       - 'tools/plugin_rollbacks.py'
+      - 'tools/recommended_extensions.py'
       - 'plugin_rollbacks.json'
       - '.github/workflows/build.yml'
       - 'repo.json'
@@ -275,6 +276,17 @@ jobs:
           print("Safety gate passed.")
           PY
 
+      - name: Add recommended extensions to the README
+        # Advisory only: a failure leaves the lists out and never blocks a release.
+        continue-on-error: true
+        timeout-minutes: 6
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 source/tools/recommended_extensions.py \
+            --catalog-dir source/merged \
+            --activity builds/extension-activity.json | tee -a "$GITHUB_STEP_SUMMARY"
+
       - name: Prepare Builds Branch
         run: |
           cp source/merged/plugins.json builds/plugins.json
@@ -326,6 +338,7 @@ jobs:
           git config --local user.email "actions@github.com"
           git config --local user.name "GitHub Actions"
           git add plugins.json repo.json merge-report.json provenance.json RELEASE_NOTES.md release-diff.json STATUS.md README.md BUILD_HISTORY.md upgrade-waiting.json
+          if [ -f extension-activity.json ]; then git add extension-activity.json; fi
           if git diff --cached --quiet; then
             echo "No catalog changes to publish."
           else

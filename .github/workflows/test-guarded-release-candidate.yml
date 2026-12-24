@@ -19,6 +19,8 @@ on:
       - 'tools/plugin_rollbacks.py'
       - 'plugin_rollbacks.json'
       - 'tests/test_plugin_rollbacks.py'
+      - 'tools/recommended_extensions.py'
+      - 'tests/test_recommended_extensions.py'
       - '.github/workflows/undo-plugin-update.yml'
       - 'tools/verify_candidate_integrity.py'
       - 'tests/test_trusted_upstream_candidates.py'
@@ -53,6 +55,7 @@ jobs:
           python3 -m unittest discover -s tests -p 'test_trusted_upstream_candidates.py' -v
           python3 -m unittest discover -s tests -p 'test_upgrade_waiting_period.py' -v
           python3 -m unittest discover -s tests -p 'test_plugin_rollbacks.py' -v
+          python3 -m unittest discover -s tests -p 'test_recommended_extensions.py' -v
           python3 -m unittest discover -s tests -p 'test_verify_candidate_integrity.py' -v
           python3 -m unittest discover -s tests -p 'test_replay_release_transport.py' -v
           python3 -m unittest discover -s tests -p 'test_german_verified_source.py' -v
@@ -213,6 +216,16 @@ jobs:
               out.write(f"- Identical old-byte pinned URL fallbacks: **{evidence['immutableRecoveredCount']}**\n")
               out.write("- **Zero publication or repository changes were performed.**\n")
           PY
+      - name: Preview the recommended extensions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 source/tools/recommended_extensions.py \
+            --catalog-dir release-candidate \
+            --activity extension-activity.json
+          grep -q "Recommended extensions" release-candidate/README.md
+          awk '/Recommended extensions/{p=1} /Current dashboard/{p=0} p' release-candidate/README.md >> "$GITHUB_STEP_SUMMARY"
       - name: Preserve complete reviewed candidate
         if: always()
         uses: actions/upload-artifact@v4
