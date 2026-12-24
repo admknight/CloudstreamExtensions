@@ -41,6 +41,16 @@
       "sourceId": "storm-redblacker8",
       "repository": "https://github.com/redblacker8/storm-ext",
       "mode": "existing_upgrade_only"
+    },
+    {
+      "sourceId": "phisher",
+      "repository": "https://github.com/phisher98/cloudstream-extensions-phisher",
+      "mode": "existing_upgrade_only"
+    },
+    {
+      "sourceId": "rearabi",
+      "repository": "https://github.com/Abodabodd/re-3arabi",
+      "mode": "existing_upgrade_only"
     }
   ]
 }
