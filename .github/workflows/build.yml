@@ -26,6 +26,9 @@ on:
       - 'tools/merge_upstreams.py'
       - 'tools/apply_reviewed_retirements.py'
       - 'reviewed_plugin_retirements.json'
+      - 'tools/upgrade_waiting_period.py'
+      - 'tools/plugin_rollbacks.py'
+      - 'plugin_rollbacks.json'
       - '.github/workflows/build.yml'
       - 'repo.json'
 
@@ -67,6 +70,14 @@ jobs:
                             f"(reviewed {row['reviewedAt']}): {row['reason']}\n")
               out.write("\n")
           PY
+
+      - name: Restore last good versions of plugins the maintainer undid
+        run: |
+          set -euo pipefail
+          python3 source/tools/plugin_rollbacks.py apply \
+            --builds-dir builds \
+            --rollbacks source/plugin_rollbacks.json | tee rollback-summary.md
+          { echo "### Undone plugin updates"; echo; cat rollback-summary.md; echo; } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Build Candidate Catalog
         run: |
@@ -119,6 +130,7 @@ jobs:
             --previous-dir builds \
             --sources source/sources.json \
             --policy source/trusted_upstream_policy.json \
+            --rollbacks source/plugin_rollbacks.json \
             --output-dir source/upstream-candidate
           python3 - <<'PY'
           import json
@@ -129,6 +141,13 @@ jobs:
           assert len(staged)==len({a["plugin"] for a in staged})
           Path("source/active-approvals.json").write_text(json.dumps(original+staged,indent=2)+"\n")
           print("Staged, immutable publisher-policy upgrades:",len(staged))
+          held=json.loads(Path("source/upstream-candidate/trusted-update-report.json").read_text())["held"]
+          with open(__import__("os").environ["GITHUB_STEP_SUMMARY"],"a") as out:
+              out.write("### Trusted updates in the waiting period\n\n")
+              out.write(f"- Released in this run: **{len(staged)}**\n- Held: **{len(held)}**\n")
+              for row in held:
+                  out.write(f"  - {row['plugin']} v{row['version']} ({row['sourceId']}): {row['reason']}\n")
+              out.write("\n")
           PY
 
       - name: Verify individual candidates and freeze exact previous bytes
@@ -266,6 +285,7 @@ jobs:
           cp source/merged/release-diff.json builds/release-diff.json
           cp source/merged/STATUS.md builds/STATUS.md
           cp source/merged/README.md builds/README.md
+          cp source/upstream-candidate/upgrade-waiting.json builds/upgrade-waiting.json
 
           python3 - << 'PY'
           import json
@@ -305,7 +325,7 @@ jobs:
           cd builds
           git config --local user.email "actions@github.com"
           git config --local user.name "GitHub Actions"
-          git add plugins.json repo.json merge-report.json provenance.json RELEASE_NOTES.md release-diff.json STATUS.md README.md BUILD_HISTORY.md
+          git add plugins.json repo.json merge-report.json provenance.json RELEASE_NOTES.md release-diff.json STATUS.md README.md BUILD_HISTORY.md upgrade-waiting.json
           if git diff --cached --quiet; then
             echo "No catalog changes to publish."
           else

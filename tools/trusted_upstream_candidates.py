@@ -24,6 +24,8 @@ from index_immutable_recovery import (
     github_resolve_ref, parse_package_url, pinned_url,
 )
 from audit_package_integrity import fetch_json
+from plugin_rollbacks import blocked_versions, load_rollbacks
+from upgrade_waiting_period import STATE_FILE, WaitingPeriod, load_state, waiting_hours
 from verify_candidate_integrity import index_plugins, source_index
 
 COMMIT = re.compile(r"^[a-f0-9]{40}$", re.I)
@@ -89,8 +91,11 @@ def _verified(result, item):
 
 def promote(candidate, previous, candidate_provenance, previous_provenance,
             sources, policy, *, resolve=github_resolve_ref,
-            fetch_index=fetch_json, checker=verify_package, token=None):
-    """Return (candidate, provenance, policy attestations, summary); no input mutation."""
+            fetch_index=fetch_json, checker=verify_package, token=None, waiting=None):
+    """Return (candidate, provenance, policy attestations, summary); no input mutation.
+
+    Without a WaitingPeriod the caller must enforce the wait and rollbacks itself.
+    """
     rules = _source_rules(sources, policy)
     current, earlier = index_plugins(candidate), index_plugins(previous)
     current_src, previous_src = _source_map(candidate_provenance), _source_map(previous_provenance)
@@ -104,7 +109,7 @@ def promote(candidate, previous, candidate_provenance, previous_provenance,
         for i, row in enumerate(pinned_provenance)
     }
     cache = {}
-    approvals, skipped = [], []
+    approvals, skipped, held = [], [], []
     for key, item in current.items():
         source = current_src[key]
         source_id = str(source.get("sourceId") or "")
@@ -141,6 +146,12 @@ def promote(candidate, previous, candidate_provenance, previous_provenance,
                    != tuple(x.lower() for x in pair)):
             skipped.append({"plugin": key, "reason": "package URL is outside registered publisher builds branch"})
             continue
+        if waiting is not None:
+            reason = waiting.hold_reason(key, source_id, item)
+            if reason:
+                held.append({"plugin": key, "sourceId": source_id,
+                             "version": item["version"], "reason": reason})
+                continue
         try:
             if source_id not in cache:
                 revision = resolve(pair[0], pair[1], "builds", token)
@@ -185,6 +196,8 @@ def promote(candidate, previous, candidate_provenance, previous_provenance,
                 "pinnedIndexUrl": pinned_index_url,
                 "pinnedIndexVerified": True, "separateBytesVerified": True,
             })
+            if waiting is not None:
+                waiting.mark_released()
         except Exception as exc:
             skipped.append({"plugin": key, "reason": f"{type(exc).__name__}: {exc}"})
     if len(approvals) != len({p["plugin"] for p in approvals}):
@@ -195,6 +208,7 @@ def promote(candidate, previous, candidate_provenance, previous_provenance,
         "promotedCount": len(approvals),
         "promoted": [x["plugin"] for x in approvals],
         "skipped": skipped,
+        "held": held,
         "manualReviewStillRequiredForUnprovenChanges": True,
         "publisherBuildAuthenticityGuaranteed": False,
     }
@@ -204,6 +218,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("candidate-dir", "previous-dir", "sources", "policy", "output-dir"):
         parser.add_argument("--" + name, required=True, type=Path)
+    parser.add_argument("--rollbacks", required=True, type=Path)
     args = parser.parse_args()
     source, previous, destination = (
         args.candidate_dir.resolve(), args.previous_dir.resolve(), args.output_dir.resolve()
@@ -213,15 +228,19 @@ def main():
     ):
         parser.error("Staging output must be a new independent directory")
     read = lambda p: json.loads(p.read_text(encoding="utf-8"))
+    policy = read(args.policy)
+    waiting = WaitingPeriod(load_state(previous / STATE_FILE), waiting_hours(policy),
+                            blocked_versions(load_rollbacks(read(args.rollbacks))))
     catalog, provenance, approvals, report = promote(
         read(source / "plugins.json"), read(previous / "plugins.json"),
         read(source / "provenance.json"), read(previous / "provenance.json"),
-        read(args.sources), read(args.policy), token=os.environ.get("GH_TOKEN"),
+        read(args.sources), policy, token=os.environ.get("GH_TOKEN"), waiting=waiting,
     )
     shutil.copytree(source, destination)
     for name, value in (
         ("plugins.json", catalog), ("provenance.json", provenance),
-        ("policy-approvals.json", approvals), ("trusted-update-report.json", report)
+        ("policy-approvals.json", approvals), ("trusted-update-report.json", report),
+        (STATE_FILE, waiting.state()),
     ):
         (destination / name).write_text(
             json.dumps(value, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"

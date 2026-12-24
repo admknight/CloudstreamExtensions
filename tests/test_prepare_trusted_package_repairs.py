@@ -32,10 +32,11 @@ class TrustedRepairTests(unittest.TestCase):
         return {"status":"hash_verified" if h==p["fileHash"] and len(b)==p["fileSize"] else "mismatch",
                 "actualFileSize":len(b),"actualFileHash":h}
 
-    def run_case(self, policy=POLICY):
+    def run_case(self, policy=POLICY, waiting=None):
         return prepare([self.old], [self.origin], SOURCES, policy, checker=self.check,
                        resolve=lambda *a:SHA,
-                       fetch_index=lambda u:[self.candidate if u==INDEX else self.pinned], workers=1)
+                       fetch_index=lambda u:[self.candidate if u==INDEX else self.pinned], workers=1,
+                       waiting=waiting)
 
     def test_verified_new_release_repairs_failure_only(self):
         old = copy.deepcopy((self.old,self.origin))
@@ -48,6 +49,13 @@ class TrustedRepairTests(unittest.TestCase):
         self.assertEqual(len(proof["policyAttestations"]),1)
         self.assertGreaterEqual(self.calls.count(PIN),2)
         self.assertFalse(proof["normalGuardedReleaseAuthorized"])
+
+    def test_repair_cannot_skip_the_waiting_period(self):
+        from upgrade_waiting_period import WaitingPeriod
+        plugins, _, proof = self.run_case(waiting=WaitingPeriod({}, 48))
+        self.assertEqual(plugins, [self.old])
+        self.assertFalse(proof["repairEligible"])
+        self.assertIn("waiting until", proof["unresolved"][0]["reason"])
 
     def test_trusted_bundle_does_not_mislabel_changed_binary(self):
         from prepare_published_url_repairs import make_bundle

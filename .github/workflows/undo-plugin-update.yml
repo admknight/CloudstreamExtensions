@@ -1,0 +1,70 @@
+name: Undo Plugin Update
+
+on:
+  workflow_dispatch:
+    inputs:
+      plugins:
+        description: 'Plugin internal names, separated by commas'
+        required: true
+        type: string
+      reason:
+        description: 'Why the update is being undone'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: undo-plugin-update
+  cancel-in-progress: false
+
+jobs:
+  undo:
+    if: ${{ github.ref == 'refs/heads/master' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          path: source
+      - uses: actions/checkout@v5
+        with:
+          ref: builds
+          path: builds
+          fetch-depth: 100
+          persist-credentials: false
+      - name: Find and verify the last good version
+        env:
+          PLUGINS: ${{ inputs.plugins }}
+          REASON: ${{ inputs.reason }}
+        run: |
+          set -euo pipefail
+          python3 source/tools/plugin_rollbacks.py plan \
+            --builds-dir builds \
+            --rollbacks source/plugin_rollbacks.json \
+            --approvals source/trusted_binary_approvals.json \
+            --plugins "$PLUGINS" --reason "$REASON" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Record the undo on master
+        run: |
+          set -euo pipefail
+          cd source
+          git config user.email "actions@github.com"
+          git config user.name "GitHub Actions"
+          git add plugin_rollbacks.json
+          if git diff --cached --quiet; then
+            echo "Already recorded."
+            exit 0
+          fi
+          git commit -m "Undo plugin update"
+          for attempt in 1 2 3; do
+            git pull --rebase origin master
+            git push origin HEAD:master && exit 0
+            sleep $((attempt * 5))
+          done
+          exit 1
+      - name: Rebuild the catalog now
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build.yml --repo "$GITHUB_REPOSITORY" --ref master

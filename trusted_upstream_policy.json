@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "waitingHours": 48,
   "description": "Explicitly authorized standing publisher policy. Only existing identities, same source and strictly newer versions may auto-update after independent commit-pinned index and downloaded-byte verification. No publisher-safety or playback guarantees.",
   "rules": [
     {

@@ -10,6 +10,8 @@ on:
       - 'tools/prepare_trusted_package_repairs.py'
       - 'trusted_upstream_policy.json'
       - 'tools/trusted_upstream_candidates.py'
+      - 'tools/upgrade_waiting_period.py'
+      - 'tools/plugin_rollbacks.py'
       - 'tests/test_prepare_trusted_package_repairs.py'
   pull_request:
     paths:
@@ -17,6 +19,8 @@ on:
       - 'tools/prepare_trusted_package_repairs.py'
       - 'trusted_upstream_policy.json'
       - 'tools/trusted_upstream_candidates.py'
+      - 'tools/upgrade_waiting_period.py'
+      - 'tools/plugin_rollbacks.py'
       - 'tests/test_prepare_trusted_package_repairs.py'
   workflow_dispatch:
 
@@ -41,6 +45,7 @@ jobs:
           set -euo pipefail
           python3 -m unittest discover -s tests -p test_prepare_trusted_package_repairs.py -v
           python3 -m unittest discover -s tests -p test_trusted_upstream_candidates.py -v
+          python3 -m unittest discover -s tests -p test_upgrade_waiting_period.py -v
           python3 -m unittest discover -s tests -p test_prepare_published_url_repairs.py -v
           python3 -m unittest discover -s tests -p test_plan_published_repairs.py -v
           python3 -m unittest discover -s tests -p test_immutable_recovery_index.py -v
@@ -77,7 +82,8 @@ jobs:
           set -euo pipefail
           python3 source/tools/prepare_trusted_package_repairs.py \
             --previous-dir previous --sources source/sources.json \
-            --policy source/trusted_upstream_policy.json --output-dir staged
+            --policy source/trusted_upstream_policy.json \
+            --rollbacks source/plugin_rollbacks.json --output-dir staged
           python3 - <<'PY'
           import json, os
           from pathlib import Path
@@ -131,7 +137,8 @@ jobs:
           set -euo pipefail
           python3 source/tools/prepare_trusted_package_repairs.py \
             --previous-dir previous --sources source/sources.json \
-            --policy source/trusted_upstream_policy.json --output-dir final-repair
+            --policy source/trusted_upstream_policy.json \
+            --rollbacks source/plugin_rollbacks.json --output-dir final-repair
           python3 - <<'PY'
           import json
           from pathlib import Path
