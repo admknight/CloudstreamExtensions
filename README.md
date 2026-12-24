@@ -78,18 +78,18 @@ This shortcode and manifest load the **entire published catalog**, not a persona
 
 ## 📊 Current dashboard
 
-Last successful refresh: **2026-12-23 05:57:27 UTC**
+Last successful refresh: **2026-12-24 05:59:54 UTC**
 
 | Available | Package failures | Active sources | Failed sources | Added | Updated | Removed |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 543 | 0 | 37 | 0 | 0 | 6 | 0 |
+| 543 | 0 | 37 | 0 | 0 | 3 | 0 |
 
 ## Integrity status — separate from package reachability
 
-- **642 candidate packages** inspected for declared length and SHA-256 when present.
-- **126 candidates** accepted under the published trust rules.
+- **643 candidate packages** inspected for declared length and SHA-256 when present.
+- **123 candidates** accepted under the published trust rules.
 - **11 existing plugin entries** retained with old metadata because newer upstream candidates were rejected.
-- **406 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
+- **409 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
 - **0 unchanged legacy entries** have size-only checks without an authenticated SHA-256.
 
 Unverified deferred plugin URLs are still mutable upstream links. Keeping an old manifest entry does **not** freeze the bytes it serves, and does not approve a changed binary. Unresolved incidents remain open for upstream correction and independent release verification.
@@ -131,7 +131,7 @@ Plugins are grouped with a display-name prefix in CloudStream. The prefix change
 | [Desi Extensions](https://github.com/Faisal0786/Desi) | ✅ OK | 43 | 10 | 0 | 8 |
 | [FLUMMOX Repo](https://github.com/FlummoxGamer/FLUMMOX-Repo) | ✅ OK | 2 | 2 | 0 | 0 |
 | [Ayu CloudStream Games](https://github.com/errorcode26/Ayu-CloudStream-Games) | ✅ OK | 21 | 0 | 0 | 21 |
-| [raghav repo](https://github.com/KSHITIJ8473/raghav) | ✅ OK | 39 | 26 | 0 | 3 |
+| [raghav repo](https://github.com/KSHITIJ8473/raghav) | ✅ OK | 40 | 26 | 0 | 3 |
 | [DieGon Repository](https://github.com/DieGon7771/ItaliaInStreaming) | ✅ OK | 25 | 17 | 0 | 2 |
 | [Reflex Repo](https://github.com/Reflex755/ReflexRepo) | ✅ OK | 2 | 2 | 0 | 0 |
 | [cs-karma](https://github.com/Kraptor123/cs-Karma) | ✅ OK | 34 | 30 | 0 | 2 |
@@ -229,7 +229,7 @@ CloudStream display prefix: `[Movies]`
 | 57 | **Iwatchtheoffice** | 3 | en | Movie | cs-karma | Unchanged |
 | 58 | **JetFilmizle** | 41 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 59 | **JustPlay** | 12 | en | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
-| 60 | **Kdesa** | 18 | en | Movie, TvSeries, Anime | raghav repo | Updated (verified by candidate policy) |
+| 60 | **Kdesa** | 19 | en | Movie, TvSeries, Anime | raghav repo | Updated (verified by candidate policy) |
 | 61 | **KinostrainProvider** | 3 | uk | TvSeries, Cartoon, Movie, Anime | CakesTwix UK/UA | Unchanged |
 | 62 | **KinoTronProvider** | 20 | uk | Cartoon, TvSeries, Movie, Anime | CakesTwix UK/UA | Unchanged |
 | 63 | **KinoVezhaProvider** | 14 | uk | Cartoon, TvSeries, Movie | CakesTwix UK/UA | Unchanged |
@@ -244,7 +244,7 @@ CloudStream display prefix: `[Movies]`
 | 72 | **Moviesmod** | 33 |  | TvSeries, Movie, AsianDrama, Anime | CSX | Unchanged |
 | 73 | **MoviPK** | 4 | en | Movie, TvSeries | Redowan CloudStream | Unchanged |
 | 74 | **Movix** | 35 | fr | Movie, TvSeries, Anime | cs-karma | Unchanged |
-| 75 | **Multimovies** | 16 | en | Movie, TvSeries, Anime | raghav repo | Updated (verified by candidate policy) |
+| 75 | **Multimovies** | 16 | en | Movie, TvSeries, Anime | raghav repo | Unchanged |
 | 76 | **Netcinez** | 5 | pt-br | Movie, TvSeries | Phisher Repo | Unchanged |
 | 77 | **NetflixMirrorProvider** | 44 |  | Movie, TvSeries, AsianDrama, Anime | MegaRepo Verified Immutable Recovery | Unchanged |
 | 78 | **NetNaija** | 23 | en | Movie, TvSeries, Anime, AnimeMovie, OVA | raghav repo | Unchanged |
@@ -365,8 +365,8 @@ CloudStream display prefix: `[Anime]`
 | 50 | **NineAnime** | 11 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
 | 51 | **OnePace** | 23 | en | Anime | Phisher Repo | Unchanged |
 | 52 | **Otakutsu** | 4 | en | Anime, AnimeMovie | FLUMMOX Repo | Unchanged |
-| 53 | **RaghavAnime** | 101 | en | Anime, AnimeMovie, OVA | raghav repo | Updated (verified by candidate policy) |
-| 54 | **RaghavAnimeKitsu** | 52 | en | Anime, AnimeMovie, OVA | raghav repo | Updated (verified by candidate policy) |
+| 53 | **RaghavAnime** | 101 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
+| 54 | **RaghavAnimeKitsu** | 52 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
 | 55 | **ReAnime** | 12 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
 | 56 | **ReyDonghuaProvider** | 2 | mx | Anime | Storm-ext Fork by redblacker8 | Unchanged |
 | 57 | **Subsplease** | 4 | en | Anime | cs-karma | Unchanged |
@@ -430,8 +430,8 @@ CloudStream display prefix: `[Indian]`
 | 44 | **Microtv** | 3 | hi | Movie, TvSeries | Phisher Repo | Unchanged |
 | 45 | **MLSBDProvider** | 37 | bn | Movie, TvSeries, AnimeMovie, AsianDrama | CNC Repo (All Language) | Unchanged |
 | 46 | **MovieBox** | 14 | hi | Movie, TvSeries, Anime | Desi Extensions | Unchanged |
-| 47 | **MovieBoxProvider** | 56 | ta | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
-| 48 | **MovieBoxProviderIN** | 58 | ta | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
+| 47 | **MovieBoxProvider** | 57 | ta | Movie, TvSeries | CNC Repo (All Language) | Updated (verified by candidate policy) |
+| 48 | **MovieBoxProviderIN** | 59 | ta | Movie, TvSeries | CNC Repo (All Language) | Updated (verified by candidate policy) |
 | 49 | **MovieLinkBDProvider** | 29 | bn | Movie, TvSeries, AnimeMovie, AsianDrama | CNC Repo (All Language) | Unchanged |
 | 50 | **Movies4u** | 18 | hi | Movie, TvSeries | Phisher Repo | Unchanged |
 | 51 | **MoviesDrive** | 33 | hi | TvSeries, Movie, AsianDrama, Anime | CSX | Unchanged |
@@ -596,14 +596,14 @@ CloudStream display prefix: `[Live]`
 | 23 | **LivXowProvider** | 27 | ta | Live | CNC Repo (All Language) | Unchanged |
 | 24 | **NetNaija-box** | 8 | en | Movie, TvSeries, Live | raghav repo | Unchanged |
 | 25 | **PlayFyProvider** | 21 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 26 | **PlayZTVProvider** | 53 | ta | Live | CNC Repo (All Language) | Updated (verified by candidate policy) |
+| 26 | **PlayZTVProvider** | 53 | ta | Live | CNC Repo (All Language) | Unchanged |
 | 27 | **PublicSportsIPTV** | 5 | en | Live | Phisher Repo | Unchanged |
 | 28 | **QuickIPTV** | 8 | en | Live | Phisher Repo | Unchanged |
 | 29 | **RadioIndiaProvider** | 35 | ta | Live | CNC Repo (All Language) | Unchanged |
 | 30 | **RecTV** | 97 | tr | Movie, Live, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 31 | **ReplayZone** | 4 | en | Live | raghav repo | Deferred: previous metadata, unverified upstream bytes |
 | 32 | **SKTechProvider** | 65 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 33 | **SportzxProvider** | 36 | ta | Live | CNC Repo (All Language) | Updated (verified by candidate policy) |
+| 33 | **SportzxProvider** | 36 | ta | Live | CNC Repo (All Language) | Unchanged |
 | 34 | **StreamCenter** | 14 | it | TvSeries, Movie, AsianDrama, Anime, Torrent, Live, Others | doGior's Had Enough | Unchanged |
 | 35 | **Streamed** | 31 | en | Live | cs-karma | Unchanged |
 | 36 | **Syrialive** | 1 | ar | TvSeries, Live | Re-3arabi | Unchanged |
@@ -859,7 +859,7 @@ When the same plugin is published by more than one source, the highest version i
 | IPTVProvider | MegaRepo Verified Immutable Recovery v9 | Tearrs Vietnamese Extension v9 (lower source priority) |
 | JackieChan | MegaRepo Verified Immutable Recovery v4 | Ayu CloudStream Games v4 (lower source priority) |
 | JetFilmizle | MegaRepo Verified Immutable Recovery v41 | Turkish Providers Repository \| @KekikAkademi v41 (lower source priority) |
-| JustPlay | raghav repo v62 | MegaRepo Verified Immutable Recovery v12 (lower version) |
+| JustPlay | raghav repo v64 | MegaRepo Verified Immutable Recovery v12 (lower version) |
 | Kalite18 | MegaRepo Verified Immutable Recovery v2 | Turkish Providers Repository \| @KekikAkademi v2 (lower source priority) |
 | Kawanfilm | MegaRepo Verified Immutable Recovery v1 | CloudX-V2 v1 (lower source priority) |
 | KKPhimProvider | MegaRepo Verified Immutable Recovery v10 | Vietnamese CloudStream Index v10 (lower source priority) |
@@ -879,8 +879,8 @@ When the same plugin is published by more than one source, the highest version i
 | MonPlayerProvider | MegaRepo Verified Immutable Recovery v9 | Tearrs Vietnamese Extension v9 (lower source priority) |
 | MovieBox | Desi Extensions v14 | Nonton Indo v5 (lower version) |
 | MovieBox | Desi Extensions v14 | CloudX-V2 v1 (lower version) |
-| MovieBoxProvider | CNC Repo (All Language) v56 | Phisher Repo v51 (lower version) |
-| MovieBoxProvider | CNC Repo (All Language) v56 | TheAlyss Repo v11 (lower version) |
+| MovieBoxProvider | CNC Repo (All Language) v57 | Phisher Repo v51 (lower version) |
+| MovieBoxProvider | CNC Repo (All Language) v57 | TheAlyss Repo v11 (lower version) |
 | Movies4u | Phisher Repo v27 | Desi Extensions v1 (lower version) |
 | MoviesDrive | Phisher Repo v40 | CSX v33 (lower version) |
 | MoviesDrive | Phisher Repo v40 | Desi Extensions v19 (lower version) |
@@ -906,7 +906,7 @@ When the same plugin is published by more than one source, the highest version i
 | PrinceOfPersia | MegaRepo Verified Immutable Recovery v10 | Ayu CloudStream Games v10 (lower source priority) |
 | Pusatmovie | MegaRepo Verified Immutable Recovery v1 | CloudX-V2 v1 (lower source priority) |
 | RareFilmm | CloudStreamHub Recovery Builds v20 | Turkish Providers Repository \| @KekikAkademi v3 (lower version) |
-| ReAnime | raghav repo v12 | Phisher Repo v6 (lower version) |
+| ReAnime | raghav repo v12 | Phisher Repo v7 (lower version) |
 | RecTV | MegaRepo Verified Immutable Recovery v97 | Turkish Providers Repository \| @KekikAkademi v97 (lower source priority) |
 | Rowdy | MegaRepo Verified Immutable Recovery v21 | Rowdy Recovery Builds v21 (lower source priority) |
 | Sarangfilm | MegaRepo Verified Immutable Recovery v1 | CloudX-V2 v1 (lower source priority) |

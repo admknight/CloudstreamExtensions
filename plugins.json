@@ -5514,16 +5514,16 @@
     "fileHash": "sha256-271cf55372a3cb5ec1dc83ccc7718e45280b145e10cfe7c3bc6ec766d62201d4"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/522420cd5d724cb8839324ab8102079066050edf/Kdesa.cs3",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/c82d3008ccaa0b2278c34c4b37bfbcb983d24b6f/Kdesa.cs3",
     "status": 1,
-    "version": 18,
+    "version": 19,
     "name": "[Movies] Kdesa",
     "internalName": "Kdesa",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "KDesa - Movies, TV Shows & Anime Multi-source,Multi-audio in hindi,english etc",
-    "fileSize": 92161,
+    "fileSize": 92222,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -5533,7 +5533,7 @@
     ],
     "iconUrl": "https://kdesa.stream/android-chrome-192x192.png?v=6",
     "apiVersion": 1,
-    "fileHash": "sha256-587fa23ee4c8d92bba50767d7389c4725d1a36ca37d35d96a0eefa0f3a56da27"
+    "fileHash": "sha256-2b5162026afd5cb467b4f4f9c92a930838146a62902c19a01de5c73bbdb34c14"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Kickassanime.cs3",
@@ -6509,10 +6509,10 @@
   },
   {
     "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProvider/icon.png",
-    "fileHash": "sha256-9f43d159fa470ec85664827dfce4d0cacab4abd1b92027b3bb6d7f16b653e662",
+    "fileHash": "sha256-278fd9c744f70f0940a7f204cea7a366922c8682a04d8d9d759d7a288167cb35",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "fileSize": 96133,
+    "fileSize": 94089,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -6522,18 +6522,18 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 56,
+    "version": 57,
     "internalName": "MovieBoxProvider",
     "description": "Multi Language Movies and Series Provider",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/3f0db866e7a72999c4e50cc9305cb944b15ad631/MovieBoxProvider.cs3",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/MovieBoxProvider.cs3",
     "name": "[Indian] MovieBoxProvider"
   },
   {
     "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProviderIN/icon.png",
-    "fileHash": "sha256-33e5375e2ab72bbac7d8cad431157c829155a417aab79439bbd6d926d24aaf6d",
+    "fileHash": "sha256-3a2c5f787b485f035c551e1deb40f0b04e22221c121783cb145ef5f967089217",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "fileSize": 93561,
+    "fileSize": 91776,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -6543,10 +6543,10 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 58,
+    "version": 59,
     "internalName": "MovieBoxProviderIN",
     "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/3f0db866e7a72999c4e50cc9305cb944b15ad631/MovieBoxProviderIN.cs3",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/MovieBoxProviderIN.cs3",
     "name": "[Indian] MovieBoxProviderIN"
   },
   {

@@ -4526,7 +4526,7 @@
     "publishedName": "[Movies] Kdesa",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 18,
+    "selectedVersion": 19,
     "sourceId": "raghav",
     "sourceName": "raghav repo",
     "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
@@ -4535,7 +4535,7 @@
       "KSHITIJ8473"
     ],
     "originalRepositoryUrl": "https://github.com/KSHITIJ8473/raghav",
-    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/522420cd5d724cb8839324ab8102079066050edf/Kdesa.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/c82d3008ccaa0b2278c34c4b37bfbcb983d24b6f/Kdesa.cs3"
   },
   {
     "plugin": "Kickassanime",
@@ -5345,7 +5345,7 @@
     "publishedName": "[Indian] MovieBoxProvider",
     "category": "Indian",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 56,
+    "selectedVersion": 57,
     "sourceId": "cnc",
     "sourceName": "CNC Repo (All Language)",
     "sourceRepository": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
@@ -5354,7 +5354,7 @@
       "NivinCNC"
     ],
     "originalRepositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "packageUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/3f0db866e7a72999c4e50cc9305cb944b15ad631/MovieBoxProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/MovieBoxProvider.cs3"
   },
   {
     "plugin": "MovieBoxProviderIN",
@@ -5362,7 +5362,7 @@
     "publishedName": "[Indian] MovieBoxProviderIN",
     "category": "Indian",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 58,
+    "selectedVersion": 59,
     "sourceId": "cnc",
     "sourceName": "CNC Repo (All Language)",
     "sourceRepository": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
@@ -5371,7 +5371,7 @@
       "NivinCNC"
     ],
     "originalRepositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "packageUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/3f0db866e7a72999c4e50cc9305cb944b15ad631/MovieBoxProviderIN.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/MovieBoxProviderIN.cs3"
   },
   {
     "plugin": "MovieLinkBDProvider",
