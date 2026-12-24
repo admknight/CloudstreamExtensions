@@ -19,7 +19,9 @@ from index_immutable_recovery import github_resolve_ref
 from plan_per_plugin_selection import canonical_sha256
 from plan_published_repairs import safe_check, exact_verified
 from prepare_published_url_repairs import make_bundle, probe_sources
+from plugin_rollbacks import blocked_versions, load_rollbacks
 from trusted_upstream_candidates import promote, _source_rules, _source_map
+from upgrade_waiting_period import STATE_FILE, WaitingPeriod, load_state, waiting_hours
 from verified_immutable_fallback import same_package_url
 from verify_candidate_integrity import index_plugins, policy_approved
 
@@ -28,7 +30,8 @@ FIELDS = ("version", "fileSize", "fileHash", "url")
 
 
 def prepare(plugins, origins, sources, policy, *, checker=verify_package,
-            fetch_index=fetch_json, resolve=github_resolve_ref, token=None, workers=6):
+            fetch_index=fetch_json, resolve=github_resolve_ref, token=None, workers=6,
+            waiting=None):
     if type(workers) is not int or not 1 <= workers <= 8:
         raise ValueError("Invalid worker count")
     old, old_src = index_plugins(plugins), _source_map(origins)
@@ -91,6 +94,10 @@ def prepare(plugins, origins, sources, policy, *, checker=verify_package,
                 or not DIGEST_RE.fullmatch(new["fileHash"])
                 or not isinstance(new.get("url"), str)):
             skipped[k] = "candidate lacks valid package fingerprint"
+            continue
+        reason = waiting.hold_reason(k, source_id, new) if waiting is not None else None
+        if reason:
+            skipped[k] = reason
             continue
         for field in FIELDS:
             candidate[k][field] = new[field]
@@ -176,15 +183,20 @@ def prepare(plugins, origins, sources, policy, *, checker=verify_package,
 
 def main(argv=None):
     cli = argparse.ArgumentParser(description=__doc__)
-    for n in ("previous-dir", "sources", "policy", "output-dir"):
+    for n in ("previous-dir", "sources", "policy", "rollbacks", "output-dir"):
         cli.add_argument("--" + n, required=True, type=Path)
     args = cli.parse_args(argv)
     prev, dest = args.previous_dir.resolve(), args.output_dir.resolve()
     if dest.exists() or dest == prev or dest.is_relative_to(prev):
         cli.error("Output must be a new separate staging directory")
     read = lambda p: json.loads(p.read_text(encoding="utf-8"))
+    policy = read(args.policy)
+    # Read-only here: the daily guarded build records when versions were first seen.
+    waiting = WaitingPeriod(load_state(prev/STATE_FILE), waiting_hours(policy),
+                            blocked_versions(load_rollbacks(read(args.rollbacks))))
     plugins, origins, proof = prepare(read(prev/"plugins.json"), read(prev/"provenance.json"),
-                    read(args.sources), read(args.policy), token=os.getenv("GH_TOKEN"))
+                    read(args.sources), policy, token=os.getenv("GH_TOKEN"),
+                    waiting=waiting)
     dest.mkdir(parents=True)
     if proof["repairEligible"]:
         prior = read(prev/"merge-report.json")

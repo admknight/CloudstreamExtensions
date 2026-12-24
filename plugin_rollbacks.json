@@ -1,0 +1,5 @@
+{
+  "policy": "maintainer_rollback_v1",
+  "note": "Written by the Undo Plugin Update workflow. Each record restores the last good version before the guarded build and blocks the undone version. Remove a record to allow that version again.",
+  "rollbacks": []
+}
