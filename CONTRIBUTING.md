@@ -57,3 +57,9 @@ Changes should preserve the last-known-good publication model rather than weaken
 - Repository: https://github.com/admknight/CloudstreamExtensions
 - Latest release: https://github.com/admknight/CloudstreamExtensions/releases/latest
 - Promotion kit: ./PROMOTION.md
+
+## License
+
+The code in this repository (the custom providers, tools, workflows and docs) is licensed under the [GNU General Public License, version 3](LICENSE). By contributing, you agree that your contribution is released under the same license.
+
+This license does not cover the third-party plugins listed in the catalog. Each one belongs to its original author and keeps that author's own terms. Notices we have on file are in [docs/licenses](docs/licenses).
