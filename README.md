@@ -78,18 +78,18 @@ This shortcode and manifest load the **entire published catalog**, not a persona
 
 ## 📊 Current dashboard
 
-Last successful refresh: **2026-12-24 05:59:54 UTC**
+Last successful refresh: **2026-12-24 22:03:00 UTC**
 
 | Available | Package failures | Active sources | Failed sources | Added | Updated | Removed |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 543 | 0 | 37 | 0 | 0 | 3 | 0 |
+| 543 | 0 | 37 | 0 | 0 | 0 | 0 |
 
 ## Integrity status — separate from package reachability
 
 - **643 candidate packages** inspected for declared length and SHA-256 when present.
-- **123 candidates** accepted under the published trust rules.
+- **120 candidates** accepted under the published trust rules.
 - **11 existing plugin entries** retained with old metadata because newer upstream candidates were rejected.
-- **409 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
+- **412 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
 - **0 unchanged legacy entries** have size-only checks without an authenticated SHA-256.
 
 Unverified deferred plugin URLs are still mutable upstream links. Keeping an old manifest entry does **not** freeze the bytes it serves, and does not approve a changed binary. Unresolved incidents remain open for upstream correction and independent release verification.
@@ -229,7 +229,7 @@ CloudStream display prefix: `[Movies]`
 | 57 | **Iwatchtheoffice** | 3 | en | Movie | cs-karma | Unchanged |
 | 58 | **JetFilmizle** | 41 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 59 | **JustPlay** | 12 | en | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
-| 60 | **Kdesa** | 19 | en | Movie, TvSeries, Anime | raghav repo | Updated (verified by candidate policy) |
+| 60 | **Kdesa** | 19 | en | Movie, TvSeries, Anime | raghav repo | Unchanged |
 | 61 | **KinostrainProvider** | 3 | uk | TvSeries, Cartoon, Movie, Anime | CakesTwix UK/UA | Unchanged |
 | 62 | **KinoTronProvider** | 20 | uk | Cartoon, TvSeries, Movie, Anime | CakesTwix UK/UA | Unchanged |
 | 63 | **KinoVezhaProvider** | 14 | uk | Cartoon, TvSeries, Movie | CakesTwix UK/UA | Unchanged |
@@ -430,8 +430,8 @@ CloudStream display prefix: `[Indian]`
 | 44 | **Microtv** | 3 | hi | Movie, TvSeries | Phisher Repo | Unchanged |
 | 45 | **MLSBDProvider** | 37 | bn | Movie, TvSeries, AnimeMovie, AsianDrama | CNC Repo (All Language) | Unchanged |
 | 46 | **MovieBox** | 14 | hi | Movie, TvSeries, Anime | Desi Extensions | Unchanged |
-| 47 | **MovieBoxProvider** | 57 | ta | Movie, TvSeries | CNC Repo (All Language) | Updated (verified by candidate policy) |
-| 48 | **MovieBoxProviderIN** | 59 | ta | Movie, TvSeries | CNC Repo (All Language) | Updated (verified by candidate policy) |
+| 47 | **MovieBoxProvider** | 57 | ta | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
+| 48 | **MovieBoxProviderIN** | 59 | ta | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
 | 49 | **MovieLinkBDProvider** | 29 | bn | Movie, TvSeries, AnimeMovie, AsianDrama | CNC Repo (All Language) | Unchanged |
 | 50 | **Movies4u** | 18 | hi | Movie, TvSeries | Phisher Repo | Unchanged |
 | 51 | **MoviesDrive** | 33 | hi | TvSeries, Movie, AsianDrama, Anime | CSX | Unchanged |
@@ -839,7 +839,7 @@ When the same plugin is published by more than one source, the highest version i
 | FullPorner | MegaRepo Verified Immutable Recovery v2 | Turkish Providers Repository \| @KekikAkademi v2 (lower source priority) |
 | FullPorner | MegaRepo Verified Immutable Recovery v2 | CXXX v2 (lower source priority) |
 | Game2048 | MegaRepo Verified Immutable Recovery v1 | Ayu CloudStream Games v1 (lower source priority) |
-| GoTaku | raghav repo v14 | Phisher Repo v4 (lower version) |
+| GoTaku | raghav repo v15 | Phisher Repo v4 (lower version) |
 | GuardaSerieProvider | MegaRepo Verified Immutable Recovery v1 | Gian-Fr Italian Provider v1 (lower source priority) |
 | Hanime | CXXX v9 | Nonton Indo v4 (lower version) |
 | HdAbla | MegaRepo Verified Immutable Recovery v2 | Turkish Providers Repository \| @KekikAkademi v2 (lower source priority) |
@@ -868,7 +868,7 @@ When the same plugin is published by more than one source, the highest version i
 | Krmzy | cs-karma v2 | Re-3arabi v2 (lower source priority) |
 | KultFilmler | MegaRepo Verified Immutable Recovery v14 | Turkish Providers Repository \| @KekikAkademi v14 (lower source priority) |
 | Latanime | cs-karma v9 | Phisher Repo v6 (lower version) |
-| LayarKaca | cs-karma v17 | CloudX-V2 v1 (lower version) |
+| LayarKaca | cs-karma v18 | CloudX-V2 v1 (lower version) |
 | LayarWarna | MegaRepo Verified Immutable Recovery v1 | CloudX-V2 v1 (lower source priority) |
 | LittleMermaid | MegaRepo Verified Immutable Recovery v1 | Ayu CloudStream Games v1 (lower source priority) |
 | MedalOfHonor | MegaRepo Verified Immutable Recovery v1 | Ayu CloudStream Games v1 (lower source priority) |
@@ -906,7 +906,7 @@ When the same plugin is published by more than one source, the highest version i
 | PrinceOfPersia | MegaRepo Verified Immutable Recovery v10 | Ayu CloudStream Games v10 (lower source priority) |
 | Pusatmovie | MegaRepo Verified Immutable Recovery v1 | CloudX-V2 v1 (lower source priority) |
 | RareFilmm | CloudStreamHub Recovery Builds v20 | Turkish Providers Repository \| @KekikAkademi v3 (lower version) |
-| ReAnime | raghav repo v12 | Phisher Repo v7 (lower version) |
+| ReAnime | raghav repo v15 | Phisher Repo v7 (lower version) |
 | RecTV | MegaRepo Verified Immutable Recovery v97 | Turkish Providers Repository \| @KekikAkademi v97 (lower source priority) |
 | Rowdy | MegaRepo Verified Immutable Recovery v21 | Rowdy Recovery Builds v21 (lower source priority) |
 | Sarangfilm | MegaRepo Verified Immutable Recovery v1 | CloudX-V2 v1 (lower source priority) |
