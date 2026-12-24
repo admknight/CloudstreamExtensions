@@ -76,9 +76,160 @@ In CloudStream go to **Settings → Extensions → Add Repository** and enter:
 
 This shortcode and manifest load the **entire published catalog**, not a personal subset. For a selected-only repository, use the [Personal Repository Builder](https://adam-cloudstream-bundles.badass-insane.workers.dev/).
 
+## ⭐ Recommended extensions
+
+The top 5 in each group, chosen automatically and refreshed with each catalog update. The score rewards recent updates (40), regular updates over the past year (30) and the GitHub stars of the author's repository (30). At most two per author are listed while others qualify.
+
+**The score does not test playback.** A high score means an extension is well looked after, not that every video works today.
+
+### By section
+
+#### 🎬 Movies
+
+| # | Extension | Language | Author | Last update | Score |
+| ---: | --- | --- | --- | --- | ---: |
+| 1 | **StreamPlay** | English | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 23 Dec 2026 | 100 |
+| 2 | **UakinoProvider** | Ukrainian | [cakestwix](https://github.com/cakestwix/cloudstream-extensions-uk) | 10 Dec 2026 | 91 |
+| 3 | **UAFlixProvider** | Ukrainian | [cakestwix](https://github.com/cakestwix/cloudstream-extensions-uk) | 02 Dec 2026 | 89 |
+| 4 | **Movix** | French | [kraptor123](https://github.com/kraptor123/cs-karma) | 17 Dec 2026 | 87 |
+| 5 | **Gnulahd** | Spanish (Latin America) | [kraptor123](https://github.com/kraptor123/cs-karma) | 24 Dec 2026 | 82 |
+
+#### 🌸 Anime
+
+| # | Extension | Language | Author | Last update | Score |
+| ---: | --- | --- | --- | --- | ---: |
+| 1 | **AnimeONProvider** | Ukrainian | [cakestwix](https://github.com/cakestwix/cloudstream-extensions-uk) | 20 Dec 2026 | 94 |
+| 2 | **RaghavAnime** | English | [kshitij8473](https://github.com/kshitij8473/raghav) | 24 Dec 2026 | 85 |
+| 3 | **RaghavAnimeKitsu** | English | [kshitij8473](https://github.com/kshitij8473/raghav) | 24 Dec 2026 | 85 |
+| 4 | **AnimePahe** | English | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 21 Nov 2026 | 83 |
+| 5 | **Anichi** | English | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 28 Nov 2026 | 78 |
+
+#### 🏮 Asian
+
+| # | Extension | Language | Author | Last update | Score |
+| ---: | --- | --- | --- | --- | ---: |
+| 1 | **LayarKaca** | Indonesian | [kraptor123](https://github.com/kraptor123/cs-karma) | 21 Dec 2026 | 86 |
+| 2 | **Animekhor** | Chinese | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 24 Dec 2026 | 75 |
+| 3 | **Kuramanime** | Indonesian | [extremeboygg](https://github.com/extremeboygg/nonton-indo) | 20 Dec 2026 | 67 |
+| 4 | **IdlixProvider** | Indonesian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 24 Nov 2026 | 67 |
+| 5 | **Idlix** | Indonesian | [extremeboygg](https://github.com/extremeboygg/nonton-indo) | 21 Nov 2026 | 65 |
+
+#### 📡 Live
+
+| # | Extension | Language | Author | Last update | Score |
+| ---: | --- | --- | --- | --- | ---: |
+| 1 | **StreamCenter** | Italian | [dogior](https://github.com/dogior/dogiorshadenough) | 24 Dec 2026 | 92 |
+| 2 | **WatchWrestling** | English | [kraptor123](https://github.com/kraptor123/cs-karma) | 17 Dec 2026 | 87 |
+| 3 | **CalcioStreaming** | Italian | [diegon7771](https://github.com/diegon7771/italiainstreaming) | 11 Nov 2026 | 68 |
+| 4 | **Yacintv** | Arabic | [abodabodd](https://github.com/abodabodd/re-3arabi) | 04 Dec 2026 | 67 |
+| 5 | **PlayFyProvider** | Tamil | [nivincnc](https://github.com/nivincnc/cncverse-cloud-stream-extension) | 25 Nov 2026 | 67 |
+
+#### 🛠️ Tools
+
+| # | Extension | Language | Author | Last update | Score |
+| ---: | --- | --- | --- | --- | ---: |
+| 1 | **SyncPlugin** | Ukrainian | [cakestwix](https://github.com/cakestwix/cloudstream-extensions-uk) | 02 Dec 2026 | 72 |
+| 2 | **SubscriptionManager** | — | [nivincnc](https://github.com/nivincnc/cncverse-cloud-stream-extension) | 25 Nov 2026 | 64 |
+| 3 | **Jellyfin** | English | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 11 Nov 2026 | 61 |
+| 4 | **StremioAddon** | English | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 03 Oct 2026 | 56 |
+| 5 | **M3UPlaylistPlayerProvider** | English | [nivincnc](https://github.com/nivincnc/cncverse-cloud-stream-extension) | 03 Jul 2026 | 43 |
+
+### By language
+
+#### English
+
+| # | Extension | Section | Author | Last update | Score |
+| ---: | --- | --- | --- | --- | ---: |
+| 1 | **StreamPlay** | Movies | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 23 Dec 2026 | 100 |
+| 2 | **WatchWrestling** | Live | [kraptor123](https://github.com/kraptor123/cs-karma) | 17 Dec 2026 | 87 |
+| 3 | **RaghavAnime** | Anime | [kshitij8473](https://github.com/kshitij8473/raghav) | 24 Dec 2026 | 85 |
+| 4 | **RaghavAnimeKitsu** | Anime | [kshitij8473](https://github.com/kshitij8473/raghav) | 24 Dec 2026 | 85 |
+| 5 | **AnimePahe** | Anime | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 21 Nov 2026 | 83 |
+
+#### Hindi
+
+| # | Extension | Section | Author | Last update | Score |
+| ---: | --- | --- | --- | --- | ---: |
+| 1 | **StreamHubOne** | Indian | [faisal0786](https://github.com/faisal0786/desi) | 22 Dec 2026 | 81 |
+| 2 | **Netmirror** | Indian | [sushan64](https://github.com/sushan64/netmirror-extension) | 10 Nov 2026 | 80 |
+| 3 | **Hdmovie2** | Indian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 11 Dec 2026 | 76 |
+| 4 | **Movies4u** | Indian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 10 Dec 2026 | 76 |
+| 5 | **The Movie Flix** | Indian | [faisal0786](https://github.com/faisal0786/desi) | 13 Dec 2026 | 71 |
+
+#### Indonesian
+
+| # | Extension | Section | Author | Last update | Score |
+| ---: | --- | --- | --- | --- | ---: |
+| 1 | **LayarKaca** | Asian | [kraptor123](https://github.com/kraptor123/cs-karma) | 21 Dec 2026 | 86 |
+| 2 | **Kuramanime** | Asian | [extremeboygg](https://github.com/extremeboygg/nonton-indo) | 20 Dec 2026 | 67 |
+| 3 | **IdlixProvider** | Asian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 24 Nov 2026 | 67 |
+| 4 | **Idlix** | Asian | [extremeboygg](https://github.com/extremeboygg/nonton-indo) | 21 Nov 2026 | 65 |
+| 5 | **Pmsm** | Asian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 26 Sep 2026 | 55 |
+
+#### Arabic
+
+| # | Extension | Section | Author | Last update | Score |
+| ---: | --- | --- | --- | --- | ---: |
+| 1 | **Esheaq** | Arabic | [kraptor123](https://github.com/kraptor123/cs-karma) | 29 Nov 2026 | 82 |
+| 2 | **Alooytv** | Arabic | [abodabodd](https://github.com/abodabodd/re-3arabi) | 24 Dec 2026 | 73 |
+| 3 | **Tuktukcima** | Arabic | [abodabodd](https://github.com/abodabodd/re-3arabi) | 20 Dec 2026 | 70 |
+| 4 | **Faselhd** | Arabic | [abodabodd](https://github.com/abodabodd/re-3arabi) | 02 Dec 2026 | 69 |
+| 5 | **AnimeRift** | Arabic | [abodabodd](https://github.com/abodabodd/re-3arabi) | 04 Dec 2026 | 67 |
+
+#### Spanish (Latin America)
+
+| # | Extension | Section | Author | Last update | Score |
+| ---: | --- | --- | --- | --- | ---: |
+| 1 | **Gnulahd** | Movies | [kraptor123](https://github.com/kraptor123/cs-karma) | 24 Dec 2026 | 82 |
+| 2 | **AnimeAV** | Anime | [kraptor123](https://github.com/kraptor123/cs-karma) | 04 Oct 2026 | 61 |
+| 3 | **SoloLatinoProvider** | Movies | [redblacker8](https://github.com/redblacker8/storm-ext) | 13 Nov 2026 | 61 |
+| 4 | **CuevanaProvider** | Movies | [redblacker8](https://github.com/redblacker8/storm-ext) | 27 Nov 2026 | 59 |
+| 5 | **Animeav1** | Anime | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 03 Oct 2026 | 59 |
+
+#### Tamil
+
+| # | Extension | Section | Author | Last update | Score |
+| ---: | --- | --- | --- | --- | ---: |
+| 1 | **Tamilblasters** | Indian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 08 Dec 2026 | 73 |
+| 2 | **CNC Verse Mobile** | Indian | [nivincnc](https://github.com/nivincnc/cncverse-cloud-stream-extension) | 12 Dec 2026 | 71 |
+| 3 | **Tamilian** | Indian | [nivincnc](https://github.com/nivincnc/cncverse-cloud-stream-extension) | 25 Nov 2026 | 70 |
+| 4 | **PlayFyProvider** | Live | [nivincnc](https://github.com/nivincnc/cncverse-cloud-stream-extension) | 25 Nov 2026 | 67 |
+| 5 | **MassTamilanProvider** | Indian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 03 Oct 2026 | 59 |
+
+#### Ukrainian
+
+| # | Extension | Section | Author | Last update | Score |
+| ---: | --- | --- | --- | --- | ---: |
+| 1 | **AnimeONProvider** | Anime | [cakestwix](https://github.com/cakestwix/cloudstream-extensions-uk) | 20 Dec 2026 | 94 |
+| 2 | **UakinoProvider** | Movies | [cakestwix](https://github.com/cakestwix/cloudstream-extensions-uk) | 10 Dec 2026 | 91 |
+| 3 | **UAFlixProvider** | Movies | [cakestwix](https://github.com/cakestwix/cloudstream-extensions-uk) | 02 Dec 2026 | 89 |
+| 4 | **UASerialsProProvider** | Movies | [cakestwix](https://github.com/cakestwix/cloudstream-extensions-uk) | 10 Dec 2026 | 89 |
+| 5 | **BambooUAProvider** | Anime | [cakestwix](https://github.com/cakestwix/cloudstream-extensions-uk) | 02 Dec 2026 | 69 |
+
+#### Italian
+
+| # | Extension | Section | Author | Last update | Score |
+| ---: | --- | --- | --- | --- | ---: |
+| 1 | **StreamCenter** | Live | [dogior](https://github.com/dogior/dogiorshadenough) | 24 Dec 2026 | 92 |
+| 2 | **StreamingCommunity** | Movies | [diegon7771](https://github.com/diegon7771/italiainstreaming) | 11 Nov 2026 | 76 |
+| 3 | **AnimeUnity** | Anime | [dogior](https://github.com/dogior/dogiorshadenough) | 17 Nov 2026 | 69 |
+| 4 | **CalcioStreaming** | Live | [diegon7771](https://github.com/diegon7771/italiainstreaming) | 11 Nov 2026 | 68 |
+| 5 | **OnlineSerieTV** | Movies | [diegon7771](https://github.com/diegon7771/italiainstreaming) | 22 Oct 2026 | 52 |
+
+#### Bengali
+
+| # | Extension | Section | Author | Last update | Score |
+| ---: | --- | --- | --- | --- | ---: |
+| 1 | **Cinefreak** | Indian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 04 Dec 2026 | 82 |
+| 2 | **Fibwatch** | Indian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 17 Dec 2026 | 78 |
+| 3 | **BdixCircleftp** | Indian | [redowan99](https://github.com/redowan99/redowan-cloudstream) | 03 Dec 2026 | 59 |
+| 4 | **MLSBDProvider** | Indian | [nivincnc](https://github.com/nivincnc/cncverse-cloud-stream-extension) | 07 Jun 2026 | 46 |
+| 5 | **BdixBdipTV** | Live | [redowan99](https://github.com/redowan99/redowan-cloudstream) | 04 Sep 2026 | 42 |
+
+
 ## 📊 Current dashboard
 
-Last successful refresh: **2026-12-24 22:15:04 UTC**
+Last successful refresh: **2026-12-24 22:41:15 UTC**
 
 | Available | Package failures | Active sources | Failed sources | Added | Updated | Removed |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
