@@ -10,6 +10,7 @@ import json
 import subprocess
 from pathlib import Path
 
+from issue_inventory import index_managed, list_issues
 from plan_integrity_recovery import issue_key
 
 REPO = "admknight/CloudstreamExtensions"
@@ -116,17 +117,7 @@ def sync(review, verification, run_id, runner=run):
     if type(run_id) is not int or run_id <= 0:
         raise ValueError("Invalid workflow run id")
     findings = validate(review, verification)
-    issues = json.loads(runner([
-        "gh", "issue", "list", "--repo", REPO, "--state", "all",
-        "--limit", "500", "--json", "number,title,body,state"
-    ]))
-    if not isinstance(issues, list):
-        raise ValueError("GitHub issue list must be a JSON array")
-    known = {
-        str(row.get("title") or ""): row
-        for row in issues if isinstance(row, dict) and
-        MANAGED in str(row.get("body") or "")
-    }
+    known = index_managed(list_issues(runner, REPO, "all"), MANAGED)
     result = []
     for finding in findings:
         identity = issue_key(finding["plugin"])

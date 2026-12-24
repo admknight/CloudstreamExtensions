@@ -9,6 +9,7 @@ import argparse
 import json
 import subprocess
 from pathlib import Path
+from issue_inventory import index_managed, list_issues
 from plan_integrity_recovery import plan
 
 REPO = "admknight/CloudstreamExtensions"
@@ -60,17 +61,7 @@ def _update_report_preserving_manual_notes(existing, generated):
 
 def sync(report, runner=run):
     overview = plan(report)
-    known = json.loads(runner(
-        ["gh", "issue", "list", "--repo", REPO, "--state", "all",
-         "--limit", "500", "--json", "number,title,body,state"]
-    ))
-    if not isinstance(known, list):
-        raise ValueError("GitHub CLI issue list response is not an array")
-    managed = {
-        row.get("title"): row for row in known if isinstance(row, dict)
-        and MARKER in (row.get("body") or "")
-        and str(row.get("title") or "").startswith(TITLE_PREFIX)
-    }
+    managed = index_managed(list_issues(runner, REPO, "all"), MARKER)
     changes = []
     for item in overview["incidents"]:
         title = TITLE_PREFIX + item["key"]

@@ -16,6 +16,7 @@ on:
       - '.github/workflows/verify-guarded-post-publication.yml'
       - 'tools/validate_guarded_post_publish.py'
       - 'tools/resolve_verified_integrity_issues.py'
+      - 'tools/issue_inventory.py'
       - 'tools/guarded_candidate_issue_evidence.py'
       - 'tests/test_resolve_verified_integrity_issues.py'
 
