@@ -1,10 +1,11 @@
 import hashlib
+import json
 import sys
 import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
-from trusted_upstream_candidates import promote
+from trusted_upstream_candidates import _source_rules, promote
 from verify_candidate_integrity import gate
 
 SHA = "9" * 40
@@ -159,6 +160,16 @@ class TrustedUpdateTests(unittest.TestCase):
     def test_downgrade_not_promoted(self):
         _, _, approvals, _ = stage(old=package(version=3))
         self.assertFalse(approvals)
+
+
+class RegisteredPolicyTests(unittest.TestCase):
+    def test_committed_policy_matches_source_registry(self):
+        root = Path(__file__).resolve().parents[1]
+        read = lambda name: json.loads((root / name).read_text(encoding="utf-8"))
+        policy = read("trusted_upstream_policy.json")
+        rules = _source_rules(read("sources.json"), policy)
+        self.assertEqual(set(rules), {r["sourceId"] for r in policy["rules"]})
+        self.assertIn("phisher", rules)
 
 
 if __name__ == "__main__":
