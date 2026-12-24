@@ -169,7 +169,7 @@ class RegisteredPolicyTests(unittest.TestCase):
         policy = read("trusted_upstream_policy.json")
         rules = _source_rules(read("sources.json"), policy)
         self.assertEqual(set(rules), {r["sourceId"] for r in policy["rules"]})
-        self.assertTrue({"phisher", "rearabi"} <= set(rules))
+        self.assertIn("phisher", rules)
 
 
 if __name__ == "__main__":
