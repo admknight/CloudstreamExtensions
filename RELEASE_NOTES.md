@@ -1,6 +1,6 @@
 # Adam Knight Mega Repo — Production Change Notes
 
-Generated: **2026-12-24 22:41:15 UTC**
+Generated: **2026-12-25 05:56:46 UTC**
 
 Production catalog: **543 reachable plugins** · **37 healthy sources** · **0 package failures**
 
@@ -17,7 +17,7 @@ No plugin or source changes were detected in this production refresh.
 
 ## Production health
 
-- Reachable packages: **643**
+- Reachable packages: **644**
 - Package failures: **0**
 - Healthy sources: **37**
 - Failed sources: **0**
@@ -27,7 +27,7 @@ No plugin or source changes were detected in this production refresh.
 
 ## Integrity status — separate from package reachability
 
-- **643 candidate packages** inspected for declared length and SHA-256 when present.
+- **644 candidate packages** inspected for declared length and SHA-256 when present.
 - **120 candidates** accepted under the published trust rules.
 - **11 existing plugin entries** retained with old metadata because newer upstream candidates were rejected.
 - **412 older package URLs** pinned to freshly reverified immutable, byte-identical releases.

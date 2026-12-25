@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-24 22:41:15 UTC",
+  "generatedAt": "2026-12-25 05:56:46 UTC",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
   "catalog": {
     "plugins": 543,
     "healthySources": 37,
     "failedSources": 0,
-    "reachablePackages": 643,
+    "reachablePackages": 644,
     "packageFailures": 0
   },
   "changes": {
@@ -27,13 +27,13 @@
   },
   "customProviderChanges": [],
   "integrityHealth": {
-    "candidateChecked": 643,
+    "candidateChecked": 644,
     "candidateAccepted": 120,
     "immutableOldRetained": 412,
     "pinnedPreviousRecovered": 412,
     "unverifiedPreviousCarried": 11,
     "quarantinedNotInProposal": 0,
-    "changedOrFailedCandidates": 523,
+    "changedOrFailedCandidates": 524,
     "sizeOnlyLegacyCandidateAccepted": 0,
     "previewPolicy": "compatibility",
     "releaseEligibleWithWarnings": true

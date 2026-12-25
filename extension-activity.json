@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798152079,
+ "generatedAt": 1798178212,
  "repositories": {
   "abodabodd/re-3arabi": {
    "packages": {
@@ -613,7 +613,7 @@
      "weeks": 1
     }
    },
-   "stars": 186
+   "stars": 187
   },
   "cranberrysoup/aniyomicompatextension": {
    "packages": {
@@ -1704,7 +1704,7 @@
      "weeks": 1
     }
    },
-   "stars": 20
+   "stars": 21
   },
   "maarrem/cs-kekik": {
    "stars": 95
@@ -1979,6 +1979,10 @@
      "last": 1797943340,
      "weeks": 1
     },
+    "bollyflix": {
+     "last": 1798177028,
+     "weeks": 1
+    },
     "chikianimation": {
      "last": 1788868715,
      "weeks": 1
@@ -2052,8 +2056,8 @@
      "weeks": 1
     },
     "idlixprovider": {
-     "last": 1795541120,
-     "weeks": 2
+     "last": 1798170527,
+     "weeks": 3
     },
     "istreamflare": {
      "last": 1795876043,
@@ -2145,6 +2149,10 @@
     },
     "pencurimovie": {
      "last": 1788189443,
+     "weeks": 1
+    },
+    "phimvietsubs": {
+     "last": 1798177028,
      "weeks": 1
     },
     "piratexplay": {
