@@ -1,6 +1,6 @@
 # Production Aggregation Status
 
-Generated: **2026-12-25 05:56:46 UTC**
+Generated: **2026-12-26 05:49:01 UTC**
 
 Candidate status: **READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW**
 
@@ -640,7 +640,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | BelgeselX | MegaRepo Verified Immutable Recovery v12 | Turkish Providers Repository \| @KekikAkademi v12 (lower source priority) |
 | BingedReview | MegaRepo Verified Immutable Recovery v3 | Cinephile v3 (lower source priority) |
 | BluPhimProvider | MegaRepo Verified Immutable Recovery v16 | Vietnamese CloudStream Index v16 (lower source priority) |
-| Bollyflix | Phisher Repo v35 | CSX v33 (lower version) |
+| Bollyflix | Phisher Repo v36 | CSX v33 (lower version) |
 | CalcioStreaming | DieGon Repository v22 | doGior's Had Enough v15 (lower version) |
 | CanliTV | MegaRepo Verified Immutable Recovery v10 | Turkish Providers Repository \| @KekikAkademi v10 (lower source priority) |
 | Castlevania | MegaRepo Verified Immutable Recovery v8 | Ayu CloudStream Games v8 (lower source priority) |
@@ -676,8 +676,8 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | Hanime | CXXX v9 | Nonton Indo v4 (lower version) |
 | HdAbla | MegaRepo Verified Immutable Recovery v2 | Turkish Providers Repository \| @KekikAkademi v2 (lower source priority) |
 | HDFilmCehennemi | MegaRepo Verified Immutable Recovery v23 | Turkish Providers Repository \| @KekikAkademi v23 (lower source priority) |
-| HDhub4u | Phisher Repo v67 | Desi Extensions v4 (lower version) |
-| HDhub4u | Phisher Repo v67 | raghav repo v1 (lower version) |
+| HDhub4u | Phisher Repo v68 | Desi Extensions v4 (lower version) |
+| HDhub4u | Phisher Repo v68 | raghav repo v1 (lower version) |
 | HHkungfuProvider | MegaRepo Verified Immutable Recovery v5 | Vietnamese CloudStream Index v5 (lower source priority) |
 | HHPandaProvider | MegaRepo Verified Immutable Recovery v12 | Vietnamese CloudStream Index v12 (lower source priority) |
 | Hqporner | MegaRepo Verified Immutable Recovery v4 | Turkish Providers Repository \| @KekikAkademi v4 (lower source priority) |
@@ -691,7 +691,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | IPTVProvider | MegaRepo Verified Immutable Recovery v9 | Tearrs Vietnamese Extension v9 (lower source priority) |
 | JackieChan | MegaRepo Verified Immutable Recovery v4 | Ayu CloudStream Games v4 (lower source priority) |
 | JetFilmizle | MegaRepo Verified Immutable Recovery v41 | Turkish Providers Repository \| @KekikAkademi v41 (lower source priority) |
-| JustPlay | raghav repo v64 | MegaRepo Verified Immutable Recovery v12 (lower version) |
+| JustPlay | raghav repo v65 | MegaRepo Verified Immutable Recovery v12 (lower version) |
 | Kalite18 | MegaRepo Verified Immutable Recovery v2 | Turkish Providers Repository \| @KekikAkademi v2 (lower source priority) |
 | Kawanfilm | MegaRepo Verified Immutable Recovery v1 | CloudX-V2 v1 (lower source priority) |
 | KKPhimProvider | MegaRepo Verified Immutable Recovery v10 | Vietnamese CloudStream Index v10 (lower source priority) |
@@ -711,13 +711,13 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | MonPlayerProvider | MegaRepo Verified Immutable Recovery v9 | Tearrs Vietnamese Extension v9 (lower source priority) |
 | MovieBox | Desi Extensions v14 | Nonton Indo v5 (lower version) |
 | MovieBox | Desi Extensions v14 | CloudX-V2 v1 (lower version) |
-| MovieBoxProvider | CNC Repo (All Language) v57 | Phisher Repo v52 (lower version) |
+| MovieBoxProvider | CNC Repo (All Language) v57 | Phisher Repo v54 (lower version) |
 | MovieBoxProvider | CNC Repo (All Language) v57 | TheAlyss Repo v11 (lower version) |
-| Movies4u | Phisher Repo v29 | Desi Extensions v1 (lower version) |
-| MoviesDrive | Phisher Repo v41 | CSX v33 (lower version) |
-| MoviesDrive | Phisher Repo v41 | Desi Extensions v19 (lower version) |
-| Moviesmod | Phisher Repo v42 | CSX v33 (lower version) |
-| Moviesmod | Phisher Repo v42 | Desi Extensions v3 (lower version) |
+| Movies4u | Phisher Repo v30 | Desi Extensions v1 (lower version) |
+| MoviesDrive | Phisher Repo v43 | CSX v33 (lower version) |
+| MoviesDrive | Phisher Repo v43 | Desi Extensions v19 (lower version) |
+| Moviesmod | Phisher Repo v44 | CSX v33 (lower version) |
+| Moviesmod | Phisher Repo v44 | Desi Extensions v3 (lower version) |
 | Mp4Moviez | Redowan CloudStream v4 | Cinephile v1 (lower version) |
 | NetflixMirror | MegaRepo Verified Immutable Recovery v32 | Turkish Providers Repository \| @KekikAkademi v32 (lower source priority) |
 | NetflixMirrorProvider | MegaRepo Verified Immutable Recovery v44 | StreamPlay Recovery Builds v44 (lower source priority) |
@@ -768,9 +768,9 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | TvPhimProvider | MegaRepo Verified Immutable Recovery v11 | Vietnamese CloudStream Index v11 (lower source priority) |
 | UgurFilm | MegaRepo Verified Immutable Recovery v13 | Turkish Providers Repository \| @KekikAkademi v13 (lower source priority) |
 | UltimaBeta | MegaRepo Verified Immutable Recovery v7 | Kim Recovery Builds v7 (lower source priority) |
-| VegaMovies | Phisher Repo v91 | CSX v82 (lower version) |
-| VegaMovies | Phisher Repo v91 | Desi Extensions v21 (lower version) |
-| VegaMovies | Phisher Repo v91 | raghav repo v11 (lower version) |
+| VegaMovies | Phisher Repo v93 | CSX v82 (lower version) |
+| VegaMovies | Phisher Repo v93 | Desi Extensions v21 (lower version) |
+| VegaMovies | Phisher Repo v93 | raghav repo v11 (lower version) |
 | VipPhimProvider | MegaRepo Verified Immutable Recovery v9 | Vietnamese CloudStream Index v9 (lower source priority) |
 | ViStreamProvider | MegaRepo Verified Immutable Recovery v35 | Tearrs Vietnamese Extension v35 (lower source priority) |
 | Watch2Movies | MegaRepo Verified Immutable Recovery v5 | Turkish Providers Repository \| @KekikAkademi v5 (lower source priority) |

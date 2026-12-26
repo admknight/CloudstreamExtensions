@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798178212,
+ "generatedAt": 1798264145,
  "repositories": {
   "abodabodd/re-3arabi": {
    "packages": {
@@ -272,7 +272,7 @@
     },
     "layarwarna": {
      "last": 1784996564,
-     "weeks": 2
+     "weeks": 1
     },
     "midasxxi": {
      "last": 1784996585,
@@ -628,7 +628,7 @@
      "weeks": 1
     }
    },
-   "stars": 116
+   "stars": 115
   },
   "diegon7771/italiainstreaming": {
    "packages": {},
@@ -800,7 +800,7 @@
      "weeks": 3
     }
    },
-   "stars": 90
+   "stars": 91
   },
   "emre-kahveci/cloudstreamhub": {
    "packages": {
@@ -1548,8 +1548,8 @@
      "weeks": 1
     },
     "cno": {
-     "last": 1798059067,
-     "weeks": 1
+     "last": 1798201745,
+     "weeks": 2
     },
     "damitvprovider": {
      "last": 1794220395,
@@ -1580,8 +1580,8 @@
      "weeks": 3
     },
     "justplay": {
-     "last": 1798060778,
-     "weeks": 11
+     "last": 1798201745,
+     "weeks": 12
     },
     "kdesa": {
      "last": 1798060778,
@@ -1684,8 +1684,8 @@
      "weeks": 4
     },
     "toonix": {
-     "last": 1792939177,
-     "weeks": 3
+     "last": 1798195073,
+     "weeks": 4
     },
     "torrentsv1": {
      "last": 1791582066,
@@ -1704,10 +1704,10 @@
      "weeks": 1
     }
    },
-   "stars": 21
+   "stars": 22
   },
   "maarrem/cs-kekik": {
-   "stars": 95
+   "stars": 94
   },
   "nivincnc/cncverse-cloud-stream-extension": {
    "packages": {},
@@ -1829,7 +1829,7 @@
      "weeks": 3
     }
    },
-   "stars": 519
+   "stars": 520
   },
   "nuyuls79/streamplay-movie": {
    "packages": {},
@@ -2104,8 +2104,8 @@
      "weeks": 1
     },
     "movieboxprovider": {
-     "last": 1797950440,
-     "weeks": 9
+     "last": 1798205562,
+     "weeks": 10
     },
     "movienestbd": {
      "last": 1795464376,
@@ -2184,8 +2184,8 @@
      "weeks": 1
     },
     "streamplay": {
-     "last": 1798043283,
-     "weeks": 23
+     "last": 1798205562,
+     "weeks": 24
     },
     "superstream": {
      "last": 1790341615,
@@ -2257,7 +2257,7 @@
     }
    },
    "source": {},
-   "stars": 584
+   "stars": 586
   },
   "phisher98/cxxx": {
    "packages": {},
@@ -2419,7 +2419,7 @@
      "weeks": 1
     }
    },
-   "stars": 75
+   "stars": 74
   },
   "recloudstream/extensions": {
    "packages": {
@@ -2466,7 +2466,7 @@
      "weeks": 1
     }
    },
-   "stars": 164
+   "stars": 165
   },
   "redblacker8/storm-ext": {
    "packages": {},
@@ -2826,7 +2826,7 @@
      "weeks": 1
     }
    },
-   "stars": 152
+   "stars": 151
   },
   "self-similarity/megarepo": {
    "source": {
@@ -2835,7 +2835,7 @@
      "weeks": 1
     }
    },
-   "stars": 165
+   "stars": 167
   },
   "sushan64/netmirror-extension": {
    "packages": {
