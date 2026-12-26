@@ -88,11 +88,11 @@ The top 5 in each group, chosen automatically and refreshed with each catalog up
 
 | # | Extension | Language | Author | Last update | Score |
 | ---: | --- | --- | --- | --- | ---: |
-| 1 | **StreamPlay** | English | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 23 Dec 2026 | 100 |
+| 1 | **StreamPlay** | English | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 25 Dec 2026 | 100 |
 | 2 | **UakinoProvider** | Ukrainian | [cakestwix](https://github.com/cakestwix/cloudstream-extensions-uk) | 10 Dec 2026 | 91 |
 | 3 | **UAFlixProvider** | Ukrainian | [cakestwix](https://github.com/cakestwix/cloudstream-extensions-uk) | 02 Dec 2026 | 89 |
 | 4 | **Movix** | French | [kraptor123](https://github.com/kraptor123/cs-karma) | 17 Dec 2026 | 87 |
-| 5 | **JustPlay** | English | [kshitij8473](https://github.com/kshitij8473/raghav) | 23 Dec 2026 | 82 |
+| 5 | **JustPlay** | English | [kshitij8473](https://github.com/kshitij8473/raghav) | 25 Dec 2026 | 85 |
 
 #### 🌸 Anime
 
@@ -102,23 +102,23 @@ The top 5 in each group, chosen automatically and refreshed with each catalog up
 | 2 | **RaghavAnime** | English | [kshitij8473](https://github.com/kshitij8473/raghav) | 24 Dec 2026 | 85 |
 | 3 | **RaghavAnimeKitsu** | English | [kshitij8473](https://github.com/kshitij8473/raghav) | 24 Dec 2026 | 85 |
 | 4 | **AnimePahe** | English | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 21 Nov 2026 | 83 |
-| 5 | **Anichi** | English | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 28 Nov 2026 | 78 |
+| 5 | **Anichi** | English | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 28 Nov 2026 | 77 |
 
 #### 🏮 Asian
 
 | # | Extension | Language | Author | Last update | Score |
 | ---: | --- | --- | --- | --- | ---: |
 | 1 | **LayarKaca** | Indonesian | [kraptor123](https://github.com/kraptor123/cs-karma) | 21 Dec 2026 | 86 |
-| 2 | **IdlixProvider** | Indonesian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 25 Dec 2026 | 78 |
-| 3 | **Animekhor** | Chinese | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 24 Dec 2026 | 75 |
+| 2 | **IdlixProvider** | Indonesian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 25 Dec 2026 | 77 |
+| 3 | **Animekhor** | Chinese | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 24 Dec 2026 | 74 |
 | 4 | **Kuramanime** | Indonesian | [extremeboygg](https://github.com/extremeboygg/nonton-indo) | 20 Dec 2026 | 67 |
-| 5 | **Idlix** | Indonesian | [extremeboygg](https://github.com/extremeboygg/nonton-indo) | 21 Nov 2026 | 65 |
+| 5 | **Idlix** | Indonesian | [extremeboygg](https://github.com/extremeboygg/nonton-indo) | 21 Nov 2026 | 64 |
 
 #### 📡 Live
 
 | # | Extension | Language | Author | Last update | Score |
 | ---: | --- | --- | --- | --- | ---: |
-| 1 | **StreamCenter** | Italian | [dogior](https://github.com/dogior/dogiorshadenough) | 24 Dec 2026 | 92 |
+| 1 | **StreamCenter** | Italian | [dogior](https://github.com/dogior/dogiorshadenough) | 24 Dec 2026 | 91 |
 | 2 | **WatchWrestling** | English | [kraptor123](https://github.com/kraptor123/cs-karma) | 17 Dec 2026 | 87 |
 | 3 | **CalcioStreaming** | Italian | [diegon7771](https://github.com/diegon7771/italiainstreaming) | 11 Nov 2026 | 68 |
 | 4 | **Yacintv** | Arabic | [abodabodd](https://github.com/abodabodd/re-3arabi) | 04 Dec 2026 | 67 |
@@ -140,10 +140,10 @@ The top 5 in each group, chosen automatically and refreshed with each catalog up
 
 | # | Extension | Section | Author | Last update | Score |
 | ---: | --- | --- | --- | --- | ---: |
-| 1 | **StreamPlay** | Movies | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 23 Dec 2026 | 100 |
+| 1 | **StreamPlay** | Movies | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 25 Dec 2026 | 100 |
 | 2 | **WatchWrestling** | Live | [kraptor123](https://github.com/kraptor123/cs-karma) | 17 Dec 2026 | 87 |
-| 3 | **RaghavAnime** | Anime | [kshitij8473](https://github.com/kshitij8473/raghav) | 24 Dec 2026 | 85 |
-| 4 | **RaghavAnimeKitsu** | Anime | [kshitij8473](https://github.com/kshitij8473/raghav) | 24 Dec 2026 | 85 |
+| 3 | **JustPlay** | Movies | [kshitij8473](https://github.com/kshitij8473/raghav) | 25 Dec 2026 | 85 |
+| 4 | **RaghavAnime** | Anime | [kshitij8473](https://github.com/kshitij8473/raghav) | 24 Dec 2026 | 85 |
 | 5 | **AnimePahe** | Anime | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 21 Nov 2026 | 83 |
 
 #### Hindi
@@ -151,9 +151,9 @@ The top 5 in each group, chosen automatically and refreshed with each catalog up
 | # | Extension | Section | Author | Last update | Score |
 | ---: | --- | --- | --- | --- | ---: |
 | 1 | **StreamHubOne** | Indian | [faisal0786](https://github.com/faisal0786/desi) | 22 Dec 2026 | 81 |
-| 2 | **Netmirror** | Indian | [sushan64](https://github.com/sushan64/netmirror-extension) | 10 Nov 2026 | 80 |
+| 2 | **Netmirror** | Indian | [sushan64](https://github.com/sushan64/netmirror-extension) | 10 Nov 2026 | 79 |
 | 3 | **Hdmovie2** | Indian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 11 Dec 2026 | 76 |
-| 4 | **Movies4u** | Indian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 10 Dec 2026 | 76 |
+| 4 | **Movies4u** | Indian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 10 Dec 2026 | 75 |
 | 5 | **The Movie Flix** | Indian | [faisal0786](https://github.com/faisal0786/desi) | 13 Dec 2026 | 71 |
 
 #### Indonesian
@@ -161,10 +161,10 @@ The top 5 in each group, chosen automatically and refreshed with each catalog up
 | # | Extension | Section | Author | Last update | Score |
 | ---: | --- | --- | --- | --- | ---: |
 | 1 | **LayarKaca** | Asian | [kraptor123](https://github.com/kraptor123/cs-karma) | 21 Dec 2026 | 86 |
-| 2 | **IdlixProvider** | Asian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 25 Dec 2026 | 78 |
+| 2 | **IdlixProvider** | Asian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 25 Dec 2026 | 77 |
 | 3 | **Kuramanime** | Asian | [extremeboygg](https://github.com/extremeboygg/nonton-indo) | 20 Dec 2026 | 67 |
-| 4 | **Idlix** | Asian | [extremeboygg](https://github.com/extremeboygg/nonton-indo) | 21 Nov 2026 | 65 |
-| 5 | **Pmsm** | Asian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 26 Sep 2026 | 55 |
+| 4 | **Idlix** | Asian | [extremeboygg](https://github.com/extremeboygg/nonton-indo) | 21 Nov 2026 | 64 |
+| 5 | **AnimeInWeb** | Asian | [kshitij8473](https://github.com/kshitij8473/raghav) | 07 Dec 2026 | 55 |
 
 #### Arabic
 
@@ -182,7 +182,7 @@ The top 5 in each group, chosen automatically and refreshed with each catalog up
 | ---: | --- | --- | --- | --- | ---: |
 | 1 | **Gnulahd** | Movies | [kraptor123](https://github.com/kraptor123/cs-karma) | 24 Dec 2026 | 82 |
 | 2 | **AnimeAV** | Anime | [kraptor123](https://github.com/kraptor123/cs-karma) | 04 Oct 2026 | 61 |
-| 3 | **SoloLatinoProvider** | Movies | [redblacker8](https://github.com/redblacker8/storm-ext) | 13 Nov 2026 | 61 |
+| 3 | **SoloLatinoProvider** | Movies | [redblacker8](https://github.com/redblacker8/storm-ext) | 13 Nov 2026 | 60 |
 | 4 | **CuevanaProvider** | Movies | [redblacker8](https://github.com/redblacker8/storm-ext) | 27 Nov 2026 | 59 |
 | 5 | **Animeav1** | Anime | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 03 Oct 2026 | 59 |
 
@@ -190,7 +190,7 @@ The top 5 in each group, chosen automatically and refreshed with each catalog up
 
 | # | Extension | Section | Author | Last update | Score |
 | ---: | --- | --- | --- | --- | ---: |
-| 1 | **Tamilblasters** | Indian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 08 Dec 2026 | 73 |
+| 1 | **Tamilblasters** | Indian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 08 Dec 2026 | 72 |
 | 2 | **CNC Verse Mobile** | Indian | [nivincnc](https://github.com/nivincnc/cncverse-cloud-stream-extension) | 12 Dec 2026 | 71 |
 | 3 | **Tamilian** | Indian | [nivincnc](https://github.com/nivincnc/cncverse-cloud-stream-extension) | 25 Nov 2026 | 69 |
 | 4 | **PlayFyProvider** | Live | [nivincnc](https://github.com/nivincnc/cncverse-cloud-stream-extension) | 25 Nov 2026 | 67 |
@@ -210,18 +210,18 @@ The top 5 in each group, chosen automatically and refreshed with each catalog up
 
 | # | Extension | Section | Author | Last update | Score |
 | ---: | --- | --- | --- | --- | ---: |
-| 1 | **StreamCenter** | Live | [dogior](https://github.com/dogior/dogiorshadenough) | 24 Dec 2026 | 92 |
+| 1 | **StreamCenter** | Live | [dogior](https://github.com/dogior/dogiorshadenough) | 24 Dec 2026 | 91 |
 | 2 | **StreamingCommunity** | Movies | [diegon7771](https://github.com/diegon7771/italiainstreaming) | 11 Nov 2026 | 76 |
 | 3 | **AnimeUnity** | Anime | [dogior](https://github.com/dogior/dogiorshadenough) | 17 Nov 2026 | 69 |
 | 4 | **CalcioStreaming** | Live | [diegon7771](https://github.com/diegon7771/italiainstreaming) | 11 Nov 2026 | 68 |
-| 5 | **OnlineSerieTV** | Movies | [diegon7771](https://github.com/diegon7771/italiainstreaming) | 22 Oct 2026 | 52 |
+| 5 | **OnlineSerieTV** | Movies | [diegon7771](https://github.com/diegon7771/italiainstreaming) | 22 Oct 2026 | 51 |
 
 #### Bengali
 
 | # | Extension | Section | Author | Last update | Score |
 | ---: | --- | --- | --- | --- | ---: |
-| 1 | **Cinefreak** | Indian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 04 Dec 2026 | 82 |
-| 2 | **Fibwatch** | Indian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 17 Dec 2026 | 78 |
+| 1 | **Cinefreak** | Indian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 04 Dec 2026 | 81 |
+| 2 | **Fibwatch** | Indian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 17 Dec 2026 | 77 |
 | 3 | **BdixCircleftp** | Indian | [redowan99](https://github.com/redowan99/redowan-cloudstream) | 03 Dec 2026 | 59 |
 | 4 | **MLSBDProvider** | Indian | [nivincnc](https://github.com/nivincnc/cncverse-cloud-stream-extension) | 07 Jun 2026 | 46 |
 | 5 | **BdixBdipTV** | Live | [redowan99](https://github.com/redowan99/redowan-cloudstream) | 04 Sep 2026 | 42 |
@@ -229,7 +229,7 @@ The top 5 in each group, chosen automatically and refreshed with each catalog up
 
 ## 📊 Current dashboard
 
-Last successful refresh: **2026-12-25 05:56:46 UTC**
+Last successful refresh: **2026-12-26 05:49:01 UTC**
 
 | Available | Package failures | Active sources | Failed sources | Added | Updated | Removed |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -960,7 +960,7 @@ When the same plugin is published by more than one source, the highest version i
 | BelgeselX | MegaRepo Verified Immutable Recovery v12 | Turkish Providers Repository \| @KekikAkademi v12 (lower source priority) |
 | BingedReview | MegaRepo Verified Immutable Recovery v3 | Cinephile v3 (lower source priority) |
 | BluPhimProvider | MegaRepo Verified Immutable Recovery v16 | Vietnamese CloudStream Index v16 (lower source priority) |
-| Bollyflix | Phisher Repo v35 | CSX v33 (lower version) |
+| Bollyflix | Phisher Repo v36 | CSX v33 (lower version) |
 | CalcioStreaming | DieGon Repository v22 | doGior's Had Enough v15 (lower version) |
 | CanliTV | MegaRepo Verified Immutable Recovery v10 | Turkish Providers Repository \| @KekikAkademi v10 (lower source priority) |
 | Castlevania | MegaRepo Verified Immutable Recovery v8 | Ayu CloudStream Games v8 (lower source priority) |
@@ -996,8 +996,8 @@ When the same plugin is published by more than one source, the highest version i
 | Hanime | CXXX v9 | Nonton Indo v4 (lower version) |
 | HdAbla | MegaRepo Verified Immutable Recovery v2 | Turkish Providers Repository \| @KekikAkademi v2 (lower source priority) |
 | HDFilmCehennemi | MegaRepo Verified Immutable Recovery v23 | Turkish Providers Repository \| @KekikAkademi v23 (lower source priority) |
-| HDhub4u | Phisher Repo v67 | Desi Extensions v4 (lower version) |
-| HDhub4u | Phisher Repo v67 | raghav repo v1 (lower version) |
+| HDhub4u | Phisher Repo v68 | Desi Extensions v4 (lower version) |
+| HDhub4u | Phisher Repo v68 | raghav repo v1 (lower version) |
 | HHkungfuProvider | MegaRepo Verified Immutable Recovery v5 | Vietnamese CloudStream Index v5 (lower source priority) |
 | HHPandaProvider | MegaRepo Verified Immutable Recovery v12 | Vietnamese CloudStream Index v12 (lower source priority) |
 | Hqporner | MegaRepo Verified Immutable Recovery v4 | Turkish Providers Repository \| @KekikAkademi v4 (lower source priority) |
@@ -1011,7 +1011,7 @@ When the same plugin is published by more than one source, the highest version i
 | IPTVProvider | MegaRepo Verified Immutable Recovery v9 | Tearrs Vietnamese Extension v9 (lower source priority) |
 | JackieChan | MegaRepo Verified Immutable Recovery v4 | Ayu CloudStream Games v4 (lower source priority) |
 | JetFilmizle | MegaRepo Verified Immutable Recovery v41 | Turkish Providers Repository \| @KekikAkademi v41 (lower source priority) |
-| JustPlay | raghav repo v64 | MegaRepo Verified Immutable Recovery v12 (lower version) |
+| JustPlay | raghav repo v65 | MegaRepo Verified Immutable Recovery v12 (lower version) |
 | Kalite18 | MegaRepo Verified Immutable Recovery v2 | Turkish Providers Repository \| @KekikAkademi v2 (lower source priority) |
 | Kawanfilm | MegaRepo Verified Immutable Recovery v1 | CloudX-V2 v1 (lower source priority) |
 | KKPhimProvider | MegaRepo Verified Immutable Recovery v10 | Vietnamese CloudStream Index v10 (lower source priority) |
@@ -1031,13 +1031,13 @@ When the same plugin is published by more than one source, the highest version i
 | MonPlayerProvider | MegaRepo Verified Immutable Recovery v9 | Tearrs Vietnamese Extension v9 (lower source priority) |
 | MovieBox | Desi Extensions v14 | Nonton Indo v5 (lower version) |
 | MovieBox | Desi Extensions v14 | CloudX-V2 v1 (lower version) |
-| MovieBoxProvider | CNC Repo (All Language) v57 | Phisher Repo v52 (lower version) |
+| MovieBoxProvider | CNC Repo (All Language) v57 | Phisher Repo v54 (lower version) |
 | MovieBoxProvider | CNC Repo (All Language) v57 | TheAlyss Repo v11 (lower version) |
-| Movies4u | Phisher Repo v29 | Desi Extensions v1 (lower version) |
-| MoviesDrive | Phisher Repo v41 | CSX v33 (lower version) |
-| MoviesDrive | Phisher Repo v41 | Desi Extensions v19 (lower version) |
-| Moviesmod | Phisher Repo v42 | CSX v33 (lower version) |
-| Moviesmod | Phisher Repo v42 | Desi Extensions v3 (lower version) |
+| Movies4u | Phisher Repo v30 | Desi Extensions v1 (lower version) |
+| MoviesDrive | Phisher Repo v43 | CSX v33 (lower version) |
+| MoviesDrive | Phisher Repo v43 | Desi Extensions v19 (lower version) |
+| Moviesmod | Phisher Repo v44 | CSX v33 (lower version) |
+| Moviesmod | Phisher Repo v44 | Desi Extensions v3 (lower version) |
 | Mp4Moviez | Redowan CloudStream v4 | Cinephile v1 (lower version) |
 | NetflixMirror | MegaRepo Verified Immutable Recovery v32 | Turkish Providers Repository \| @KekikAkademi v32 (lower source priority) |
 | NetflixMirrorProvider | MegaRepo Verified Immutable Recovery v44 | StreamPlay Recovery Builds v44 (lower source priority) |
@@ -1088,9 +1088,9 @@ When the same plugin is published by more than one source, the highest version i
 | TvPhimProvider | MegaRepo Verified Immutable Recovery v11 | Vietnamese CloudStream Index v11 (lower source priority) |
 | UgurFilm | MegaRepo Verified Immutable Recovery v13 | Turkish Providers Repository \| @KekikAkademi v13 (lower source priority) |
 | UltimaBeta | MegaRepo Verified Immutable Recovery v7 | Kim Recovery Builds v7 (lower source priority) |
-| VegaMovies | Phisher Repo v91 | CSX v82 (lower version) |
-| VegaMovies | Phisher Repo v91 | Desi Extensions v21 (lower version) |
-| VegaMovies | Phisher Repo v91 | raghav repo v11 (lower version) |
+| VegaMovies | Phisher Repo v93 | CSX v82 (lower version) |
+| VegaMovies | Phisher Repo v93 | Desi Extensions v21 (lower version) |
+| VegaMovies | Phisher Repo v93 | raghav repo v11 (lower version) |
 | VipPhimProvider | MegaRepo Verified Immutable Recovery v9 | Vietnamese CloudStream Index v9 (lower source priority) |
 | ViStreamProvider | MegaRepo Verified Immutable Recovery v35 | Tearrs Vietnamese Extension v35 (lower source priority) |
 | Watch2Movies | MegaRepo Verified Immutable Recovery v5 | Turkish Providers Repository \| @KekikAkademi v5 (lower source priority) |
