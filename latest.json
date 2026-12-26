@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25 07:54:59 UTC",
+  "generatedAt": "2026-12-26 07:37:44 UTC",
   "providerCount": 6,
   "summary": {
     "ok": 5,
@@ -32,14 +32,14 @@
       "url": "https://cinemalux.baby",
       "state": "ok",
       "httpStatus": 200,
-      "finalUrl": "https://cinemalux.courses/",
+      "finalUrl": "https://new.cinemalux.yachts/",
       "error": "",
       "attempts": 1,
       "outcome": "ok",
       "redirected": true,
       "hostChanged": true,
       "configuredHost": "cinemalux.baby",
-      "finalHost": "cinemalux.courses"
+      "finalHost": "new.cinemalux.yachts"
     },
     {
       "module": "CinevezProvider",

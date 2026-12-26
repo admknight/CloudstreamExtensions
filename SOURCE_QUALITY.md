@@ -1,6 +1,6 @@
 # MegaRepo Upstream Source Quality (Advisory)
 
-Updated: **2026-12-25 05:56:46 UTC** · Published plugins: **543**
+Updated: **2026-12-26 05:49:01 UTC** · Published plugins: **543**
 
 > These are ingestion-quality signals only. Scores never modify source priorities, remove plugins or approve binaries.
 
@@ -26,12 +26,12 @@ Where there are no package-contribution observations, that 25-point portion is z
 | adam-custom | 100.0 | Yes | 100.0% (15 observations) | 6 | 1 | 0 |
 | csx | 100.0 | Yes | 100.0% (15 observations) | 5 | 4 | 0 |
 | official | 100.0 | Yes | 100.0% (15 observations) | 5 | 0 | 0 |
-| aslafy-z-replay | 100.0 | Yes | 100.0% (14 observations) | 4 | 0 | 0 |
-| bnyro-german-reviewed | 100.0 | Yes | 100.0% (14 observations) | 3 | 0 | 0 |
+| aslafy-z-replay | 100.0 | Yes | 100.0% (15 observations) | 4 | 0 | 0 |
+| bnyro-german-reviewed | 100.0 | Yes | 100.0% (15 observations) | 3 | 0 | 0 |
 | alyss | 100.0 | Yes | 100.0% (15 observations) | 2 | 1 | 0 |
 | flummox | 100.0 | Yes | 100.0% (15 observations) | 2 | 0 | 0 |
 | reflex | 100.0 | Yes | 100.0% (15 observations) | 2 | 0 | 0 |
-| ahandro1-random-episode-reviewed | 100.0 | Yes | 100.0% (13 observations) | 1 | 0 | 0 |
+| ahandro1-random-episode-reviewed | 100.0 | Yes | 100.0% (14 observations) | 1 | 0 | 0 |
 | cloudstreamhub-recovery | 100.0 | Yes | 100.0% (15 observations) | 1 | 0 | 0 |
 | netmirror | 100.0 | Yes | 100.0% (15 observations) | 1 | 0 | 0 |
 | tearrs-vietnamese | 100.0 | Yes | 100.0% (15 observations) | 1 | 6 | 0 |
