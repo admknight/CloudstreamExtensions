@@ -133,10 +133,10 @@
     {
       "plugin": "animenosub",
       "sourceId": "phisher",
-      "version": 16,
-      "fileHash": "sha256-2fccf33ecc36e1f4f8da3cc8e8e3fec494d3195cc01353cc165e45dde9a40f39",
-      "firstSeen": "2026-12-26T05:48:30Z",
-      "restarts": 2
+      "version": 17,
+      "fileHash": "sha256-f0c3f28961343df5524e11a80b2f1e96ada3a5743eb63553a514d2cc4df3f2f8",
+      "firstSeen": "2026-12-27T05:39:48Z",
+      "restarts": 3
     },
     {
       "plugin": "animepahe",
@@ -301,10 +301,10 @@
     {
       "plugin": "desicinemas",
       "sourceId": "phisher",
-      "version": 21,
-      "fileHash": "sha256-8da6401ca3d29b8afb5679bc49a2fa22957a34f3abfe3e24fea223bc25ab3ec7",
-      "firstSeen": "2026-12-26T05:48:30Z",
-      "restarts": 2
+      "version": 22,
+      "fileHash": "sha256-161e481a9b9f159bb0251df12d8368da2d5dda20c5ac86605d8f93aac2e99c24",
+      "firstSeen": "2026-12-27T05:39:48Z",
+      "restarts": 3
     },
     {
       "plugin": "dima-toon",
@@ -563,6 +563,38 @@
       "restarts": 2
     },
     {
+      "plugin": "moviebox",
+      "sourceId": "desi",
+      "version": 15,
+      "fileHash": "sha256-895bbae7ff6ed785c5c9b14a312a91a47f5fa61d46e050c09557ae553fe86d32",
+      "firstSeen": "2026-12-27T05:39:48Z",
+      "restarts": 0
+    },
+    {
+      "plugin": "movieboxprovider",
+      "sourceId": "cnc",
+      "version": 58,
+      "fileHash": "sha256-27e7db37323d93cf5207b71c5ed93ce1814e138dc6dcd9bc72aa52772aa27bb4",
+      "firstSeen": "2026-12-27T05:39:48Z",
+      "restarts": 0
+    },
+    {
+      "plugin": "movieboxproviderin",
+      "sourceId": "cnc",
+      "version": 60,
+      "fileHash": "sha256-fa3d0c934fe4b982079a505752178d4800b6a8da533e9ea717bf9890752cc7a1",
+      "firstSeen": "2026-12-27T05:39:48Z",
+      "restarts": 0
+    },
+    {
+      "plugin": "movielinkbdprovider",
+      "sourceId": "cnc",
+      "version": 30,
+      "fileHash": "sha256-a160fa55c9e12848527a7f96ce1e39de8bd1c6acf82d80b94d88c5f4340c9c5d",
+      "firstSeen": "2026-12-27T05:39:48Z",
+      "restarts": 0
+    },
+    {
       "plugin": "movies4u",
       "sourceId": "phisher",
       "version": 30,
@@ -593,6 +625,22 @@
       "fileHash": "sha256-6e95496a2bcfb2c20fd1f38dd000eeb7150f1c5f8a0927d7fad141f3c6385e46",
       "firstSeen": "2026-12-26T05:48:30Z",
       "restarts": 2
+    },
+    {
+      "plugin": "netnaija",
+      "sourceId": "raghav",
+      "version": 25,
+      "fileHash": "sha256-c1c57f05038a626b22d1d1fbf577b5cb2b037d85107fdea9ad606ecc920f4a65",
+      "firstSeen": "2026-12-27T05:39:48Z",
+      "restarts": 0
+    },
+    {
+      "plugin": "netnaija-box",
+      "sourceId": "raghav",
+      "version": 10,
+      "fileHash": "sha256-c79ef89d35aaf4bd27868d61969ddfffbceef90a2ef1040883baf2ba00483102",
+      "firstSeen": "2026-12-27T05:39:48Z",
+      "restarts": 0
     },
     {
       "plugin": "obejrzyjto",
@@ -677,18 +725,18 @@
     {
       "plugin": "raghavanime",
       "sourceId": "raghav",
-      "version": 105,
-      "fileHash": "sha256-2c86a418ea3c6ce8eb1de83e854c93be9a94ae755e008d607577f724c8111324",
-      "firstSeen": "2026-12-24T22:02:03Z",
-      "restarts": 0
+      "version": 106,
+      "fileHash": "sha256-985ff0d171dbbf98dbafd8fa536b5e904ec9c27a9d68e5017265ef7a44672995",
+      "firstSeen": "2026-12-27T05:39:48Z",
+      "restarts": 1
     },
     {
       "plugin": "raghavanimekitsu",
       "sourceId": "raghav",
-      "version": 56,
-      "fileHash": "sha256-c1890524a1b9145ae473a2e5ca1e46a0c8791d8c4b9aa49424128e2a81bba77a",
-      "firstSeen": "2026-12-24T22:02:03Z",
-      "restarts": 0
+      "version": 57,
+      "fileHash": "sha256-d1e0b91d9c6d2be034a58093268062fa59a41f9267a1467f74014dac97f40212",
+      "firstSeen": "2026-12-27T05:39:48Z",
+      "restarts": 1
     },
     {
       "plugin": "reanime",
@@ -781,10 +829,10 @@
     {
       "plugin": "toonhub",
       "sourceId": "phisher",
-      "version": 13,
-      "fileHash": "sha256-c7cdb8a2075bbb75bb9862afd7000305d676965a280fc67739a4f59e74831b31",
-      "firstSeen": "2026-12-26T05:48:30Z",
-      "restarts": 2
+      "version": 14,
+      "fileHash": "sha256-7cafcfca191c7abba7fb1b2035d9e3f07121ae9d09d0d6aff6ce4b51f45da458",
+      "firstSeen": "2026-12-27T05:39:48Z",
+      "restarts": 3
     },
     {
       "plugin": "toonstream",
@@ -797,18 +845,18 @@
     {
       "plugin": "toontales",
       "sourceId": "phisher",
-      "version": 6,
-      "fileHash": "sha256-6f9aefc70cc76b9ae4ff468cd76f4258c9fc9aab0ef2915fc95a48e52a3bf0ee",
-      "firstSeen": "2026-12-26T05:48:30Z",
-      "restarts": 2
+      "version": 7,
+      "fileHash": "sha256-3b3bf48306bc2dd52dac8e097799539cddf55666b73e050db6ccfedf368dbc86",
+      "firstSeen": "2026-12-27T05:39:48Z",
+      "restarts": 3
     },
     {
       "plugin": "topcartoons",
       "sourceId": "phisher",
-      "version": 6,
-      "fileHash": "sha256-9122302258f7c25c8c470d7c3711847b5390fa94f7b0455ae5dea2a6c93c3e21",
-      "firstSeen": "2026-12-26T05:48:30Z",
-      "restarts": 2
+      "version": 7,
+      "fileHash": "sha256-4c07680c14a2cd0bdd4872099649b01c799a6ad88d61d5ec60c678c9e619fd65",
+      "firstSeen": "2026-12-27T05:39:48Z",
+      "restarts": 3
     },
     {
       "plugin": "topcinema",
@@ -869,10 +917,10 @@
     {
       "plugin": "ultima",
       "sourceId": "phisher",
-      "version": 79,
-      "fileHash": "sha256-15e17731a053f5094e43b9603578b3b26d92f8981628ee84c887419263a48aad",
-      "firstSeen": "2026-12-26T05:48:30Z",
-      "restarts": 2
+      "version": 80,
+      "fileHash": "sha256-66306332bae9a3d1fd5cd1090e84f7657e2c6acfad91fc73558b8ac5edff983f",
+      "firstSeen": "2026-12-27T05:39:48Z",
+      "restarts": 3
     },
     {
       "plugin": "viu",

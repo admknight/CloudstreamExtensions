@@ -22,7 +22,7 @@
     "publishedName": "[Arabic] 3isk",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 2,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -31,7 +31,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/2922932f27aca76d9b8aae5af3b72da18bc0e966/3isk.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/3isk.cs3"
   },
   {
     "plugin": "9kMovies",
@@ -73,7 +73,7 @@
     "publishedName": "[Arabic] Aflaam",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 2,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -82,7 +82,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Aflaam.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Aflaam.cs3"
   },
   {
     "plugin": "Aia2tv 2",
@@ -107,7 +107,7 @@
     "publishedName": "[Arabic] Akwam",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 3,
+    "selectedVersion": 4,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -116,7 +116,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/df85fbb2cf5327588b6d9164a665eeb94ecbc6bc/Akwam.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Akwam.cs3"
   },
   {
     "plugin": "AllCalidadProvider",
@@ -192,7 +192,7 @@
     "publishedName": "[Arabic] Alooytv",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 5,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -201,7 +201,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Alooytv.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Alooytv.cs3"
   },
   {
     "plugin": "AltaDefinizione",
@@ -381,7 +381,7 @@
     "publishedName": "[Arabic] Anime3rb",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 2,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -390,7 +390,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Anim3rb.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Anim3rb.cs3"
   },
   {
     "plugin": "Animasu",
@@ -415,7 +415,7 @@
     "publishedName": "[Arabic] Anime-Phoenix",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 2,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -424,7 +424,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Anime-Phoenix.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Anime-Phoenix.cs3"
   },
   {
     "plugin": "Anime4up",
@@ -432,7 +432,7 @@
     "publishedName": "[Arabic] Anime4up",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 4,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -441,7 +441,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Anime4up.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Anime4up.cs3"
   },
   {
     "plugin": "AnimeAV",
@@ -759,6 +759,23 @@
     "publishedName": "[Arabic] Animerco",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
+    "selectedVersion": 4,
+    "sourceId": "rearabi",
+    "sourceName": "Re-3arabi",
+    "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
+    "sourceIndex": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/plugins.json",
+    "originalAuthors": [
+      "Abodabodd"
+    ],
+    "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Animerco.cs3"
+  },
+  {
+    "plugin": "AnimeRift",
+    "originalName": "AnimeRift",
+    "publishedName": "[Arabic] AnimeRift",
+    "category": "Arabic",
+    "maintainer": "Adam Knight (Maintainer)",
     "selectedVersion": 3,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
@@ -768,24 +785,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Animerco.cs3"
-  },
-  {
-    "plugin": "AnimeRift",
-    "originalName": "AnimeRift",
-    "publishedName": "[Arabic] AnimeRift",
-    "category": "Arabic",
-    "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
-    "sourceId": "rearabi",
-    "sourceName": "Re-3arabi",
-    "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
-    "sourceIndex": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/plugins.json",
-    "originalAuthors": [
-      "Abodabodd"
-    ],
-    "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/AnimeRift.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/AnimeRift.cs3"
   },
   {
     "plugin": "Animesalt",
@@ -929,7 +929,7 @@
     "publishedName": "[Arabic] AnimeWitcher",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 3,
+    "selectedVersion": 5,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -938,7 +938,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Animewitcher.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Animewitcher.cs3"
   },
   {
     "plugin": "AnimeWorld",
@@ -1611,7 +1611,7 @@
     "publishedName": "[Arabic] Brstej",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 4,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -1620,7 +1620,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Bristege.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Bristege.cs3"
   },
   {
     "plugin": "C3TV",
@@ -1835,7 +1835,7 @@
     "publishedName": "[Arabic] Cee (🇮🇶)",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 2,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -1844,7 +1844,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Cee.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Cee.cs3"
   },
   {
     "plugin": "Chatrubate",
@@ -1903,7 +1903,7 @@
     "publishedName": "[Arabic] CimaClub",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 3,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -1912,7 +1912,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/CimaClub.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/CimaClub.cs3"
   },
   {
     "plugin": "Cimalight",
@@ -1920,7 +1920,7 @@
     "publishedName": "[Arabic] Cimalight",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 3,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -1929,7 +1929,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Cimalight.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Cimalight.cs3"
   },
   {
     "plugin": "Cimatn",
@@ -2056,7 +2056,7 @@
     "publishedName": "[Arabic] Shabakaty Cinemana (🇮🇶)",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 4,
+    "selectedVersion": 7,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -2065,7 +2065,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/cinemana.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/cinemana.cs3"
   },
   {
     "plugin": "CineStream",
@@ -2435,7 +2435,7 @@
     "publishedName": "[Arabic] Dima toon",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 2,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -2444,7 +2444,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/dima-toon.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/dima-toon.cs3"
   },
   {
     "plugin": "DiviCast",
@@ -2846,7 +2846,7 @@
     "publishedName": "[Arabic] Egydead",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 4,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -2855,7 +2855,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Egydead.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Egydead.cs3"
   },
   {
     "plugin": "EinthusanProvider",
@@ -2880,7 +2880,7 @@
     "publishedName": "[Arabic] Elif",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 2,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -2889,7 +2889,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/2922932f27aca76d9b8aae5af3b72da18bc0e966/Elif.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Elif.cs3"
   },
   {
     "plugin": "EmwBD",
@@ -2965,7 +2965,7 @@
     "publishedName": "[Arabic] Eshek",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 3,
+    "selectedVersion": 4,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -2974,7 +2974,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/eseek.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/eseek.cs3"
   },
   {
     "plugin": "Esheaq",
@@ -2999,7 +2999,7 @@
     "publishedName": "[Arabic] Faselhd",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 3,
+    "selectedVersion": 7,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -3008,7 +3008,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Faselhd.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Faselhd.cs3"
   },
   {
     "plugin": "Fibwatch",
@@ -3431,7 +3431,7 @@
     "publishedName": "[Movies] Gnulahd",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 13,
+    "selectedVersion": 14,
     "sourceId": "cs-karma",
     "sourceName": "cs-karma",
     "sourceRepository": "https://github.com/Kraptor123/cs-Karma",
@@ -3440,7 +3440,7 @@
       "ByAyzen"
     ],
     "originalRepositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
-    "packageUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/Gnulahd.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/9e477510e7a4fde6c1fd4c0d261c3185bfce4b15/Gnulahd.cs3"
   },
   {
     "plugin": "GoldenAudiobook",
@@ -3500,16 +3500,16 @@
     "publishedName": "[Anime] GoTaku",
     "category": "Anime",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 14,
+    "selectedVersion": 15,
     "sourceId": "raghav",
     "sourceName": "raghav repo",
     "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
     "sourceIndex": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/plugins.json",
     "originalAuthors": [
-      "raghav"
+      "KSHITIJ8473"
     ],
     "originalRepositoryUrl": "https://github.com/KSHITIJ8473/raghav",
-    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/GoTaku.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/8e71a2c0444011c20be05578dc57299983304ef2/GoTaku.cs3"
   },
   {
     "plugin": "GuardaPlay",
@@ -4885,7 +4885,7 @@
     "publishedName": "[Asian] LayarKaca",
     "category": "Asian",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 17,
+    "selectedVersion": 18,
     "sourceId": "cs-karma",
     "sourceName": "cs-karma",
     "sourceRepository": "https://github.com/Kraptor123/cs-Karma",
@@ -4896,7 +4896,7 @@
       "Hexated"
     ],
     "originalRepositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
-    "packageUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/LayarKaca.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/9e477510e7a4fde6c1fd4c0d261c3185bfce4b15/LayarKaca.cs3"
   },
   {
     "plugin": "LayarKacaProvider",
@@ -5041,7 +5041,7 @@
     "publishedName": "[Arabic] LodyNet",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 2,
+    "selectedVersion": 3,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -5050,7 +5050,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Lodynet.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Lodynet.cs3"
   },
   {
     "plugin": "Longvideos",
@@ -5566,7 +5566,7 @@
     "publishedName": "[Arabic] Mycima",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 3,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -5575,7 +5575,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/MyCimaProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/MyCimaProvider.cs3"
   },
   {
     "plugin": "Nebula",
@@ -6809,7 +6809,7 @@
     "publishedName": "[Anime] ReAnime",
     "category": "Anime",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 12,
+    "selectedVersion": 15,
     "sourceId": "raghav",
     "sourceName": "raghav repo",
     "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
@@ -6818,7 +6818,7 @@
       "KSHITIJ8473"
     ],
     "originalRepositoryUrl": "https://github.com/KSHITIJ8473/raghav",
-    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/7189e621b2ecffbf2ec339791c817ddec7fa4d52/ReAnime.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/8e71a2c0444011c20be05578dc57299983304ef2/ReAnime.cs3"
   },
   {
     "plugin": "Rebahin",
@@ -6863,7 +6863,7 @@
     "publishedName": "[Live] FullMatchShows",
     "category": "Live",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 2,
+    "selectedVersion": 4,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -6872,7 +6872,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Replaymatch.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Replaymatch.cs3"
   },
   {
     "plugin": "ReplayZone",
@@ -7170,6 +7170,23 @@
     "publishedName": "[Arabic] Shahid4u",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
+    "selectedVersion": 5,
+    "sourceId": "rearabi",
+    "sourceName": "Re-3arabi",
+    "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
+    "sourceIndex": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/plugins.json",
+    "originalAuthors": [
+      "Abodabodd"
+    ],
+    "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Shahid4u.cs3"
+  },
+  {
+    "plugin": "Shahidwbas",
+    "originalName": "Shahidwbas",
+    "publishedName": "[Arabic] Shahidwbas",
+    "category": "Arabic",
+    "maintainer": "Adam Knight (Maintainer)",
     "selectedVersion": 2,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
@@ -7179,24 +7196,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Shahid4u.cs3"
-  },
-  {
-    "plugin": "Shahidwbas",
-    "originalName": "Shahidwbas",
-    "publishedName": "[Arabic] Shahidwbas",
-    "category": "Arabic",
-    "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
-    "sourceId": "rearabi",
-    "sourceName": "Re-3arabi",
-    "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
-    "sourceIndex": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/plugins.json",
-    "originalAuthors": [
-      "Abodabodd"
-    ],
-    "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Shahidwbas.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Shahidwbas.cs3"
   },
   {
     "plugin": "ShowBox",
@@ -7734,7 +7734,7 @@
     "publishedName": "[Live] Syrialive",
     "category": "Live",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 4,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -7743,7 +7743,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Syria-live.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Syria-live.cs3"
   },
   {
     "plugin": "T18",
@@ -8040,7 +8040,7 @@
     "publishedName": "[Arabic] TopCinema",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 2,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -8049,7 +8049,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/df85fbb2cf5327588b6d9164a665eeb94ecbc6bc/Topcinema.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Topcinema.cs3"
   },
   {
     "plugin": "Topstreamfilm",
@@ -8177,7 +8177,7 @@
     "publishedName": "[Arabic] Tuktukcima",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 3,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -8186,7 +8186,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/df85fbb2cf5327588b6d9164a665eeb94ecbc6bc/TukTukcima.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/TukTukcima.cs3"
   },
   {
     "plugin": "TuniflexBlog",
@@ -8194,7 +8194,7 @@
     "publishedName": "[Arabic] TuniflexBlog",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 4,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -8203,7 +8203,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/TuniflexBlog.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/TuniflexBlog.cs3"
   },
   {
     "plugin": "Tuniflix",
@@ -8211,7 +8211,7 @@
     "publishedName": "[Arabic] Tuniflix",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 2,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -8220,7 +8220,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Tuniflix.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Tuniflix.cs3"
   },
   {
     "plugin": "TurkAnime",
@@ -8602,7 +8602,7 @@
     "publishedName": "[Arabic] VIU",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 3,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -8611,7 +8611,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Viu.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Viu.cs3"
   },
   {
     "plugin": "Vlxx",
@@ -8757,7 +8757,7 @@
     "publishedName": "[Arabic] WeCima",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 4,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -8766,7 +8766,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Wecima.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Wecima.cs3"
   },
   {
     "plugin": "WGFilm21",
@@ -8808,7 +8808,7 @@
     "publishedName": "[Arabic] Witanime",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 4,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -8817,7 +8817,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Witanime.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Witanime.cs3"
   },
   {
     "plugin": "World4uFree",
@@ -9063,7 +9063,7 @@
     "publishedName": "[Live] Yacintv",
     "category": "Live",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 6,
     "sourceId": "rearabi",
     "sourceName": "Re-3arabi",
     "sourceRepository": "https://github.com/Abodabodd/re-3arabi",
@@ -9072,7 +9072,7 @@
       "Abodabodd"
     ],
     "originalRepositoryUrl": "https://github.com/Abodabodd/re-3arabi",
-    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/c30122a117f1c3571e63a484aaf80f35117ff3e7/Yacintv.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Yacintv.cs3"
   },
   {
     "plugin": "YanHH3DProvider",

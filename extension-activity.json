@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798264145,
+ "generatedAt": 1798350076,
  "repositories": {
   "abodabodd/re-3arabi": {
    "packages": {
@@ -503,7 +503,7 @@
      "weeks": 2
     }
    },
-   "stars": 57
+   "stars": 58
   },
   "cakestwix/cloudstream-extensions-uk": {
    "packages": {},
@@ -911,7 +911,7 @@
      "weeks": 3
     }
    },
-   "stars": 9
+   "stars": 10
   },
   "extremeboygg/nonton-indo": {
    "packages": {},
@@ -928,6 +928,10 @@
      "last": 1791567023,
      "weeks": 4
     },
+    "animexin": {
+     "last": 1798289599,
+     "weeks": 1
+    },
     "arrowtv": {
      "last": 1795263624,
      "weeks": 1
@@ -940,9 +944,17 @@
      "last": 1795015627,
      "weeks": 1
     },
+    "cgvindo": {
+     "last": 1798289599,
+     "weeks": 1
+    },
     "donghub": {
      "last": 1791570813,
      "weeks": 2
+    },
+    "dutafilm": {
+     "last": 1798289599,
+     "weeks": 1
     },
     "gfymultimedx": {
      "last": 1792818331,
@@ -973,8 +985,8 @@
      "weeks": 2
     },
     "moviebox": {
-     "last": 1797745019,
-     "weeks": 6
+     "last": 1798287596,
+     "weeks": 7
     },
     "nekopoi": {
      "last": 1795263590,
@@ -1029,7 +1041,7 @@
      "weeks": 1
     }
    },
-   "stars": 28
+   "stars": 29
   },
   "faisal0786/desi": {
    "packages": {
@@ -1142,8 +1154,8 @@
      "weeks": 1
     },
     "moviebox": {
-     "last": 1792316003,
-     "weeks": 4
+     "last": 1798320720,
+     "weeks": 5
     },
     "movies4u": {
      "last": 1792452656,
@@ -1430,8 +1442,8 @@
      "weeks": 2
     },
     "sokuja": {
-     "last": 1784125079,
-     "weeks": 1
+     "last": 1798292121,
+     "weeks": 2
     },
     "streamed": {
      "last": 1789230187,
@@ -1580,7 +1592,7 @@
      "weeks": 3
     },
     "justplay": {
-     "last": 1798201745,
+     "last": 1798293107,
      "weeks": 12
     },
     "kdesa": {
@@ -1620,16 +1632,16 @@
      "weeks": 2
     },
     "netnaija": {
-     "last": 1791827880,
-     "weeks": 3
+     "last": 1798290966,
+     "weeks": 4
     },
     "netnaija (app)": {
      "last": 1790644827,
      "weeks": 1
     },
     "netnaija-box": {
-     "last": 1791126157,
-     "weeks": 2
+     "last": 1798293107,
+     "weeks": 3
     },
     "nineanime": {
      "last": 1789063828,
@@ -1644,11 +1656,11 @@
      "weeks": 1
     },
     "raghavanime": {
-     "last": 1798137574,
+     "last": 1798287752,
      "weeks": 15
     },
     "raghavanimekitsu": {
-     "last": 1798137574,
+     "last": 1798287752,
      "weeks": 13
     },
     "rareanimesindia": {
@@ -1829,7 +1841,7 @@
      "weeks": 3
     }
    },
-   "stars": 520
+   "stars": 521
   },
   "nuyuls79/streamplay-movie": {
    "packages": {},
@@ -1928,8 +1940,8 @@
      "weeks": 2
     },
     "animenosub": {
-     "last": 1797761067,
-     "weeks": 2
+     "last": 1798293461,
+     "weeks": 3
     },
     "animepahe": {
      "last": 1795239499,
@@ -2012,8 +2024,8 @@
      "weeks": 4
     },
     "desicinemas": {
-     "last": 1790520725,
-     "weeks": 1
+     "last": 1798265439,
+     "weeks": 2
     },
     "dorabash": {
      "last": 1787031797,
@@ -2028,8 +2040,8 @@
      "weeks": 4
     },
     "film4k": {
-     "last": 1796796292,
-     "weeks": 1
+     "last": 1798293461,
+     "weeks": 2
     },
     "fivemovierulz": {
      "last": 1794225525,
@@ -2207,9 +2219,21 @@
      "last": 1786897062,
      "weeks": 1
     },
+    "toonhub": {
+     "last": 1798293461,
+     "weeks": 1
+    },
     "toonstream": {
      "last": 1794225525,
      "weeks": 3
+    },
+    "toontales": {
+     "last": 1798265439,
+     "weeks": 1
+    },
+    "topcartoons": {
+     "last": 1798293461,
+     "weeks": 1
     },
     "torrastream": {
      "last": 1788950964,
@@ -2220,8 +2244,8 @@
      "weeks": 4
     },
     "ultima": {
-     "last": 1796788183,
-     "weeks": 8
+     "last": 1798348067,
+     "weeks": 9
     },
     "vegamovies": {
      "last": 1795887711,
@@ -2789,13 +2813,9 @@
      "last": 1788849464,
      "weeks": 35
     },
-    "cinevezprovider": {
-     "last": 1766814261,
-     "weeks": 1
-    },
     "extractors": {
      "last": 1772866307,
-     "weeks": 8
+     "weeks": 7
     },
     "gdindex": {
      "last": 1788153980,
@@ -2803,7 +2823,7 @@
     },
     "moviesdrive": {
      "last": 1782971904,
-     "weeks": 10
+     "weeks": 9
     },
     "moviesmod": {
      "last": 1785841804,
@@ -2820,10 +2840,6 @@
     "vegamovies": {
      "last": 1782490919,
      "weeks": 8
-    },
-    "world4ufree": {
-     "last": 1766814261,
-     "weeks": 1
     }
    },
    "stars": 151
