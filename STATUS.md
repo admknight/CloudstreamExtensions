@@ -1,19 +1,19 @@
 # Production Aggregation Status
 
-Generated: **2026-12-28 06:20:30 UTC**
+Generated: **2026-12-28 17:29:13 UTC**
 
 Candidate status: **READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW**
 
 | Available | Package failures | Active sources | Failed sources | Added | Updated | Removed |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 543 | 0 | 37 | 0 | 0 | 60 | 0 |
+| 543 | 0 | 37 | 0 | 0 | 0 | 0 |
 
 ## Integrity status — separate from package reachability
 
-- **648 candidate packages** inspected for declared length and SHA-256 when present.
-- **180 candidates** accepted under the published trust rules.
+- **650 candidate packages** inspected for declared length and SHA-256 when present.
+- **120 candidates** accepted under the published trust rules.
 - **11 existing plugin entries** retained with old metadata because newer upstream candidates were rejected.
-- **352 older package URLs** pinned to freshly reverified immutable, byte-identical releases.
+- **412 package URLs** kept on verified, commit-pinned files. For **321** of them, the source currently lists the same file.
 - **0 unchanged legacy entries** have size-only checks without an authenticated SHA-256.
 
 Unverified deferred plugin URLs are still mutable upstream links. Keeping an old manifest entry does **not** freeze the bytes it serves, and does not approve a changed binary. Unresolved incidents remain open for upstream correction and independent release verification.
@@ -22,7 +22,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | Source | Index | Raw | Published | Package failed | Duplicate-skipped |
 | --- | --- | ---: | ---: | ---: | ---: |
 | [MegaRepo Verified Immutable Recovery](https://github.com/admknight/CloudstreamExtensions) | ✅ OK | 116 | 116 | 0 | 5 |
-| [Phisher Repo](https://github.com/phisher98/cloudstream-extensions-phisher) | ✅ OK | 103 | 79 | 0 | 7 |
+| [Phisher Repo](https://github.com/phisher98/cloudstream-extensions-phisher) | ✅ OK | 104 | 79 | 0 | 7 |
 | [Cinephile](https://github.com/rockhero1234/cinephile) | ✅ OK | 5 | 0 | 0 | 3 |
 | [CSX](https://github.com/SaurabhKaperwan/CSX) | ✅ OK | 5 | 5 | 0 | 4 |
 | [NetMirror Extension](https://github.com/Sushan64/NetMirror-Extension) | ✅ OK | 1 | 1 | 0 | 0 |
@@ -30,7 +30,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | [Redowan CloudStream](https://github.com/redowan99/Redowan-CloudStream) | ✅ OK | 15 | 14 | 0 | 3 |
 | [Vietnamese CloudStream Index](https://github.com/t23-02/cloudstream) | ✅ OK | 16 | 0 | 0 | 14 |
 | [Nonton Indo](https://github.com/ExtremeBoyGG/nonton-indo) | ✅ OK | 31 | 15 | 0 | 5 |
-| [Re-3arabi](https://github.com/Abodabodd/re-3arabi) | ✅ OK | 46 | 37 | 0 | 3 |
+| [Re-3arabi](https://github.com/Abodabodd/re-3arabi) | ✅ OK | 47 | 37 | 0 | 3 |
 | [TheAlyss Repo](https://github.com/TheAlyss/cloudstream-AlyssRepo) | ✅ OK | 4 | 2 | 0 | 1 |
 | [CakesTwix UK/UA](https://github.com/CakesTwix/cloudstream-extensions-uk) | ✅ OK | 22 | 21 | 0 | 0 |
 | [CloudX-V2](https://github.com/Asm0d3usX/CloudX-V2) | ✅ OK | 18 | 0 | 0 | 18 |
@@ -77,29 +77,29 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 6 | **[Arabic] Asia2tv 2** | 5 | ar | Movie, TvSeries, AsianDrama | Re-3arabi | Unchanged |
 | 7 | **[Arabic] Akwam** | 4 | ar | TvSeries, Movie | Re-3arabi | Unchanged |
 | 8 | **[Movies] AllCalidadProvider** | 1 | mx | TvSeries, Movie, Anime | Storm-ext Fork by redblacker8 | Unchanged |
-| 9 | **[Indian] AllMovieLandProvider** | 31 | hi | Movie, TvSeries, Cartoon | Phisher Repo | Updated (verified by candidate policy) |
+| 9 | **[Indian] AllMovieLandProvider** | 31 | hi | Movie, TvSeries, Cartoon | Phisher Repo | Unchanged |
 | 10 | **[Adult] AllPornStream** | 7 | en | NSFW | CXXX | Unchanged |
 | 11 | **[Other] AllWish** | 18 | en | All | Phisher Repo | Deferred: previous metadata, unverified upstream bytes |
 | 12 | **[Arabic] Alooytv** | 5 | ar | TvSeries, Movie | Re-3arabi | Unchanged |
 | 13 | **[Movies] AltaDefinizione** | 25 | it | Movie, TvSeries, Documentary | DieGon Repository | Unchanged |
 | 14 | **[Movies] AltadefinizioneProvider** | 1 | it | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 15 | **[Anime] AniChan** | 19 | en | Anime, AnimeMovie | raghav repo | Unchanged |
-| 16 | **[Anime] Anichi** | 37 | en | AnimeMovie, Anime, OVA | Phisher Repo | Updated (verified by candidate policy) |
+| 16 | **[Anime] Anichi** | 37 | en | AnimeMovie, Anime, OVA | Phisher Repo | Unchanged |
 | 17 | **[Asian] Anichin** | 2 | id | Anime, AnimeMovie | Nonton Indo | Unchanged |
 | 18 | **[Anime] Anidap** | 22 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
-| 19 | **[Anime] Anikage** | 9 | en | AnimeMovie, Anime, OVA | Phisher Repo | Updated (verified by candidate policy) |
+| 19 | **[Anime] Anikage** | 9 | en | AnimeMovie, Anime, OVA | Phisher Repo | Unchanged |
 | 20 | **[Anime] AniKoto** | 12 | en | Anime, AnimeMovie, OVA | CNC Repo (All Language) | Unchanged |
 | 21 | **[Anime] AniKotoAnime** | 22 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
-| 22 | **[Anime] Anilight** | 6 | en | AnimeMovie, Anime, OVA | Phisher Repo | Updated (verified by candidate policy) |
+| 22 | **[Anime] Anilight** | 6 | en | AnimeMovie, Anime, OVA | Phisher Repo | Unchanged |
 | 23 | **[Arabic] Anime3rb** | 2 | ar | TvSeries, Anime | Re-3arabi | Unchanged |
 | 24 | **[Asian] Animasu** | 2 | id | AnimeMovie, OVA, Anime | Nonton Indo | Unchanged |
 | 25 | **[Arabic] Anime-Phoenix** | 2 | ar | TvSeries, Anime, Movie | Re-3arabi | Unchanged |
 | 26 | **[Arabic] Anime4up** | 4 | ar | TvSeries, Movie, Anime | Re-3arabi | Unchanged |
 | 27 | **[Anime] AnimeAV** | 20 | mx | Anime | cs-karma | Unchanged |
-| 28 | **[Anime] Animeav1** | 15 | mx | Movie, Anime, AnimeMovie | Phisher Repo | Updated (verified by candidate policy) |
+| 28 | **[Anime] Animeav1** | 15 | mx | Movie, Anime, AnimeMovie | Phisher Repo | Unchanged |
 | 29 | **[Anime] AnimeAV1Provider** | 1 | mx | Anime, OVA | Storm-ext Fork by redblacker8 | Unchanged |
 | 30 | **[Anime] AnimeciX** | 21 | tr | Anime | MegaRepo Verified Immutable Recovery | Unchanged |
-| 31 | **[Anime] AnimeCloud** | 12 | de | Anime | Phisher Repo | Updated (verified by candidate policy) |
+| 31 | **[Anime] AnimeCloud** | 12 | de | Anime | Phisher Repo | Unchanged |
 | 32 | **[Indian] AnimeDekhoProvider** | 71 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
 | 33 | **[Indian] Animedubhindi** | 9 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
 | 34 | **[Anime] AnimeflvProvider** | 6 | mx | Anime, OVA | Storm-ext Fork by redblacker8 | Unchanged |
@@ -109,13 +109,13 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 38 | **[Asian] AnimeInWeb** | 12 | id | Anime, AnimeMovie, OVA, TvSeries | raghav repo | Unchanged |
 | 39 | **[Anime] Animejara** | 4 | mx | Anime, AnimeMovie | cs-karma | Unchanged |
 | 40 | **[Anime] AnimeJlProvider** | 5 | mx | Anime | Storm-ext Fork by redblacker8 | Unchanged |
-| 41 | **[Asian] Animekhor** | 18 | zh | AnimeMovie, Anime | Phisher Repo | Updated (verified by candidate policy) |
+| 41 | **[Asian] Animekhor** | 18 | zh | AnimeMovie, Anime | Phisher Repo | Unchanged |
 | 42 | **[Anime] Animenosub** | 11 | en | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
 | 43 | **[Anime] AnimeONProvider** | 51 | uk | Anime, AnimeMovie, OVA | CakesTwix UK/UA | Unchanged |
-| 44 | **[Anime] AnimePahe** | 66 | en | AnimeMovie, Anime, OVA | Phisher Repo | Updated (verified by candidate policy) |
+| 44 | **[Anime] AnimePahe** | 66 | en | AnimeMovie, Anime, OVA | Phisher Repo | Unchanged |
 | 45 | **[Arabic] Animerco** | 4 | ar | TvSeries, Movie | Re-3arabi | Unchanged |
 | 46 | **[Arabic] AnimeRift** | 3 | ar | TvSeries, Anime, Movie | Re-3arabi | Unchanged |
-| 47 | **[Indian] Animesalt** | 19 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Updated (verified by candidate policy) |
+| 47 | **[Indian] Animesalt** | 19 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
 | 48 | **[Anime] AnimeSaturn** | 4 | it | AnimeMovie, Anime, OVA | DieGon Repository | Unchanged |
 | 49 | **[Anime] AnimeSuge** | 12 | en | Anime, AnimeMovie, OVA | CNC Repo (All Language) | Unchanged |
 | 50 | **[Anime] AnimeTH** | 1 | th | Anime, AnimeMovie | MegaRepo Verified Immutable Recovery | Unchanged |
@@ -126,19 +126,19 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 55 | **[Arabic] AnimeWitcher** | 5 | ar | Anime | Re-3arabi | Unchanged |
 | 56 | **[Anime] AnimeWorld** | 20 | it | AnimeMovie, Anime, OVA | DieGon Repository | Unchanged |
 | 57 | **[Indian] AnimeWorldIndia** | 14 | hi | Anime, AnimeMovie, Cartoon | raghav repo | Unchanged |
-| 58 | **[Anime] Animexin** | 31 | en | AnimeMovie, Anime, Cartoon | Phisher Repo | Updated (verified by candidate policy) |
+| 58 | **[Anime] Animexin** | 31 | en | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
 | 59 | **[Anime] AnimeYTX** | 12 | mx | Anime | cs-karma | Unchanged |
 | 60 | **[Anime] Animo** | 6 | en | Anime, AnimeMovie, OVA | raghav repo | Deferred: previous metadata, unverified upstream bytes |
 | 61 | **[Anime] AniPM** | 11 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
-| 62 | **[Anime] AniSnatch** | 3 | en | Anime, AnimeMovie, OVA | Phisher Repo | Updated (verified by candidate policy) |
+| 62 | **[Anime] AniSnatch** | 3 | en | Anime, AnimeMovie, OVA | Phisher Repo | Unchanged |
 | 63 | **[Anime] AniStream** | 1 | en | Anime, AnimeMovie | Desi Extensions | Unchanged |
 | 64 | **[Anime] AniSuge** | 11 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
 | 65 | **[Anime] AnitubeinuaProvider** | 22 | uk | Anime, AnimeMovie | CakesTwix UK/UA | Unchanged |
-| 66 | **[Indian] AniVortex** | 22 | hi | Anime, AnimeMovie, OVA, TvSeries, Movie | Phisher Repo | Updated (verified by candidate policy) |
+| 66 | **[Indian] AniVortex** | 22 | hi | Anime, AnimeMovie, OVA, TvSeries, Movie | Phisher Repo | Unchanged |
 | 67 | **[Anime] AniWaves** | 12 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
-| 68 | **[Anime] Aniworld** | 31 | de | AnimeMovie, Anime, OVA | Phisher Repo | Updated (verified by candidate policy) |
+| 68 | **[Anime] Aniworld** | 31 | de | AnimeMovie, Anime, OVA | Phisher Repo | Unchanged |
 | 69 | **[Other] AniyomiProvider** | 8 |  | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 70 | **[Anime] Anizone** | 18 | en | Anime | Phisher Repo | Updated (verified by candidate policy) |
+| 70 | **[Anime] Anizone** | 18 | en | Anime | Phisher Repo | Unchanged |
 | 71 | **[Anime] Anv** | 1 | en | Anime, AnimeMovie, OVA | MegaRepo Verified Immutable Recovery | Unchanged |
 | 72 | **[Live] ARD** | 5 | de | Movie, TvSeries, Live | Bnyro German Providers (reviewed pins) | Unchanged |
 | 73 | **[Movies] AreaDocumentalProvider** | 1 | en | Movie, TvSeries | Storm-ext Fork by redblacker8 | Unchanged |
@@ -147,7 +147,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 76 | **[Adult] Asianpinay** | 3 | en | NSFW | CXXX | Unchanged |
 | 77 | **[Other] AvatarAirbender** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 78 | **[Anime] BambooUAProvider** | 14 | uk | Anime, AsianDrama | CakesTwix UK/UA | Unchanged |
-| 79 | **[Indian] BanglaPlex** | 12 | bn | Movie, TvSeries | Phisher Repo | Updated (verified by candidate policy) |
+| 79 | **[Indian] BanglaPlex** | 12 | bn | Movie, TvSeries | Phisher Repo | Unchanged |
 | 80 | **[Live] BasketballReplays** | 6 | en | Live | cs-karma | Unchanged |
 | 81 | **[Live] BdixBdipTV** | 10 | bn | Live | Redowan CloudStream | Unchanged |
 | 82 | **[Indian] BdixCircleftp** | 27 | bn | Movie, TvSeries, Anime, AnimeMovie, OVA, Cartoon, AsianDrama, Others, Documentary | Redowan CloudStream | Unchanged |
@@ -178,7 +178,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 107 | **[Movies] CB01** | 26 | it | Movie, TvSeries, Cartoon | DieGon Repository | Unchanged |
 | 108 | **[Arabic] Cee (🇮🇶)** | 2 | ar | TvSeries, Movie | Re-3arabi | Unchanged |
 | 109 | **[Adult] Chatrubate** | 4 | en | NSFW | CXXX | Unchanged |
-| 110 | **[Asian] Chikianimation** | 7 | zh | AnimeMovie, Anime | Phisher Repo | Updated (verified by candidate policy) |
+| 110 | **[Asian] Chikianimation** | 7 | zh | AnimeMovie, Anime | Phisher Repo | Unchanged |
 | 111 | **[Movies] CikavaIdeyaProvider** | 5 | uk | Cartoon, TvSeries, Movie | CakesTwix UK/UA | Unchanged |
 | 112 | **[Arabic] CimaClub** | 3 | ar | TvSeries, Movie | Re-3arabi | Unchanged |
 | 113 | **[Arabic] Cimalight** | 3 | ar | TvSeries, Movie, Anime | Re-3arabi | Unchanged |
@@ -187,7 +187,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 116 | **[Indian] Cinedoze** | 1 | hi | Movie, TvSeries | Adam Knight Custom Providers | Unchanged |
 | 117 | **[Indian] Cinefreak** | 18 | bn | Movie, TvSeries, Anime | Phisher Repo | Unchanged |
 | 118 | **[Movies] CineHdPlusProvider** | 4 | mx | TvSeries, Movie | Storm-ext Fork by redblacker8 | Unchanged |
-| 119 | **[Movies] Cinemacity** | 40 | en | Movie, TvSeries | Phisher Repo | Updated (verified by candidate policy) |
+| 119 | **[Movies] Cinemacity** | 40 | en | Movie, TvSeries | Phisher Repo | Unchanged |
 | 120 | **[Indian] Cinemaluxe** | 36 | hi | Movie, TvSeries | Adam Knight Custom Providers | Unchanged |
 | 121 | **[Arabic] Shabakaty Cinemana (🇮🇶)** | 7 | ar | TvSeries, Movie | Re-3arabi | Unchanged |
 | 122 | **[Movies] CineStream** | 487 | en | TvSeries, Movie, AsianDrama, Anime, Torrent | CSX | Unchanged |
@@ -197,7 +197,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 126 | **[Indian] CNC Verse** | 117 | ta | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
 | 127 | **[Indian] CNC Verse Mobile** | 15 | ta | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
 | 128 | **[Movies] CoaninetProvider** | 3 | uk | TvSeries | CakesTwix UK/UA | Unchanged |
-| 129 | **[Movies] Coflix** | 25 | fr | Movie, TvSeries | Phisher Repo | Updated (verified by candidate policy) |
+| 129 | **[Movies] Coflix** | 25 | fr | Movie, TvSeries | Phisher Repo | Unchanged |
 | 130 | **[Other] Contra** | 10 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 131 | **[Adult] CornHubProvider** | 3 | en | NSFW | CXXX | Unchanged |
 | 132 | **[Movies] CorsaroNero** | 4 | it | Movie, Torrent | doGior's Had Enough | Unchanged |
@@ -222,10 +222,10 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 151 | **[Movies] DocumaniaTVProvider** | 2 | es | Documentary, Movie | Storm-ext Fork by redblacker8 | Unchanged |
 | 152 | **[Movies] DocumentaryArea** | 2 | en | Documentary | cs-karma | Unchanged |
 | 153 | **[Indian] DoFlixProvider** | 35 | ta | TvSeries, Movie | CNC Repo (All Language) | Unchanged |
-| 154 | **[Asian] Donghuastream** | 25 | zh | Anime | Phisher Repo | Updated (verified by candidate policy) |
+| 154 | **[Asian] Donghuastream** | 25 | zh | Anime | Phisher Repo | Unchanged |
 | 155 | **[Asian] Donghub** | 4 | id | Anime, AnimeMovie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 156 | **[Other] Doom** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 157 | **[Indian] DoraBash** | 25 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Updated (verified by candidate policy) |
+| 157 | **[Indian] DoraBash** | 25 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
 | 158 | **[Asian] DoramasFlixProvider** | 8 | mx | AsianDrama | Storm-ext Fork by redblacker8 | Unchanged |
 | 159 | **[Asian] DoramasLatinoX** | 9 | mx | AsianDrama | cs-karma | Unchanged |
 | 160 | **[Asian] DoramasYTProvider** | 7 | mx | AsianDrama | Storm-ext Fork by redblacker8 | Unchanged |
@@ -245,14 +245,14 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 174 | **[Arabic] Eshek** | 4 | ar | TvSeries, Movie | Re-3arabi | Unchanged |
 | 175 | **[Arabic] Esheaq** | 27 | ar | Movie, TvSeries | cs-karma | Unchanged |
 | 176 | **[Arabic] Faselhd** | 7 | ar | TvSeries, Movie | Re-3arabi | Unchanged |
-| 177 | **[Indian] Fibwatch** | 20 | bn | Movie, TvSeries | Phisher Repo | Updated (verified by candidate policy) |
+| 177 | **[Indian] Fibwatch** | 20 | bn | Movie, TvSeries | Phisher Repo | Unchanged |
 | 178 | **[Asian] FilmapikProvider** | 21 | id | Movie, TvSeries, AsianDrama, Anime | TheAlyss Repo | Unchanged |
 | 179 | **[Movies] FilmBip** | 11 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 180 | **[Asian] Filmkita** | 1 | id | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 181 | **[Asian] Filmlokal** | 1 | id | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 182 | **[Movies] FilmMakinesi** | 40 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 183 | **[Movies] FilmModu** | 15 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 184 | **[Indian] Fivemovierulz** | 20 | ta | TvSeries, Movie | Phisher Repo | Updated (verified by candidate policy) |
+| 184 | **[Indian] Fivemovierulz** | 20 | ta | TvSeries, Movie | Phisher Repo | Unchanged |
 | 185 | **[Other] FlappyBird** | 8 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 186 | **[Movies] Flixlatam** | 11 | mx | Movie | cs-karma | Unchanged |
 | 187 | **[Live] Footballia** | 9 | en | Live | cs-karma | Unchanged |
@@ -271,8 +271,8 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 200 | **[Other] Game2048** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 201 | **[Movies] Gnulahd** | 14 | mx | Movie, Anime, TvSeries | cs-karma | Unchanged |
 | 202 | **[Other] GoldenAudiobook** | 36 | en | Others | CNC Repo (All Language) | Unchanged |
-| 203 | **[Other] GoldenAudiobooks** | 2 | en | Others | Phisher Repo | Updated (verified by candidate policy) |
-| 204 | **[Movies] Goojara** | 9 | en | Movie, TvSeries | Phisher Repo | Updated (verified by candidate policy) |
+| 203 | **[Other] GoldenAudiobooks** | 2 | en | Others | Phisher Repo | Unchanged |
+| 204 | **[Movies] Goojara** | 9 | en | Movie, TvSeries | Phisher Repo | Unchanged |
 | 205 | **[Anime] GoTaku** | 15 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
 | 206 | **[Movies] GuardaPlay** | 1 | it | Movie, Cartoon, Documentary | DieGon Repository | Unchanged |
 | 207 | **[Movies] GuardaSerie** | 7 | it | TvSeries, Cartoon | DieGon Repository | Unchanged |
@@ -284,7 +284,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 213 | **[Movies] HDFilmCehennemi** | 23 | tr | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 214 | **[Movies] HDFullProvider** | 5 | es | Movie, TvSeries | Storm-ext Fork by redblacker8 | Unchanged |
 | 215 | **[Indian] HDhub4u** | 57 | hi | Movie, TvSeries, Anime | Phisher Repo | Unchanged |
-| 216 | **[Indian] Hdmovie2** | 13 | hi | TvSeries, Movie | Phisher Repo | Updated (verified by candidate policy) |
+| 216 | **[Indian] Hdmovie2** | 13 | hi | TvSeries, Movie | Phisher Repo | Unchanged |
 | 217 | **[Indian] HDOProvider** | 37 | ta | Movies, TvSeries | CNC Repo (All Language) | Unchanged |
 | 218 | **[Movies] HDrezkaProvider** | 39 | ru | AsianDrama, Anime, TvSeries, Movie | CNC Repo (All Language) | Unchanged |
 | 219 | **[Adult] HentaiCity** | 1 | en | NSFW | CXXX | Unchanged |
@@ -293,13 +293,13 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 222 | **[Adult] HentaiUkrProvider** | 6 | uk | NSFW | CakesTwix UK/UA | Unchanged |
 | 223 | **[Anime] HHkungfuProvider** | 5 |  | Anime, AnimeMovie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 224 | **[Anime] HHPandaProvider** | 12 |  | Anime | MegaRepo Verified Immutable Recovery | Unchanged |
-| 225 | **[Anime] HiAnime** | 5 | en | Anime, OVA | Phisher Repo | Updated (verified by candidate policy) |
-| 226 | **[Indian] Hindmoviez** | 26 | hi | Movie, TvSeries | Phisher Repo | Updated (verified by candidate policy) |
+| 225 | **[Anime] HiAnime** | 5 | en | Anime, OVA | Phisher Repo | Unchanged |
+| 226 | **[Indian] Hindmoviez** | 26 | hi | Movie, TvSeries | Phisher Repo | Unchanged |
 | 227 | **[Adult] Hqporner** | 4 | en | NSFW | MegaRepo Verified Immutable Recovery | Unchanged |
 | 228 | **[Adult] HStream** | 2 | en | NSFW | CXXX | Unchanged |
 | 229 | **[Live] Huhu** | 7 |  | Live | DieGon Repository | Unchanged |
 | 230 | **[Asian] Idlix** | 3 | id | Movie, TvSeries | Nonton Indo | Unchanged |
-| 231 | **[Asian] IdlixProvider** | 31 | id | TvSeries, Movie, Anime, AsianDrama | Phisher Repo | Updated (verified by candidate policy) |
+| 231 | **[Asian] IdlixProvider** | 31 | id | TvSeries, Movie, Anime, AsianDrama | Phisher Repo | Unchanged |
 | 232 | **[Other] IfsaLog** | 3 | tr | NSFW | MegaRepo Verified Immutable Recovery | Unchanged |
 | 233 | **[Movies] IlCorsaroViola** | 1 | it | Movie, TvSeries, Torrent, Documentary | doGior's Had Enough | Unchanged |
 | 234 | **[Live] InatBox** | 24 | tr | Movie, TvSeries, Live | MegaRepo Verified Immutable Recovery | Unchanged |
@@ -311,9 +311,9 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 240 | **[Adult] InternetChicks** | 5 | en | NSFW | CXXX | Unchanged |
 | 241 | **[Other] InvidiousProvider** | 9 |  | Others | ReCloudStream Official Extensions | Unchanged |
 | 242 | **[Live] IPTV** | 1 |  | Live | doGior's Had Enough | Unchanged |
-| 243 | **[Live] IPTVPlayer** | 11 | hi | Live | Phisher Repo | Updated (verified by candidate policy) |
+| 243 | **[Live] IPTVPlayer** | 11 | hi | Live | Phisher Repo | Unchanged |
 | 244 | **[Live] IPTVProvider** | 9 |  | Live | MegaRepo Verified Immutable Recovery | Unchanged |
-| 245 | **[Indian] IStreamFlare** | 14 | hi | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Updated (verified by candidate policy) |
+| 245 | **[Indian] IStreamFlare** | 14 | hi | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Unchanged |
 | 246 | **[Movies] Iwatchtheoffice** | 3 | en | Movie | cs-karma | Unchanged |
 | 247 | **[Adult] ixiporn** | 17 | en | NSFW | CXXX | Unchanged |
 | 248 | **[Live] IzziGoProvider** | 18 | mx | Movie, TvSeries, Live | Storm-ext Fork by redblacker8 | Unchanged |
@@ -325,21 +325,21 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 254 | **[Adult] JAVPoint** | 14 | en | NSFW | CXXX | Unchanged |
 | 255 | **[Adult] Javtiful** | 3 | en | NSFW | CXXX | Unchanged |
 | 256 | **[Adult] Javx** | 3 | en | NSFW | CXXX | Unchanged |
-| 257 | **[Tools] Jellyfin** | 12 | en | TvSeries, Anime, Movie, Cartoon | Phisher Repo | Updated (verified by candidate policy) |
+| 257 | **[Tools] Jellyfin** | 12 | en | TvSeries, Anime, Movie, Cartoon | Phisher Repo | Unchanged |
 | 258 | **[Movies] JetFilmizle** | 41 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 259 | **[Anime] JKAnimeProvider** | 9 | mx | Anime, OVA | Storm-ext Fork by redblacker8 | Unchanged |
 | 260 | **[Other] JPFilms** | 10 | en | AsianDrama | cs-karma | Unchanged |
 | 261 | **[Movies] JustPlay** | 12 | en | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 262 | **[Adult] Kalite18** | 2 | tr | NSFW | MegaRepo Verified Immutable Recovery | Unchanged |
-| 263 | **[Indian] Kartoons** | 19 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Updated (verified by candidate policy) |
+| 263 | **[Indian] Kartoons** | 19 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
 | 264 | **[Asian] Kawanfilm** | 1 | id | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 265 | **[Movies] Kdesa** | 19 | en | Movie, TvSeries, Anime | raghav repo | Unchanged |
-| 266 | **[Anime] Kickassanime** | 31 | en | AnimeMovie, Anime, OVA | Phisher Repo | Updated (verified by candidate policy) |
+| 266 | **[Anime] Kickassanime** | 31 | en | AnimeMovie, Anime, OVA | Phisher Repo | Unchanged |
 | 267 | **[Movies] KinostrainProvider** | 3 | uk | TvSeries, Cartoon, Movie, Anime | CakesTwix UK/UA | Unchanged |
 | 268 | **[Movies] KinoTronProvider** | 20 | uk | Cartoon, TvSeries, Movie, Anime | CakesTwix UK/UA | Unchanged |
 | 269 | **[Movies] KinoVezhaProvider** | 14 | uk | Cartoon, TvSeries, Movie | CakesTwix UK/UA | Unchanged |
 | 270 | **[Other] KissKH** | 5 | en | AsianDrama | cs-karma | Unchanged |
-| 271 | **[Movies] KisskhProvider** | 31 | en | AsianDrama, TvSeries, Anime, Movie | Phisher Repo | Updated (verified by candidate policy) |
+| 271 | **[Movies] KisskhProvider** | 31 | en | AsianDrama, TvSeries, Anime, Movie | Phisher Repo | Unchanged |
 | 272 | **[Movies] KKPhimProvider** | 10 |  | Anime, TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 273 | **[Asian] KlikXXi** | 1 | id | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 274 | **[Movies] KlonTVProvider** | 25 | uk | Anime, TvSeries, Cartoon, Movie | CakesTwix UK/UA | Unchanged |
@@ -355,7 +355,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 284 | **[Movies] Latanime** | 9 | mx | Movie | cs-karma | Unchanged |
 | 285 | **[Anime] LatAnimeProvider** | 5 | mx | Anime, OVA | Storm-ext Fork by redblacker8 | Unchanged |
 | 286 | **[Asian] LayarKaca** | 18 | id | Movie, TvSeries | cs-karma | Unchanged |
-| 287 | **[Asian] LayarKacaProvider** | 11 | id | AsianDrama, TvSeries, Movie | Phisher Repo | Updated (verified by candidate policy) |
+| 287 | **[Asian] LayarKacaProvider** | 11 | id | AsianDrama, TvSeries, Movie | Phisher Repo | Unchanged |
 | 288 | **[Asian] LayarWarna** | 1 | id | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 289 | **[Movies] LibraryOfLadev** | 3 | en | Movie | Reflex Repo | Unchanged |
 | 290 | **[Other] LibriVoxAudiobook** | 36 | en | Others | CNC Repo (All Language) | Unchanged |
@@ -367,12 +367,12 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 296 | **[Adult] Longvideos** | 3 | en | NSFW | CXXX | Unchanged |
 | 297 | **[Tools] M3UPlaylistPlayerProvider** | 22 | en | Live | CNC Repo (All Language) | Unchanged |
 | 298 | **[Adult] Mangoporn** | 3 | en | NSFW | CXXX | Unchanged |
-| 299 | **[Indian] MassTamilanProvider** | 10 | ta | Music, Movie | Phisher Repo | Updated (verified by candidate policy) |
+| 299 | **[Indian] MassTamilanProvider** | 10 | ta | Music, Movie | Phisher Repo | Unchanged |
 | 300 | **[Other] MedalOfHonor** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 301 | **[Other] Megakino** | 7 | de | Movie,Anime,Cartoon | Phisher Repo | Updated (verified by candidate policy) |
+| 301 | **[Other] Megakino** | 7 | de | Movie,Anime,Cartoon | Phisher Repo | Unchanged |
 | 302 | **[Other] MegaProvider** | 2 | en |  | MegaRepo Verified Immutable Recovery | Unchanged |
 | 303 | **[Other] MetalSlugAdvance** | 7 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 304 | **[Indian] Microtv** | 4 | hi | Movie, TvSeries | Phisher Repo | Updated (verified by candidate policy) |
+| 304 | **[Indian] Microtv** | 4 | hi | Movie, TvSeries | Phisher Repo | Unchanged |
 | 305 | **[Asian] MidasXXi** | 1 | id | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 306 | **[Other] MinishCap** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 307 | **[Anime] Miruro** | 7 | en | Anime, AnimeMovie, OVA | raghav repo | Deferred: previous metadata, unverified upstream bytes |
@@ -392,13 +392,13 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 321 | **[Movies] Movix** | 35 | fr | Movie, TvSeries, Anime | cs-karma | Unchanged |
 | 322 | **[Indian] Mp4Moviez** | 3 | hi | Movie, TvSeries, NSFW | Redowan CloudStream | Unchanged |
 | 323 | **[Movies] Multimovies** | 16 | en | Movie, TvSeries, Anime | raghav repo | Unchanged |
-| 324 | **[Indian] MultiMoviesProvider** | 59 | hi | Movie, TvSeries, Anime | Phisher Repo | Updated (verified by candidate policy) |
+| 324 | **[Indian] MultiMoviesProvider** | 59 | hi | Movie, TvSeries, Anime | Phisher Repo | Unchanged |
 | 325 | **[Anime] MundoDonghuaProvider** | 4 | es | Anime, OVA, AnimeMovie | Storm-ext Fork by redblacker8 | Unchanged |
 | 326 | **[Arabic] Mycima** | 3 | ar | Movie, TvSeries, Anime, AsianDrama | Re-3arabi | Unchanged |
 | 327 | **[Other] Nebula** | 1 | en | Others | doGior's Had Enough | Unchanged |
 | 328 | **[Asian] Nekokun** | 5 | id | Anime | cs-karma | Unchanged |
 | 329 | **[Asian] Nekopoi** | 1 | id | NSFW | Nonton Indo | Unchanged |
-| 330 | **[Movies] Netcinez** | 6 | pt-br | Movie, TvSeries | Phisher Repo | Updated (verified by candidate policy) |
+| 330 | **[Movies] Netcinez** | 6 | pt-br | Movie, TvSeries | Phisher Repo | Unchanged |
 | 331 | **[Adult] NetflavProvider** | 3 |  | NSFW | CXXX | Unchanged |
 | 332 | **[Indian] NetflixMirror** | 32 | hi | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 333 | **[Movies] NetflixMirrorProvider** | 44 |  | Movie, TvSeries, AsianDrama, Anime | MegaRepo Verified Immutable Recovery | Unchanged |
@@ -412,13 +412,13 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 341 | **[Asian] Nomat** | 1 | id | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 342 | **[Adult] NoodleMagazineProvider** | 14 | en | NSFW | CXXX | Unchanged |
 | 343 | **[Movies] Novo19** | 50 | fr | TvSeries, Movie | aslafy-z Stable Replay (Beta) | Unchanged |
-| 344 | **[Movies] ObejrzyjTo** | 4 | pl | Movie, TvSeries | Phisher Repo | Updated (verified by candidate policy) |
+| 344 | **[Movies] ObejrzyjTo** | 4 | pl | Movie, TvSeries | Phisher Repo | Unchanged |
 | 345 | **[Movies] OHiTVProvider** | 2 |  | TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 346 | **[Asian] OHLI24** | 8 | ko | AsianDrama, TvSeries, Movie | Phisher Repo | Updated (verified by candidate policy) |
+| 346 | **[Asian] OHLI24** | 8 | ko | AsianDrama, TvSeries, Movie | Phisher Repo | Unchanged |
 | 347 | **[Movies] OK** | 9 | ru | Movie, TvSeries | cs-karma | Unchanged |
-| 348 | **[Anime] OnePace** | 26 | en | Anime | Phisher Repo | Updated (verified by candidate policy) |
+| 348 | **[Anime] OnePace** | 26 | en | Anime | Phisher Repo | Unchanged |
 | 349 | **[Other] OnePiece** | 16 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 350 | **[Movies] OneTouchTV** | 11 | en | AsianDrama, TvSeries | Phisher Repo | Updated (verified by candidate policy) |
+| 350 | **[Movies] OneTouchTV** | 11 | en | AsianDrama, TvSeries | Phisher Repo | Unchanged |
 | 351 | **[Movies] OnlineSerieTV** | 5 | it | Movie, TvSeries, Cartoon, Anime, Documentary | DieGon Repository | Unchanged |
 | 352 | **[Adult] Onlyjerk** | 10 | en | NSFW | CXXX | Unchanged |
 | 353 | **[Other] OnShort** | 4 | en | AsianDrama | cs-karma | Unchanged |
@@ -434,17 +434,17 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 363 | **[Movies] PelispediaProvider** | 7 | mx | TvSeries, Movie | Storm-ext Fork by redblacker8 | Unchanged |
 | 364 | **[Movies] Pelisplus4KProvider** | 13 | mx | Movie, TvSeries, AsianDrama, Anime | Storm-ext Fork by redblacker8 | Unchanged |
 | 365 | **[Movies] PelisplusHDProvider** | 14 | mx | TvSeries, Movie | Storm-ext Fork by redblacker8 | Unchanged |
-| 366 | **[Asian] Pencurimovie** | 9 | id | Movie, TvSeries | Phisher Repo | Updated (verified by candidate policy) |
+| 366 | **[Asian] Pencurimovie** | 9 | id | Movie, TvSeries | Phisher Repo | Unchanged |
 | 367 | **[Adult] Perverzija** | 7 | en | NSFW | CXXX | Unchanged |
 | 368 | **[Movies] PhimLongTiengProvider** | 12 |  | TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 369 | **[Movies] PhimMoiProvider** | 9 |  | TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 370 | **[Movies] PhimTuoiThoProvider** | 5 |  | Anime, TvSeries, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 371 | **[Indian] PikashowProvider** | 34 | ta | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
-| 372 | **[Asian] Pinoymoviepedia** | 6 | fil | Movie, TvSeries | Phisher Repo | Updated (verified by candidate policy) |
-| 373 | **[Indian] Piratexplay** | 7 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Updated (verified by candidate policy) |
+| 372 | **[Asian] Pinoymoviepedia** | 6 | fil | Movie, TvSeries | Phisher Repo | Unchanged |
+| 373 | **[Indian] Piratexplay** | 7 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
 | 374 | **[Live] PlayFyProvider** | 21 | ta | Live | CNC Repo (All Language) | Unchanged |
 | 375 | **[Live] PlayZTVProvider** | 53 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 376 | **[Asian] Pmsm** | 11 | id | Movie, TvSeries | Phisher Repo | Updated (verified by candidate policy) |
+| 376 | **[Asian] Pmsm** | 11 | id | Movie, TvSeries | Phisher Repo | Unchanged |
 | 377 | **[Other] Pokemon** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 378 | **[Adult] Porn4fans** | 5 | en | NSFW | CXXX | Unchanged |
 | 379 | **[Adult] Porngrey** | 1 | en | NSFW | CXXX | Unchanged |
@@ -457,9 +457,9 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 386 | **[Adult] PornOne** | 3 | en | NSFW | CXXX | Unchanged |
 | 387 | **[Adult] Porntrex** | 4 | en | NSFW | CXXX | Unchanged |
 | 388 | **[Other] PrinceOfPersia** | 10 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 389 | **[Live] PublicSportsIPTV** | 6 | en | Live | Phisher Repo | Updated (verified by candidate policy) |
+| 389 | **[Live] PublicSportsIPTV** | 6 | en | Live | Phisher Repo | Unchanged |
 | 390 | **[Asian] Pusatmovie** | 1 | id | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
-| 391 | **[Live] QuickIPTV** | 9 | en | Live | Phisher Repo | Updated (verified by candidate policy) |
+| 391 | **[Live] QuickIPTV** | 9 | en | Live | Phisher Repo | Unchanged |
 | 392 | **[Live] RadioIndiaProvider** | 35 | ta | Live | CNC Repo (All Language) | Unchanged |
 | 393 | **[Anime] RaghavAnime** | 101 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
 | 394 | **[Anime] RaghavAnimeKitsu** | 52 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
@@ -473,7 +473,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 402 | **[Live] FullMatchShows** | 4 | en | Movie, Others, live | Re-3arabi | Unchanged |
 | 403 | **[Live] ReplayZone** | 4 | en | Live | raghav repo | Deferred: previous metadata, unverified upstream bytes |
 | 404 | **[Anime] ReyDonghuaProvider** | 2 | mx | Anime | Storm-ext Fork by redblacker8 | Unchanged |
-| 405 | **[Indian] RingZ** | 13 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Updated (verified by candidate policy) |
+| 405 | **[Indian] RingZ** | 13 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
 | 406 | **[Movies] Rowdy** | 21 | en | Movie, TvSeries, Anime | MegaRepo Verified Immutable Recovery | Unchanged |
 | 407 | **[Indian] Rtally** | 54 | ta | Movie, TvSeries, Anime, AnimeMovie, AsianDrama | CNC Repo (All Language) | Unchanged |
 | 408 | **[Asian] Sarangfilm** | 1 | id | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
@@ -490,7 +490,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 419 | **[Movies] SezonlukDizi** | 6 | tr | TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 420 | **[Arabic] Shahid4u** | 5 | ar | TvSeries, Movie | Re-3arabi | Unchanged |
 | 421 | **[Arabic] Shahidwbas** | 2 | ar | TvSeries, Movie | Re-3arabi | Unchanged |
-| 422 | **[Movies] ShowBox** | 32 | en | AsianDrama, Anime, TvSeries, Movie | Phisher Repo | Updated (verified by candidate policy) |
+| 422 | **[Movies] ShowBox** | 32 | en | AsianDrama, Anime, TvSeries, Movie | Phisher Repo | Unchanged |
 | 423 | **[Movies] SimklProvider** | 2 | en | AnimeMovie, Anime, OVA, TvSeries, Movie, Documentary, Cartoon | doGior's Had Enough | Unchanged |
 | 424 | **[Movies] SimpsonsUATvProvider** | 10 | uk | Cartoon, TvSeries | CakesTwix UK/UA | Unchanged |
 | 425 | **[Movies] SinemaCX** | 18 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
@@ -507,16 +507,16 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 436 | **[Movies] StreamingCommunity** | 54 | it | TvSeries, Movie, Documentary, Cartoon | DieGon Repository | Unchanged |
 | 437 | **[Movies] StreamPlay** | 687 | en | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Unchanged |
 | 438 | **[Tools] Stremio** | 14 | it | TvSeries, Movie | DieGon Repository | Unchanged |
-| 439 | **[Tools] StremioAddon** | 24 | en | TvSeries, Movie, Torrent | Phisher Repo | Updated (verified by candidate policy) |
+| 439 | **[Tools] StremioAddon** | 24 | en | TvSeries, Movie, Torrent | Phisher Repo | Unchanged |
 | 440 | **[Tools] StremioProvider** | 7 |  | TvSeries, Anime, Movie | MegaRepo Verified Immutable Recovery | Unchanged |
-| 441 | **[Tools] StremioX** | 33 | en | TvSeries, Movie | Phisher Repo | Updated (verified by candidate policy) |
+| 441 | **[Tools] StremioX** | 33 | en | TvSeries, Movie | Phisher Repo | Unchanged |
 | 442 | **[Tools] SubscriptionManager** | 18 |  | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
 | 443 | **[Anime] Subsplease** | 4 | en | Anime | cs-karma | Unchanged |
 | 444 | **[Movies] Supercartoons** | 3 | en | Cartoon | cs-karma | Unchanged |
 | 445 | **[Movies] SuperFilmGeldi** | 22 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 446 | **[Adult] SuperJav** | 7 | en | NSFW | CXXX | Unchanged |
 | 447 | **[Other] SuperMario** | 14 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 448 | **[Movies] SuperStream** | 62 | en | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Updated (verified by candidate policy) |
+| 448 | **[Movies] SuperStream** | 62 | en | AsianDrama, TvSeries, Anime, Movie, Cartoon, AnimeMovie | Phisher Repo | Unchanged |
 | 449 | **[Adult] SxyPrn** | 8 | en | NSFW | CXXX | Unchanged |
 | 450 | **[Tools] SyncPlugin** | 5 | uk | Others | CakesTwix UK/UA | Unchanged |
 | 451 | **[Other] Cross-Device Sync** | 9 |  |  | MegaRepo Verified Immutable Recovery | Unchanged |
@@ -536,12 +536,12 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 465 | **[Adult] TollyPro** | 26 | hi | NSFW | CXXX | Unchanged |
 | 466 | **[Other] TombRaider** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 467 | **[Indian] ToonHub** | 12 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
-| 468 | **[Indian] Toonstream** | 16 | hi | AnimeMovie, Anime, Cartoon, TvSeries, Movie | Phisher Repo | Updated (verified by candidate policy) |
+| 468 | **[Indian] Toonstream** | 16 | hi | AnimeMovie, Anime, Cartoon, TvSeries, Movie | Phisher Repo | Unchanged |
 | 469 | **[Indian] ToonTales** | 5 | hi | Cartoon | Phisher Repo | Unchanged |
 | 470 | **[Indian] Topcartoons** | 5 | hi | Cartoon | Phisher Repo | Unchanged |
 | 471 | **[Arabic] TopCinema** | 2 | ar | Movie, tvTypes | Re-3arabi | Unchanged |
-| 472 | **[Movies] Topstreamfilm** | 10 | de | Movie, TvSeries | Phisher Repo | Updated (verified by candidate policy) |
-| 473 | **[Movies] TorraStream** | 107 | en | Movie, Torrent, AsianDrama, TvSeries, Anime | Phisher Repo | Updated (verified by candidate policy) |
+| 472 | **[Movies] Topstreamfilm** | 10 | de | Movie, TvSeries | Phisher Repo | Unchanged |
+| 473 | **[Movies] TorraStream** | 107 | en | Movie, Torrent, AsianDrama, TvSeries, Anime | Phisher Repo | Unchanged |
 | 474 | **[Tools] Torrentio** | 9 | it | Movie, TvSeries, Torrent, Documentary | DieGon Repository | Unchanged |
 | 475 | **[Movies] TorrentsV1** | 22 | en | Anime, AnimeMovie, OVA, Movie, TvSeries, Torrent | MegaRepo Verified Immutable Recovery | Unchanged |
 | 476 | **[Anime] TRanimaci** | 17 | tr | Anime | MegaRepo Verified Immutable Recovery | Unchanged |
@@ -607,9 +607,9 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 536 | **[Movies] YoTurkish** | 5 | en | TvSeries | cs-karma | Unchanged |
 | 537 | **[Other] YouTube** | 15 |  | Others | doGior's Had Enough | Unchanged |
 | 538 | **[Live] YoutubeProvider** | 1 |  | Other, Live, TvSeries | ReCloudStream Official Extensions | Unchanged |
-| 539 | **[Movies] YTS** | 13 | en | Movie, Torrent | Phisher Repo | Updated (verified by candidate policy) |
+| 539 | **[Movies] YTS** | 13 | en | Movie, Torrent | Phisher Repo | Unchanged |
 | 540 | **[Live] ZDF** | 1 | de | Movie, TvSeries, Live, Documentary | Bnyro German Providers (reviewed pins) | Unchanged |
-| 541 | **[Indian] ZDKSerials** | 3 | hi | TvSeries | Phisher Repo | Updated (verified by candidate policy) |
+| 541 | **[Indian] ZDKSerials** | 3 | hi | TvSeries | Phisher Repo | Unchanged |
 | 542 | **[Other] Zelda** | 8 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
 | 543 | **[Indian] Zinkmovies** | 12 | hi | Movie, TvSeries, Anime | Phisher Repo | Unchanged |
 
@@ -622,7 +622,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | AniKoto | CNC Repo (All Language) v12 | Phisher Repo v9 (lower version) |
 | Anilight | Phisher Repo v6 | raghav repo v2 (lower version) |
 | AnimeciX | MegaRepo Verified Immutable Recovery v21 | Turkish Providers Repository \| @KekikAkademi v21 (lower source priority) |
-| Animedubhindi | Phisher Repo v14 | Desi Extensions v5 (lower version) |
+| Animedubhindi | Phisher Repo v18 | Desi Extensions v5 (lower version) |
 | AnimeHayProvider | MegaRepo Verified Immutable Recovery v11 | Vietnamese CloudStream Index v11 (lower source priority) |
 | AnimeTH | raghav repo v7 | MegaRepo Verified Immutable Recovery v1 (lower version) |
 | AnimeUnity | doGior's Had Enough v30 | DieGon Repository v21 (lower version) |
