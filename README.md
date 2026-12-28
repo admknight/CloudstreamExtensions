@@ -151,8 +151,8 @@ The top 5 in each group, chosen automatically and refreshed with each catalog up
 | # | Extension | Section | Author | Last update | Score |
 | ---: | --- | --- | --- | --- | ---: |
 | 1 | **Hindmoviez** | Indian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 28 Dec 2026 | 82 |
-| 2 | **AnimeDekhoProvider** | Indian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 28 Dec 2026 | 80 |
-| 3 | **StreamHubOne** | Indian | [faisal0786](https://github.com/faisal0786/desi) | 22 Dec 2026 | 80 |
+| 2 | **StreamHubOne** | Indian | [faisal0786](https://github.com/faisal0786/desi) | 22 Dec 2026 | 80 |
+| 3 | **AnimeDekhoProvider** | Indian | [phisher98](https://github.com/phisher98/cloudstream-extensions-phisher) | 28 Dec 2026 | 80 |
 | 4 | **Netmirror** | Indian | [sushan64](https://github.com/sushan64/netmirror-extension) | 10 Nov 2026 | 79 |
 | 5 | **The Movie Flix** | Indian | [faisal0786](https://github.com/faisal0786/desi) | 13 Dec 2026 | 70 |
 
@@ -229,7 +229,7 @@ The top 5 in each group, chosen automatically and refreshed with each catalog up
 
 ## 📊 Current dashboard
 
-Last successful refresh: **2026-12-28 17:29:13 UTC**
+Last successful refresh: **2026-12-28 18:24:33 UTC**
 
 | Available | Package failures | Active sources | Failed sources | Added | Updated | Removed |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |

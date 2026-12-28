@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28 17:29:13 UTC",
+  "generatedAt": "2026-12-28 18:24:33 UTC",
   "maintainer": "Adam Knight",
   "shortcode": "admknight",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
@@ -12484,7 +12484,7 @@
       "fallbackAssessment": "candidate removal requires explicit review"
     }
   ],
-  "originalSourceReportDigest": "3e89f032e6af9b529bc72ed8977295bfc66cab41fba77dcee662bea1238463f4",
+  "originalSourceReportDigest": "11a99d70c7146f01501a21b5b889c1d8ed13c2e6e3253ed0aa2b9833ed03ba78",
   "inputSnapshotDigests": {
     "candidate": "771b33606d9d78362ea50804d7cf86e1c17166d81e4f001f86bbafb66c3f41d8",
     "previous": "11aa089e100cfa1e90733bdd432825473c1e300478f24d96d016753348c46117",
