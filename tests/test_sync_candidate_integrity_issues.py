@@ -190,5 +190,23 @@ class OriginTests(unittest.TestCase):
             validate_origin(self.valid(),"admknight/CloudstreamExtensions",42)
 
 
+class IdenticalFileTests(unittest.TestCase):
+    def run_sync(self, issues):
+        data, calls = report(), []
+        data["quarantineIncidents"][0]["identicalToPublished"] = True
+        def runner(args):
+            calls.append(args[2])
+            return json.dumps(issues) if args[2] == "list" else ""
+        return candidate.sync(data, verification(), 37970591208, runner), calls
+
+    def test_no_issue_is_opened_or_reopened(self):
+        self.assertEqual(self.run_sync([]), ([], ["list"]))
+        self.assertEqual(self.run_sync([old_issue(candidate.MANAGED, closed=True)]), ([], ["list"]))
+
+    def test_open_issue_evidence_is_refreshed(self):
+        result, calls = self.run_sync([old_issue(candidate.MANAGED)])
+        self.assertEqual((result[0]["action"], calls), ("updated", ["list", "edit"]))
+
+
 if __name__=="__main__":
     unittest.main()

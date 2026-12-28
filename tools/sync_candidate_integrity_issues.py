@@ -117,6 +117,13 @@ def sync(review, verification, run_id, runner=run):
     if type(run_id) is not int or run_id <= 0:
         raise ValueError("Invalid workflow run id")
     findings = validate(review, verification)
+    # Upstream still lists the exact file we publish: nothing to investigate. Keep an
+    # open issue's evidence current so the verified resolver can close it, but
+    # never open or reopen one for it.
+    identical = {
+        str(row.get("plugin") or "").strip().casefold()
+        for row in review["quarantineIncidents"] if row.get("identicalToPublished") is True
+    }
     known = index_managed(list_issues(runner, REPO, "all"), MANAGED)
     result = []
     for finding in findings:
@@ -126,6 +133,9 @@ def sync(review, verification, run_id, runner=run):
         title = "[Integrity] " + identity
         evidence = _evidence(finding, run_id)
         existing = known.get(title)
+        if (finding["plugin"].strip().casefold() in identical
+                and (not existing or existing.get("state") == "CLOSED")):
+            continue
         if existing:
             number = str(existing["number"])
             original = str(existing.get("body") or "")

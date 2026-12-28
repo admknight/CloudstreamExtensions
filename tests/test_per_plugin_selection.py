@@ -256,5 +256,35 @@ class PerPluginSelectionTests(unittest.TestCase):
         self.assertFalse(report["automaticPublicationAuthorized"])
 
 
+class IdenticalToPublishedTests(unittest.TestCase):
+    def incident(self, new, *, source="test", contents=b"original"):
+        old = item(url=PIN + "Alpha.cs3")
+        others = [item(name="P" + str(i)) for i in range(50)]
+        storage = {p["url"]: b"original" for p in [old, *others]}
+        storage[new["url"]] = contents
+        _, _, summary, _ = build_preview(
+            [new, *others], [old, *others],
+            provenance([new], source) + provenance(others), provenance([old, *others]),
+            [], checker=verifier(storage), workers=2)
+        return next(r for r in summary["incidents"] if r["plugin"] == "alpha")
+
+    def test_same_file_at_moving_address_is_marked(self):
+        row = self.incident(item())
+        self.assertEqual(row["disposition"], "retained_immutable_previous")
+        self.assertIs(row["identicalToPublished"], True)
+
+    def test_any_real_difference_is_not_marked(self):
+        down = item()
+        down["status"] = 0
+        for new, options in (
+                (item(version=2), {}), (down, {}), (item(), {"source": "other"}),
+                (item(contents=b"modified"), {"contents": b"modified"}),
+                (item(), {"contents": b"tampered"}),
+                (item(source_hash=False), {}),
+                (item(url="https://raw.githubusercontent.com/evil/example/builds/Alpha.cs3"), {})):
+            with self.subTest(new=new, options=options):
+                self.assertIs(self.incident(new, **options)["identicalToPublished"], False)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -22,6 +22,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 from audit_package_integrity import DIGEST_RE, plugin_identity, verify_package
+from guarded_candidate_issue_evidence import matches_pinned_source
 from verify_candidate_integrity import gate, index_plugins, read_list, source_index
 from verified_immutable_fallback import validated_recovery_locks, restore_previous_from_lock
 
@@ -47,6 +48,23 @@ def immutable_package_url(url):
         and GIT_SHA.fullmatch(components[2]) is not None
         and all(components[3:])
         and components[-1].lower().endswith(".cs3")
+    )
+
+
+def identical_to_published(entry, earlier, new_source, old_source, failure):
+    """True when upstream still lists the very file we publish from a commit pin.
+
+    Only the address differs, so the hold is bookkeeping and not an incident.
+    """
+    return bool(
+        earlier and new_source and new_source == old_source
+        and failure.get("verification") == "hash_verified"
+        and all(entry.get(f) == earlier.get(f) for f in ("version", "status", "fileSize"))
+        and failure.get("actualFileSize") == earlier.get("fileSize")
+        and str(entry.get("fileHash") or "").lower()
+            == str(earlier.get("fileHash") or "").lower()
+            == str(failure.get("actualFileHash") or "").lower() != ""
+        and matches_pinned_source(entry.get("url"), earlier.get("url"))
     )
 
 
@@ -187,6 +205,8 @@ def build_preview(candidate, previous, candidate_provenance,
             "fallbackVerified": held,
             "fallbackPin": pinned_entry.get("url") if held else None,
             "fallbackThroughRecoveryLock": pinned_lock_used,
+            "identicalToPublished": held and identical_to_published(
+                entry, earlier, new_sources[key], old_sources.get(key), failure),
         })
     # A disappearance from the candidate is not an integrity-approved removal.
     # It appears only in the preview's exception ledger.

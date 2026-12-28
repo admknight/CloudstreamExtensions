@@ -15,7 +15,7 @@ DIGEST = re.compile(r"^sha256-[a-fA-F0-9]{64}$")
 COMMIT = re.compile(r"^[a-fA-F0-9]{40}$")
 
 
-def _matches_pinned_source(original_url, pinned_url):
+def matches_pinned_source(original_url, pinned_url):
     origin = urlparse(str(original_url or ""))
     selected = urlparse(str(pinned_url or ""))
     if any(x.scheme != "https" or x.netloc != "raw.githubusercontent.com"
@@ -70,7 +70,7 @@ def issue_candidate_resolution(body, plugin, provenance):
         or (candidate.get("declaredFileSize") is not None
             and candidate["declaredFileSize"] != size)
         or provenance.get("packageUrl") != plugin.get("url")
-        or not _matches_pinned_source(candidate.get("candidateUrl"), plugin.get("url"))
+        or not matches_pinned_source(candidate.get("candidateUrl"), plugin.get("url"))
     ):
         return False, "blocked_candidate_not_independently_published"
     return True, "exact_candidate_version_sha256_immutable_published"
