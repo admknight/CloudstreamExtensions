@@ -17,6 +17,7 @@ from audit_package_integrity import DIGEST_RE, plugin_identity
 from plan_integrity_recovery import issue_key
 from guarded_candidate_issue_evidence import issue_candidate_resolution, matches_pinned_source
 from issue_inventory import list_issues
+from validate_guarded_post_publish import newer_policy_release
 
 REPO = "admknight/CloudstreamExtensions"
 MANAGED = "<!-- megarepo-integrity:managed -->"
@@ -195,7 +196,9 @@ def validate_proven_resolution(audit, guarded_verdict, report, plugins, provenan
             )
             if not (key in deferred or
                     (field == "metadataDrift" and key in prior_pinned)
-                    or documented_policy_url_drift):
+                    or documented_policy_url_drift
+                    # Known and harmless, but the plugin stays ineligible below.
+                    or (field == "metadataDrift" and newer_policy_release(row, policy.get(key)))):
                 raise ValueError("Unexpected unapproved post-publication discrepancy")
             differences = row.get("differences")
             address_only = (

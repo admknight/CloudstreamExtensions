@@ -230,6 +230,38 @@ class ResolutionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"Unexpected unapproved"):
             validate_proven_resolution(audit,verdict,report,plugins,provenance)
 
+    def test_newer_release_after_the_build_only_keeps_its_own_issue_open(self):
+        def data(**changes):
+            audit, verdict, report, plugins, provenance = fixture()
+            original = plugins[1]["url"]
+            url = "https://raw.githubusercontent.com/demo/repo/" + "b"*40 + "/P1.cs3"
+            plugins[1]["url"] = provenance[1]["packageUrl"] = url
+            old, new = "sha256-" + "a"*64, "sha256-" + "c"*64
+            report["trustedPolicyUpgrades"] = [{
+                "authorizationKind": "trusted_upstream_policy_v1",
+                "plugin": "p1", "sourceId": "demo", "url": url, "originalUrl": original,
+                "version": 1, "fileSize": 10, "fileHash": old,
+                "pinnedIndexVerified": True, "separateBytesVerified": True,
+                "immutableCommit": "b"*40}]
+            verdict["trustedPolicyUpgrades"] = ["p1"]
+            verdict["knownAuditAnomalyCount"] = 3
+            audit["metadataDrift"].append({
+                "plugin": "P1", "sourceId": "demo", "problem": "stale_metadata",
+                "differences": {"url": {"published": url, "upstream": original},
+                                "version": {"published": 1, "upstream": 2},
+                                "fileHash": {"published": old, "upstream": new}, **changes}})
+            return audit, verdict, report, plugins, provenance
+        eligible = validate_proven_resolution(*data())
+        self.assertNotIn("p1", eligible)
+        self.assertIn("p3", eligible)
+        for unsafe in ({"version": {"published": 1, "upstream": 1}},
+                       {"version": {"published": 2, "upstream": 3}},
+                       {"fileHash": {"published": "sha256-" + "d"*64, "upstream": "sha256-" + "c"*64}},
+                       {"url": {"published": "other", "upstream": "other"}},
+                       {"status": {"published": 1, "upstream": 0}}):
+            with self.subTest(unsafe), self.assertRaisesRegex(ValueError, "Unexpected unapproved"):
+                validate_proven_resolution(*data(**unsafe))
+
     def test_completed_clean_report_resolves_all_hashed_plugins(self):
         data=fixture()
         data[0]["metadataDrift"]=[]

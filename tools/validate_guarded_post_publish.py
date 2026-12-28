@@ -10,6 +10,27 @@ import json
 from pathlib import Path
 
 
+def newer_policy_release(entry, approved_pin):
+    """True when the author shipped a newer version after our verified pin.
+
+    The published pin must still match its approval exactly. The newer version
+    is untrusted and stays unpublished.
+    """
+    delta = entry.get("differences")
+    if (approved_pin is None or entry.get("problem") != "stale_metadata"
+            or not isinstance(delta, dict)
+            or not all(isinstance(value, dict) for value in delta.values())
+            or not {"url", "version", "fileHash"} <= set(delta) <= {"url", "version", "fileSize", "fileHash"}):
+        return False
+    upstream = delta["version"].get("upstream")
+    return (
+        delta["url"].get("upstream") == approved_pin["originalUrl"]
+        and all(delta[f].get("published") == approved_pin[f] for f in delta)
+        and type(upstream) is int and type(approved_pin["version"]) is int
+        and upstream > approved_pin["version"]
+    )
+
+
 def validate_post_publish(audit, report, plugins, provenance):
     if not all(isinstance(x, dict) for x in (audit, report)):
         raise ValueError("Missing independent audit / production report")
@@ -132,25 +153,7 @@ def validate_post_publish(audit, report, plugins, provenance):
                 and entry["differences"]["url"].get("published") == approved_pin["url"]
                 and entry["differences"]["url"].get("upstream") == approved_pin["originalUrl"]
             )
-            newer_upstream = False
-            if (field == "metadataDrift" and approved_pin is not None
-                    and entry.get("problem") == "stale_metadata"
-                    and isinstance(entry.get("differences"), dict)):
-                delta = entry["differences"]
-                version = delta.get("version") if isinstance(delta.get("version"), dict) else {}
-                newer_upstream = (
-                    {"url", "version", "fileHash"} <= set(delta)
-                    and set(delta) <= {"url", "version", "fileSize", "fileHash"}
-                    and all(isinstance(delta[f], dict) for f in delta)
-                    and delta["url"].get("published") == approved_pin["url"]
-                    and delta["url"].get("upstream") == approved_pin["originalUrl"]
-                    and version.get("published") == approved_pin["version"]
-                    and type(version.get("upstream")) is int
-                    and type(approved_pin["version"]) is int
-                    and version["upstream"] > approved_pin["version"]
-                    and all(delta[f].get("published") == approved_pin[f]
-                            for f in ("fileSize", "fileHash") if f in delta)
-                )
+            newer_upstream = field == "metadataDrift" and newer_policy_release(entry, approved_pin)
             if (key in allowed or (field == "metadataDrift" and key in prior_pinned)
                     or exact_url_only or newer_upstream):
                 known.append({"plugin": key, "category": field})
