@@ -108,7 +108,59 @@ def promote(candidate, previous, candidate_provenance, previous_provenance,
         str(row.get("plugin") or row.get("originalName") or "").strip().casefold(): i
         for i, row in enumerate(pinned_provenance)
     }
-    cache = {}
+    revisions, indexes = {}, {}
+
+    def publisher_index(pair, revision):
+        """The publisher's plugin list exactly as it was at one commit."""
+        url = f"https://raw.githubusercontent.com/{pair[0]}/{pair[1]}/{revision}/plugins.json"
+        if url not in indexes:
+            index = fetch_index(url)
+            if not isinstance(index, list):
+                raise ValueError("pinned publisher index is not a plugin array")
+            indexes[url] = index_plugins(index)
+        return url, indexes[url]
+
+    def current_revision(source_id, pair):
+        if source_id not in revisions:
+            try:
+                revision = resolve(pair[0], pair[1], "builds", token)
+                if not isinstance(revision, str) or COMMIT.fullmatch(revision) is None:
+                    raise ValueError("publisher revision is not an immutable Git commit")
+                revisions[source_id] = revision.lower()
+            except Exception as exc:
+                revisions[source_id] = exc
+        if isinstance(revisions[source_id], Exception):
+            raise revisions[source_id]
+        return revisions[source_id]
+
+    def check_listing(pair, revision, key, item):
+        url, lookup = publisher_index(pair, revision)
+        original = lookup.get(key)
+        if not isinstance(original, dict):
+            raise ValueError("plugin missing in commit-pinned publisher index")
+        norm = lambda value: str(value or "").replace(" ", "%20")
+        if (norm(original.get("url")) != norm(item.get("url"))
+                or any(original.get(field) != item.get(field)
+                       for field in ("version", "fileSize", "status"))
+                or str(original.get("fileHash") or "").lower() != item["fileHash"].lower()):
+            raise ValueError("publisher pinned index disagrees with candidate metadata")
+        return url
+
+    def superseded_item(pair, record, key, item):
+        """Rebuild an older version from the commit where we first saw it."""
+        if not record["commit"]:
+            raise ValueError(f"v{record['version']} was replaced before its commit was recorded")
+        if any(field.startswith("jar") for field in item):
+            raise ValueError("a superseded version with a separate JAR needs manual review")
+        original = publisher_index(pair, record["commit"])[1].get(key)
+        if (not isinstance(original, dict) or original.get("version") != record["version"]
+                or str(original.get("fileHash") or "").lower() != record["fileHash"].lower()
+                or type(original.get("fileSize")) is not int or original["fileSize"] <= 0):
+            raise ValueError(f"v{record['version']} does not match the recorded release")
+        return {**copy.deepcopy(item), "version": original["version"],
+                "fileSize": original["fileSize"], "fileHash": original["fileHash"]}
+
+    superseded = []
     approvals, skipped, held = [], [], []
     for key, item in current.items():
         source = current_src[key]
@@ -146,60 +198,56 @@ def promote(candidate, previous, candidate_provenance, previous_provenance,
                    != tuple(x.lower() for x in pair)):
             skipped.append({"plugin": key, "reason": "package URL is outside registered publisher builds branch"})
             continue
+        choices = [None]
         if waiting is not None:
-            reason = waiting.hold_reason(key, source_id, item)
+            try:
+                commit = current_revision(source_id, pair)
+                check_listing(pair, commit, key, item)
+            except Exception:
+                commit = None  # The clock still starts; a later run can add it.
+            choices = waiting.observe(key, source_id, item, commit=commit,
+                                      published=prior["version"])
+            reason = waiting.reason(key, item)
             if reason:
                 held.append({"plugin": key, "sourceId": source_id,
                              "version": item["version"], "reason": reason})
                 continue
-        try:
-            if source_id not in cache:
-                revision = resolve(pair[0], pair[1], "builds", token)
-                if not isinstance(revision, str) or COMMIT.fullmatch(revision) is None:
-                    raise ValueError("publisher revision is not an immutable Git commit")
-                pinned_index_url = (
-                    f"https://raw.githubusercontent.com/{pair[0]}/{pair[1]}/"
-                    f"{revision.lower()}/plugins.json"
-                )
-                index = fetch_index(pinned_index_url)
-                if not isinstance(index, list):
-                    raise ValueError("pinned publisher index is not a plugin array")
-                lookup = index_plugins(index)
-                cache[source_id] = (revision.lower(), pinned_index_url, lookup)
-            revision, pinned_index_url, lookup = cache[source_id]
-            original = lookup.get(key)
-            if not isinstance(original, dict):
-                raise ValueError("plugin missing in commit-pinned publisher index")
-            norm = lambda value: str(value or "").replace(" ", "%20")
-            if (norm(original.get("url")) != norm(item.get("url"))
-                    or any(original.get(field) != item.get(field)
-                           for field in ("version", "fileSize", "status"))
-                    or str(original.get("fileHash") or "").lower()
-                       != item["fileHash"].lower()):
-                raise ValueError("publisher pinned index disagrees with candidate metadata")
-            pinned = copy.deepcopy(item)
-            pinned["url"] = pinned_url(info, revision)
-            if not _verified(checker(item), item):
-                raise ValueError("mutable source binary failed independent SHA-256 verification")
-            if not _verified(checker(pinned), pinned):
-                raise ValueError("commit-pinned binary failed separate SHA-256 verification")
+        for record in choices:
+            newest = record is None or record["version"] == item["version"]
+            try:
+                chosen = item if newest else superseded_item(pair, record, key, item)
+                revision = current_revision(source_id, pair) if newest else record["commit"]
+                pinned_index_url = check_listing(pair, revision, key, chosen)
+                pinned = copy.deepcopy(chosen)
+                pinned["url"] = pinned_url(info, revision)
+                if newest and not _verified(checker(item), item):
+                    raise ValueError("mutable source binary failed independent SHA-256 verification")
+                if not _verified(checker(pinned), pinned):
+                    raise ValueError("commit-pinned binary failed separate SHA-256 verification")
+            except Exception as exc:
+                skipped.append({"plugin": key, "reason": f"{type(exc).__name__}: {exc}"})
+                continue
             pinned_origin = copy.deepcopy(source)
             pinned_origin["packageUrl"] = pinned["url"]
+            if "selectedVersion" in pinned_origin:
+                pinned_origin["selectedVersion"] = pinned["version"]
             pinned_catalog[located[key]] = pinned
             pinned_provenance[located_source[key]] = pinned_origin
             approvals.append({
                 "authorizationKind": POLICY_KIND, "plugin": key,
                 "sourceId": source_id, "sourceRepository": repo_definition["repo"],
                 "originalUrl": item["url"], "url": pinned["url"],
-                "version": item["version"], "fileSize": item["fileSize"],
-                "fileHash": item["fileHash"], "immutableCommit": revision,
+                "version": pinned["version"], "fileSize": pinned["fileSize"],
+                "fileHash": pinned["fileHash"], "immutableCommit": revision,
                 "pinnedIndexUrl": pinned_index_url,
                 "pinnedIndexVerified": True, "separateBytesVerified": True,
             })
+            if not newest:
+                superseded.append({"plugin": key, "version": pinned["version"],
+                                   "publisherVersion": item["version"]})
             if waiting is not None:
                 waiting.mark_released()
-        except Exception as exc:
-            skipped.append({"plugin": key, "reason": f"{type(exc).__name__}: {exc}"})
+            break
     if len(approvals) != len({p["plugin"] for p in approvals}):
         raise ValueError("Duplicated trusted update approvals")
     return pinned_catalog, pinned_provenance, approvals, {
@@ -209,6 +257,7 @@ def promote(candidate, previous, candidate_provenance, previous_provenance,
         "promoted": [x["plugin"] for x in approvals],
         "skipped": skipped,
         "held": held,
+        "releasedBehindPublisher": superseded,
         "manualReviewStillRequiredForUnprovenChanges": True,
         "publisherBuildAuthenticityGuaranteed": False,
     }
