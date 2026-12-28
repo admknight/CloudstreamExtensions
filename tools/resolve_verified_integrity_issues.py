@@ -15,11 +15,31 @@ from pathlib import Path
 
 from audit_package_integrity import DIGEST_RE, plugin_identity
 from plan_integrity_recovery import issue_key
-from guarded_candidate_issue_evidence import issue_candidate_resolution
+from guarded_candidate_issue_evidence import issue_candidate_resolution, matches_pinned_source
 from issue_inventory import list_issues
 
 REPO = "admknight/CloudstreamExtensions"
 MANAGED = "<!-- megarepo-integrity:managed -->"
+# Each closure posts a comment. Stay inside the job timeout and GitHub's limits
+# on creating content; the next run continues with the rest.
+MAX_CLOSURES_PER_RUN = 100
+
+
+def _identical_to_published(incident, entry, origin):
+    """Recheck the build's claim that upstream lists the exact published file."""
+    return (
+        incident.get("identicalToPublished") is True
+        and incident.get("disposition") == "retained_immutable_previous"
+        and incident.get("fallbackVerified") is True
+        and incident.get("fallbackPin") == entry.get("url")
+        and incident.get("observedVerification") == "hash_verified"
+        and incident.get("candidateSourceId") == incident.get("previousSourceId")
+            == origin.get("sourceId")
+        and incident.get("observedActualSize") == entry.get("fileSize")
+        and str(incident.get("observedActualSHA256") or "").lower()
+            == str(entry.get("fileHash") or "").lower()
+        and matches_pinned_source(incident.get("candidateUrl"), entry.get("url"))
+    )
 
 
 def _identity_index(items, *, provenance=False):
@@ -148,6 +168,11 @@ def validate_proven_resolution(audit, guarded_verdict, report, plugins, provenan
         policy[key] = row
     if guarded_verdict.get("trustedPolicyUpgrades", []) != sorted(policy):
         raise ValueError("Guarded verdict and publisher-policy upgrade identities differ")
+    identical = {
+        key for row in quarantine
+        for key in [str(row.get("plugin") or "").strip().casefold()]
+        if key in entries and _identical_to_published(row, entries[key], origins[key])
+    }
     anomalies = set()
     all_problems = []
     for field in ("metadataDrift", "packageProblems"):
@@ -172,7 +197,16 @@ def validate_proven_resolution(audit, guarded_verdict, report, plugins, provenan
                     (field == "metadataDrift" and key in prior_pinned)
                     or documented_policy_url_drift):
                 raise ValueError("Unexpected unapproved post-publication discrepancy")
-            anomalies.add(key)
+            differences = row.get("differences")
+            address_only = (
+                field == "metadataDrift" and key in identical
+                and row.get("problem") == "stale_metadata"
+                and isinstance(differences, dict) and set(differences) == {"url"}
+                and differences["url"].get("published") == entries[key]["url"]
+                and matches_pinned_source(differences["url"].get("upstream"), entries[key]["url"])
+            )
+            if not address_only:
+                anomalies.add(key)
             all_problems.append((field,key))
     if (
         guarded_verdict.get("knownAuditAnomalyCount") != len(all_problems)
@@ -180,12 +214,12 @@ def validate_proven_resolution(audit, guarded_verdict, report, plugins, provenan
         or guarded_verdict.get("fullAuditPassed") != (audit.get("pass") is True)
     ):
         raise ValueError("Guarded audit verdict does not match underlying findings")
-    if audit.get("pass") is True and (anomalies or deferred):
+    if audit.get("pass") is True and (all_problems or deferred):
         raise ValueError("Passing audit contains known unresolved problems")
 
     eligible = []
     for key, entry in entries.items():
-        if key in anomalies or key in deferred or key in candidate_holds:
+        if key in anomalies or key in deferred or key in candidate_holds - identical:
             continue
         digest = entry.get("fileHash")
         length = entry.get("fileSize")
@@ -223,6 +257,7 @@ def resolve(audit, guarded_verdict, report, plugins, provenance, *,
     managed_seen = 0
     catalogue = _identity_index(plugins)
     sources = _identity_index(provenance, provenance=True)
+    limit_reached = False
     for row in issues:
         if not isinstance(row, dict):
             continue
@@ -244,13 +279,16 @@ def resolve(audit, guarded_verdict, report, plugins, provenance, *,
             if not verified:
                 skipped.append({"issue": number, "plugin": key, "reason": reason})
                 break
+            if len(actions) >= MAX_CLOSURES_PER_RUN:
+                limit_reached = True
+                break
             note = (
                 "**Automated static integrity-resolution evidence:** "
                 f"The complete post-publication audit [run {verifier_run_id}]"
                 f"(https://github.com/{REPO}/actions/runs/{verifier_run_id}) "
                 "checked every published package and source index. This plugin "
-                "is no longer on the guarded deferred list, no metadata or "
-                "binary discrepancy is reported for it, and its published "
+                "is not on the guarded deferred list, no version, status or "
+                "binary difference from its source is reported, and its published "
                 "SHA-256 and file size were independently verified. "
                 "Published version: " + str(catalogue[key].get("version")) + "; "
                 "published size: " + str(catalogue[key]["fileSize"]) + " bytes; "
@@ -278,6 +316,7 @@ def resolve(audit, guarded_verdict, report, plugins, provenance, *,
             "closedIssues": [] if dry_run else actions,
             "dryRunEligibleIssueClosures": actions if dry_run else [],
             "heldByUnmatchedCandidateEvidence": skipped,
+            "closureLimitReached": limit_reached,
             "openIncidentsNotClosed": True, "runId": verifier_run_id,
             "mode": "READ_ONLY_PLAN" if dry_run else "VERIFIED_AUTOMATIC_CLOSURE"}
 

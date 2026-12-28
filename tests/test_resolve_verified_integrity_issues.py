@@ -326,5 +326,55 @@ class ResolutionTests(unittest.TestCase):
             resolve(*fixture(),verifier_run_id=0,runner=lambda x:"[]")
 
 
+class IdenticalToPublishedTests(unittest.TestCase):
+    PINNED = "https://raw.githubusercontent.com/demo/repo/" + "b"*40 + "/P0.cs3"
+    MOVING = "https://raw.githubusercontent.com/demo/repo/builds/P0.cs3"
+
+    def data(self, differences=None, **incident):
+        audit, verdict, report, plugins, origins = fixture()
+        plugins[0]["url"] = origins[0]["packageUrl"] = self.PINNED
+        report["deferredUnverified"] = []
+        report["integrityHealth"] = {"unverifiedPreviousCarried": 0, "pinnedPreviousRecovered": 1}
+        report["quarantineIncidents"] = [{
+            "plugin": "p0", "disposition": "retained_immutable_previous",
+            "fallbackVerified": True, "fallbackThroughRecoveryLock": True,
+            "fallbackPin": self.PINNED, "candidateUrl": self.MOVING,
+            "candidateSourceId": "demo", "previousSourceId": "demo",
+            "observedVerification": "hash_verified", "observedActualSize": 10,
+            "observedActualSHA256": "sha256-" + "a"*64, "identicalToPublished": True,
+            **incident}]
+        audit["packageProblems"] = []
+        audit["scan"].update(failed=0, hashVerified=49)
+        audit["metadataDrift"] = [{
+            "plugin": "p0", "sourceId": "demo", "problem": "stale_metadata",
+            "differences": {"url": {"published": self.PINNED, "upstream": self.MOVING},
+                            **(differences or {})}}]
+        verdict.update(knownAuditAnomalyCount=1, heldUpstreamExceptions=[])
+        return audit, verdict, report, plugins, origins
+
+    def test_identical_file_is_resolved(self):
+        self.assertIn("p0", validate_proven_resolution(*self.data()))
+
+    def test_claim_is_rechecked_and_new_drift_blocks_closing(self):
+        for data in (self.data(identicalToPublished=False),
+                     self.data(observedActualSHA256="sha256-" + "c"*64),
+                     self.data(candidateSourceId="other"),
+                     self.data(candidateUrl=self.MOVING.replace("demo", "evil")),
+                     self.data(fallbackPin=self.MOVING),
+                     self.data({"version": {"published": 1, "upstream": 2}}),
+                     self.data({"status": {"published": 1, "upstream": 0}})):
+            self.assertNotIn("p0", validate_proven_resolution(*data))
+
+    def test_closures_stop_at_the_run_limit(self):
+        import resolve_verified_integrity_issues as module
+        from unittest.mock import patch
+        issues = [issue("P" + str(n), n) for n in (1, 3, 4)]
+        with patch.object(module, "MAX_CLOSURES_PER_RUN", 2):
+            out = resolve(*self.data(), verifier_run_id=1, dry_run=True,
+                          runner=lambda command: json.dumps(issues))
+        self.assertEqual(len(out["dryRunEligibleIssueClosures"]), 2)
+        self.assertTrue(out["closureLimitReached"])
+
+
 if __name__=="__main__":
     unittest.main()

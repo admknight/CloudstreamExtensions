@@ -182,12 +182,15 @@ def make_guarded_candidate(candidate, previous, candidate_provenance,
     status = template.build_status(report, rows)
     notes = template.build_release_notes(report)
     readme = template.build_readme(report, rows)
+    identical = sum(row.get("identicalToPublished") is True
+                    for row in report["quarantineIncidents"])
+    report["integrityHealth"]["identicalToPublished"] = identical
     section = [
         "## Integrity status — separate from package reachability", "",
         f"- **{verification['checked']} candidate packages** inspected for declared length and SHA-256 when present.",
         f"- **{report['integrityHealth']['candidateAccepted']} candidates** accepted under the published trust rules.",
         f"- **{unknown} existing plugin entries** retained with old metadata because newer upstream candidates were rejected.",
-        f"- **{report['integrityHealth']['pinnedPreviousRecovered']} older package URLs** pinned to freshly reverified immutable, byte-identical releases.",
+        f"- **{report['integrityHealth']['pinnedPreviousRecovered']} package URLs** kept on verified, commit-pinned files. For **{identical}** of them, the source currently lists the same file.",
         f"- **{report['integrityHealth']['sizeOnlyLegacyCandidateAccepted']} unchanged legacy entries** have size-only checks without an authenticated SHA-256.",
         "",
         "Unverified deferred plugin URLs are still mutable upstream links. Keeping an "
