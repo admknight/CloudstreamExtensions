@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798350076,
+ "generatedAt": 1798438832,
  "repositories": {
   "abodabodd/re-3arabi": {
    "packages": {
@@ -503,7 +503,7 @@
      "weeks": 2
     }
    },
-   "stars": 58
+   "stars": 59
   },
   "cakestwix/cloudstream-extensions-uk": {
    "packages": {},
@@ -562,7 +562,7 @@
     },
     "klontvprovider": {
      "last": 1792154265,
-     "weeks": 8
+     "weeks": 7
     },
     "serialnoprovider": {
      "last": 1785944261,
@@ -738,7 +738,7 @@
      "weeks": 1
     }
    },
-   "stars": 33
+   "stars": 34
   },
   "dogior/dogiorshadenough": {
    "packages": {},
@@ -1089,6 +1089,10 @@
      "last": 1793810794,
      "weeks": 1
     },
+    "aryplus": {
+     "last": 1798401264,
+     "weeks": 1
+    },
     "asiaflix": {
      "last": 1797450879,
      "weeks": 1
@@ -1330,8 +1334,8 @@
      "weeks": 6
     },
     "esheaq": {
-     "last": 1795985118,
-     "weeks": 17
+     "last": 1798410727,
+     "weeks": 18
     },
     "exampleprovider": {
      "last": 1784844649,
@@ -1592,7 +1596,7 @@
      "weeks": 3
     },
     "justplay": {
-     "last": 1798293107,
+     "last": 1798372308,
      "weeks": 12
     },
     "kdesa": {
@@ -1640,7 +1644,7 @@
      "weeks": 1
     },
     "netnaija-box": {
-     "last": 1798293107,
+     "last": 1798372308,
      "weeks": 3
     },
     "nineanime": {
@@ -1841,7 +1845,7 @@
      "weeks": 3
     }
    },
-   "stars": 521
+   "stars": 523
   },
   "nuyuls79/streamplay-movie": {
    "packages": {},
@@ -2192,8 +2196,8 @@
      "weeks": 1
     },
     "streamboost": {
-     "last": 1797707126,
-     "weeks": 1
+     "last": 1798358857,
+     "weeks": 2
     },
     "streamplay": {
      "last": 1798205562,
@@ -2281,7 +2285,7 @@
     }
    },
    "source": {},
-   "stars": 586
+   "stars": 587
   },
   "phisher98/cxxx": {
    "packages": {},
@@ -2658,8 +2662,8 @@
      "weeks": 2
     },
     "bdixbdiptv": {
-     "last": 1788520197,
-     "weeks": 2
+     "last": 1798385256,
+     "weeks": 3
     },
     "bdixcircleftp": {
      "last": 1796318293,
@@ -2697,9 +2701,13 @@
      "last": 1796303562,
      "weeks": 1
     },
-    "themoviesflix": {
-     "last": 1796300143,
+    "southfreak": {
+     "last": 1798387376,
      "weeks": 1
+    },
+    "themoviesflix": {
+     "last": 1798387932,
+     "weeks": 2
     }
    },
    "stars": 64
@@ -2811,7 +2819,7 @@
     },
     "cinestream": {
      "last": 1788849464,
-     "weeks": 35
+     "weeks": 34
     },
     "extractors": {
      "last": 1772866307,
@@ -2839,7 +2847,7 @@
     },
     "vegamovies": {
      "last": 1782490919,
-     "weeks": 8
+     "weeks": 7
     }
    },
    "stars": 151
@@ -2929,8 +2937,20 @@
    "last": 1791434588,
    "weeks": 1
   },
+  "3isk": {
+   "last": 1798350080,
+   "weeks": 1
+  },
+  "aflaam": {
+   "last": 1798350080,
+   "weeks": 1
+  },
   "aia2tv 2": {
    "last": 1795637648,
+   "weeks": 1
+  },
+  "akwam": {
+   "last": 1798350080,
    "weeks": 1
   },
   "allanimeprovider": {
@@ -2948,6 +2968,10 @@
   "allwish": {
    "last": 1791071478,
    "weeks": 2
+  },
+  "alooytv": {
+   "last": 1798350080,
+   "weeks": 1
   },
   "anichan": {
    "last": 1795637089,
@@ -2981,8 +3005,20 @@
    "last": 1791506836,
    "weeks": 1
   },
+  "anim3rb": {
+   "last": 1798350080,
+   "weeks": 1
+  },
   "animasu": {
    "last": 1791570158,
+   "weeks": 1
+  },
+  "anime-phoenix": {
+   "last": 1798350080,
+   "weeks": 1
+  },
+  "anime4up": {
+   "last": 1798350080,
    "weeks": 1
   },
   "animeav": {
@@ -3041,6 +3077,14 @@
    "last": 1791114260,
    "weeks": 2
   },
+  "animerco": {
+   "last": 1798350080,
+   "weeks": 1
+  },
+  "animerift": {
+   "last": 1798350080,
+   "weeks": 1
+  },
   "animesalt": {
    "last": 1791071478,
    "weeks": 4
@@ -3055,6 +3099,10 @@
   },
   "animevilla": {
    "last": 1797078206,
+   "weeks": 1
+  },
+  "animewitcher": {
+   "last": 1798350080,
    "weeks": 1
   },
   "animeworldindia": {
@@ -3125,6 +3173,10 @@
    "last": 1783049809,
    "weeks": 2
   },
+  "bristege": {
+   "last": 1798350080,
+   "weeks": 1
+  },
   "cablevisionhdprovider": {
    "last": 1791114260,
    "weeks": 2
@@ -3153,6 +3205,18 @@
    "last": 1797078206,
    "weeks": 1
   },
+  "cee": {
+   "last": 1798350080,
+   "weeks": 1
+  },
+  "cimaclub": {
+   "last": 1798350080,
+   "weeks": 1
+  },
+  "cimalight": {
+   "last": 1798350080,
+   "weeks": 1
+  },
   "cinecalidadprovider": {
    "last": 1792055999,
    "weeks": 2
@@ -3164,6 +3228,10 @@
   "cinemacity": {
    "last": 1791071478,
    "weeks": 3
+  },
+  "cinemana": {
+   "last": 1798350080,
+   "weeks": 1
   },
   "cinestream": {
    "last": 1791071478,
@@ -3229,6 +3297,10 @@
    "last": 1795637089,
    "weeks": 1
   },
+  "dima-toon": {
+   "last": 1798350080,
+   "weeks": 1
+  },
   "donghuastream": {
    "last": 1791071478,
    "weeks": 3
@@ -3261,8 +3333,16 @@
    "last": 1791071478,
    "weeks": 3
   },
+  "egydead": {
+   "last": 1798350080,
+   "weeks": 1
+  },
   "einthusanprovider": {
    "last": 1795637089,
+   "weeks": 1
+  },
+  "elif": {
+   "last": 1798350080,
    "weeks": 1
   },
   "eneyidaprovider": {
@@ -3277,12 +3357,20 @@
    "last": 1795637089,
    "weeks": 1
   },
+  "eseek": {
+   "last": 1798350080,
+   "weeks": 1
+  },
   "esheaq": {
    "last": 1797078206,
    "weeks": 2
   },
   "estrenosdoramasprovider": {
    "last": 1791071478,
+   "weeks": 1
+  },
+  "faselhd": {
+   "last": 1798350080,
    "weeks": 1
   },
   "fibwatch": {
@@ -3318,8 +3406,8 @@
    "weeks": 1
   },
   "gnulahd": {
-   "last": 1797078206,
-   "weeks": 3
+   "last": 1798350080,
+   "weeks": 4
   },
   "goldenaudiobook": {
    "last": 1795637089,
@@ -3330,8 +3418,8 @@
    "weeks": 1
   },
   "gotaku": {
-   "last": 1795637089,
-   "weeks": 1
+   "last": 1798350080,
+   "weeks": 2
   },
   "hanime": {
    "last": 1797078206,
@@ -3470,8 +3558,8 @@
    "weeks": 1
   },
   "layarkaca": {
-   "last": 1797078206,
-   "weeks": 3
+   "last": 1798350080,
+   "weeks": 4
   },
   "layarkacaprovider": {
    "last": 1791071478,
@@ -3491,6 +3579,10 @@
   },
   "lk21": {
    "last": 1791570158,
+   "weeks": 1
+  },
+  "lodynet": {
+   "last": 1798350080,
    "weeks": 1
   },
   "m3uplaylistplayerprovider": {
@@ -3579,6 +3671,10 @@
   },
   "mundodonghuaprovider": {
    "last": 1791114260,
+   "weeks": 1
+  },
+  "mycimaprovider": {
+   "last": 1798350080,
    "weeks": 1
   },
   "nekokun": {
@@ -3746,8 +3842,12 @@
    "weeks": 1
   },
   "reanime": {
-   "last": 1797256780,
-   "weeks": 3
+   "last": 1798350080,
+   "weeks": 4
+  },
+  "replaymatch": {
+   "last": 1798350080,
+   "weeks": 1
   },
   "ringz": {
    "last": 1791071478,
@@ -3767,6 +3867,14 @@
   },
   "seriesmetroprovider": {
    "last": 1791114260,
+   "weeks": 1
+  },
+  "shahid4u": {
+   "last": 1798350080,
+   "weeks": 1
+  },
+  "shahidwbas": {
+   "last": 1798350080,
    "weeks": 1
   },
   "showbox": {
@@ -3865,6 +3973,10 @@
    "last": 1797078206,
    "weeks": 1
   },
+  "syria-live": {
+   "last": 1798350080,
+   "weeks": 1
+  },
   "tamilblasters": {
    "last": 1791071478,
    "weeks": 2
@@ -3921,6 +4033,10 @@
    "last": 1791071478,
    "weeks": 3
   },
+  "topcinema": {
+   "last": 1798350080,
+   "weeks": 1
+  },
   "topstreamfilm": {
    "last": 1791071478,
    "weeks": 3
@@ -3932,6 +4048,18 @@
   "torrentsv1": {
    "last": 1791582431,
    "weeks": 2
+  },
+  "tuktukcima": {
+   "last": 1798350080,
+   "weeks": 1
+  },
+  "tuniflexblog": {
+   "last": 1798350080,
+   "weeks": 1
+  },
+  "tuniflix": {
+   "last": 1798350080,
+   "weeks": 1
   },
   "tvgarden": {
    "last": 1797078206,
@@ -3973,6 +4101,10 @@
    "last": 1780365885,
    "weeks": 1
   },
+  "viu": {
+   "last": 1798350080,
+   "weeks": 1
+  },
   "watch32": {
    "last": 1795637089,
    "weeks": 1
@@ -3985,8 +4117,16 @@
    "last": 1791347544,
    "weeks": 1
   },
+  "wecima": {
+   "last": 1798350080,
+   "weeks": 1
+  },
   "whoreshub": {
    "last": 1797078206,
+   "weeks": 1
+  },
+  "witanime": {
+   "last": 1798350080,
    "weeks": 1
   },
   "xanime": {
@@ -4004,6 +4144,10 @@
   "yablom": {
    "last": 1797571041,
    "weeks": 3
+  },
+  "yacintv": {
+   "last": 1798350080,
+   "weeks": 1
   },
   "yoturkish": {
    "last": 1791915185,

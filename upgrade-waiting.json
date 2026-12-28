@@ -3,44 +3,12 @@
   "hours": 48,
   "waiting": [
     {
-      "plugin": "3isk",
-      "sourceId": "rearabi",
-      "version": 2,
-      "fileHash": "sha256-c94b00a5faf005851769037c2f2158117fdcf0faa015a52ba42beab05aa2f8aa",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
-      "plugin": "aflaam",
-      "sourceId": "rearabi",
-      "version": 2,
-      "fileHash": "sha256-e20404da8384e7f5873f682a1908181751db574df035b607966dfb4acbd849b0",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
-      "plugin": "akwam",
-      "sourceId": "rearabi",
-      "version": 4,
-      "fileHash": "sha256-50f9777349cb0a40cd1cb60bca18efd1b3d82191f375810d4670ed79ba728843",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
       "plugin": "allmovielandprovider",
       "sourceId": "phisher",
       "version": 31,
       "fileHash": "sha256-68e503a462943a6baf79140d5741ec0c72f0a23d07572c3d3e6d5295c4b9420e",
       "firstSeen": "2026-12-26T05:48:30Z",
       "restarts": 2
-    },
-    {
-      "plugin": "alooytv",
-      "sourceId": "rearabi",
-      "version": 5,
-      "fileHash": "sha256-a790b057a3dbf9672ff3ec2cbb504adbeb65600bb82eb9c46732af97653c5c20",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
     },
     {
       "plugin": "anichi",
@@ -67,30 +35,6 @@
       "restarts": 2
     },
     {
-      "plugin": "anim3rb",
-      "sourceId": "rearabi",
-      "version": 2,
-      "fileHash": "sha256-60549f8a6def2dc2455c6d2aba476104ca676e7c935d09e6f8e41ca6a3d51d67",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
-      "plugin": "anime-phoenix",
-      "sourceId": "rearabi",
-      "version": 2,
-      "fileHash": "sha256-d3f0c1e3ad811774615c40c7bb88cadd34bc56118020090b3605e7b5c57ac6a6",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
-      "plugin": "anime4up",
-      "sourceId": "rearabi",
-      "version": 4,
-      "fileHash": "sha256-c4eed860f38597823cb2feb4da00f1c18b0551623efbc23311435b09d27b6ec5",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
       "plugin": "animeav1",
       "sourceId": "phisher",
       "version": 15,
@@ -109,18 +53,18 @@
     {
       "plugin": "animedekhoprovider",
       "sourceId": "phisher",
-      "version": 78,
-      "fileHash": "sha256-d9a01f6bc40baf3d62e37db121216bfb8ac3e5591fdde15c97816aa51ba45a41",
-      "firstSeen": "2026-12-26T05:48:30Z",
-      "restarts": 2
+      "version": 79,
+      "fileHash": "sha256-33c1d662d1ae969a0288633ed4603f3c096d54bbf9bc41349fdf541ecd7925e3",
+      "firstSeen": "2026-12-28T06:20:04Z",
+      "restarts": 3
     },
     {
       "plugin": "animedubhindi",
       "sourceId": "phisher",
-      "version": 13,
-      "fileHash": "sha256-84a580c817503856e35b195bdf6a9c86cccada4dc9297b123291429ed8f0cbd9",
-      "firstSeen": "2026-12-26T05:48:30Z",
-      "restarts": 2
+      "version": 14,
+      "fileHash": "sha256-3ecea6db27326842ef4c3e59e8dac8aa7c223cfefe91de3340101b9f354f2a74",
+      "firstSeen": "2026-12-28T06:20:04Z",
+      "restarts": 3
     },
     {
       "plugin": "animekhor",
@@ -147,36 +91,12 @@
       "restarts": 2
     },
     {
-      "plugin": "animerco",
-      "sourceId": "rearabi",
-      "version": 4,
-      "fileHash": "sha256-970322f4969467c943711c3a257657684dac3a191743d3efde76687a0257e07b",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
-      "plugin": "animerift",
-      "sourceId": "rearabi",
-      "version": 3,
-      "fileHash": "sha256-5f3f44990d0ac7cd750773b5a971595ed393083bd1575fcae73501db208bf2de",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
       "plugin": "animesalt",
       "sourceId": "phisher",
       "version": 19,
       "fileHash": "sha256-ef48c2eb72dc0eb14447e2c578ed04005804d67f29c32419b9e91e79a385e3a5",
       "firstSeen": "2026-12-26T05:48:30Z",
       "restarts": 2
-    },
-    {
-      "plugin": "animewitcher",
-      "sourceId": "rearabi",
-      "version": 5,
-      "fileHash": "sha256-760a015a4bcaba38eb6394c5908798a832ef26f4b28e1472468d5b7bb602b87a",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
     },
     {
       "plugin": "animexin",
@@ -227,22 +147,6 @@
       "restarts": 2
     },
     {
-      "plugin": "bristege",
-      "sourceId": "rearabi",
-      "version": 4,
-      "fileHash": "sha256-8812f5dbe5fe5dd926a90dab1fe47c298d79ab5641b25e48cb3cb27204e5881c",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
-      "plugin": "cee",
-      "sourceId": "rearabi",
-      "version": 2,
-      "fileHash": "sha256-ba0b10a5996a1de5cbf2a072efff564dad504ad10eebc503309e64b1a0af3176",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
       "plugin": "chikianimation",
       "sourceId": "phisher",
       "version": 7,
@@ -251,28 +155,12 @@
       "restarts": 2
     },
     {
-      "plugin": "cimaclub",
-      "sourceId": "rearabi",
-      "version": 3,
-      "fileHash": "sha256-3013a271cc5849b1dbfc8b1bec7eaf8e88c435b7fe2efd198e8fbeb20e9728c2",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
-      "plugin": "cimalight",
-      "sourceId": "rearabi",
-      "version": 3,
-      "fileHash": "sha256-702532c7e59618ce7aabfd35a3b69b41a79525b57b1b365a08303e2ee9aa0226",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
       "plugin": "cinefreak",
       "sourceId": "phisher",
-      "version": 45,
-      "fileHash": "sha256-b29f1e2d214b79a4f5639fb869a2da02bf45f015256097d82ba528bec0b07db5",
-      "firstSeen": "2026-12-26T05:48:30Z",
-      "restarts": 2
+      "version": 46,
+      "fileHash": "sha256-a193237dfa81c46d1f2f62a35ace725f863a242d4cb50fcc8f2351855609012c",
+      "firstSeen": "2026-12-28T06:20:04Z",
+      "restarts": 3
     },
     {
       "plugin": "cinemacity",
@@ -281,14 +169,6 @@
       "fileHash": "sha256-d315878d1c2f1294af663545236dd42e4f58fb9a0ff2f695dc55d04ff8f236c7",
       "firstSeen": "2026-12-26T05:48:30Z",
       "restarts": 2
-    },
-    {
-      "plugin": "cinemana",
-      "sourceId": "rearabi",
-      "version": 7,
-      "fileHash": "sha256-c3b37258990e4e349bb7d7bb1883d3ff4b0fafca29c66f45a7fb272ab41c29ed",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
     },
     {
       "plugin": "coflix",
@@ -305,14 +185,6 @@
       "fileHash": "sha256-161e481a9b9f159bb0251df12d8368da2d5dda20c5ac86605d8f93aac2e99c24",
       "firstSeen": "2026-12-27T05:39:48Z",
       "restarts": 3
-    },
-    {
-      "plugin": "dima-toon",
-      "sourceId": "rearabi",
-      "version": 2,
-      "fileHash": "sha256-cc92b98d7eb1eac19ef9c450363ec88fc881ad2deb36aa51a93ae48d3ab45b85",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
     },
     {
       "plugin": "donghuastream",
@@ -333,42 +205,10 @@
     {
       "plugin": "dudefilms",
       "sourceId": "phisher",
-      "version": 21,
-      "fileHash": "sha256-599c4a38590b811144d0d1bf735c3683682819fa4c6e11265ddde27899f10416",
-      "firstSeen": "2026-12-26T05:48:30Z",
-      "restarts": 2
-    },
-    {
-      "plugin": "egydead",
-      "sourceId": "rearabi",
-      "version": 4,
-      "fileHash": "sha256-1c1c31fc1338d3439a90aacb6198326831a3e7af4d52e7aef5b14f30d0397b05",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
-      "plugin": "elif",
-      "sourceId": "rearabi",
-      "version": 2,
-      "fileHash": "sha256-9bd1f22bd17cc965822d7632a06ce1bd05abfb0912f4197a6f8bd26f35bee06b",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
-      "plugin": "eseek",
-      "sourceId": "rearabi",
-      "version": 4,
-      "fileHash": "sha256-bc8d81c7d4c3ee8aa2420fddabf756664b60242fbc10aa508f90e4c0c7d4a216",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
-      "plugin": "faselhd",
-      "sourceId": "rearabi",
-      "version": 7,
-      "fileHash": "sha256-8d18d13ba1e30f5ec41de4434d946ec65391df9e4e386492d7ad90bc76d70907",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
+      "version": 22,
+      "fileHash": "sha256-654ff2b43a75d7456b5f683c1db25628f79e9a61513ab9a0b3882fa1c50d1a99",
+      "firstSeen": "2026-12-28T06:20:04Z",
+      "restarts": 3
     },
     {
       "plugin": "fibwatch",
@@ -389,18 +229,10 @@
     {
       "plugin": "fourkhdhub",
       "sourceId": "phisher",
-      "version": 52,
-      "fileHash": "sha256-029793e835c9298358ef035d5db02a48ddd63feaf30330ed49ab7e583da7ae26",
-      "firstSeen": "2026-12-26T05:48:30Z",
-      "restarts": 2
-    },
-    {
-      "plugin": "gnulahd",
-      "sourceId": "cs-karma",
-      "version": 14,
-      "fileHash": "sha256-8515e008608eddc3351cf9eac2b3bbc0823ed8fcfded5f7148fa3d9edff182e7",
-      "firstSeen": "2026-12-24T22:02:03Z",
-      "restarts": 0
+      "version": 53,
+      "fileHash": "sha256-fa7de19eeeecfacb4bcfb824d9b5837c4452945854d2854936910c349a17e7cd",
+      "firstSeen": "2026-12-28T06:20:04Z",
+      "restarts": 3
     },
     {
       "plugin": "goldenaudiobooks",
@@ -419,20 +251,12 @@
       "restarts": 2
     },
     {
-      "plugin": "gotaku",
-      "sourceId": "raghav",
-      "version": 15,
-      "fileHash": "sha256-ebb023225e6b34671b483c28b8b6eafa8669d54f8d578a230aaa23126d5d9d5d",
-      "firstSeen": "2026-12-24T22:02:03Z",
-      "restarts": 0
-    },
-    {
       "plugin": "hdhub4u",
       "sourceId": "phisher",
-      "version": 68,
-      "fileHash": "sha256-45bd15b09ca6b948cd6570b813b097f6ec853f809dcbab373cf97c723a4ecf1a",
-      "firstSeen": "2026-12-26T05:48:30Z",
-      "restarts": 2
+      "version": 69,
+      "fileHash": "sha256-565574e89980c10a6bc854c03c4cc5f66e97814980e9d2ada97464d8a8f5e5be",
+      "firstSeen": "2026-12-28T06:20:04Z",
+      "restarts": 3
     },
     {
       "plugin": "hdmovie2",
@@ -515,28 +339,12 @@
       "restarts": 2
     },
     {
-      "plugin": "layarkaca",
-      "sourceId": "cs-karma",
-      "version": 18,
-      "fileHash": "sha256-e3ed64f6c533c8f47fe6c8252c322656f1f40b90b501cd19dd639403ff0abad2",
-      "firstSeen": "2026-12-24T22:02:03Z",
-      "restarts": 0
-    },
-    {
       "plugin": "layarkacaprovider",
       "sourceId": "phisher",
       "version": 11,
       "fileHash": "sha256-0f5e26c416da72f93fc73b2425333ee5d638b96fcc981190e17a97bc586bb508",
       "firstSeen": "2026-12-26T05:48:30Z",
       "restarts": 2
-    },
-    {
-      "plugin": "lodynet",
-      "sourceId": "rearabi",
-      "version": 3,
-      "fileHash": "sha256-79a853a9b5a84ead13bc7ee474d2acf58c734758c4ab0741d98300b6539fdf2e",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
     },
     {
       "plugin": "masstamilanprovider",
@@ -597,10 +405,10 @@
     {
       "plugin": "movies4u",
       "sourceId": "phisher",
-      "version": 30,
-      "fileHash": "sha256-46c98fc8ee262ec4d9ab487fd8fb6c7d8166934a8a7d45233094039bc9d2ab21",
-      "firstSeen": "2026-12-26T05:48:30Z",
-      "restarts": 2
+      "version": 31,
+      "fileHash": "sha256-7f377f7dd50e91a935f33648cf6040ced46eda9cbcb30f9b6e7d0cefb2c7031e",
+      "firstSeen": "2026-12-28T06:20:04Z",
+      "restarts": 3
     },
     {
       "plugin": "multimoviesprovider",
@@ -609,14 +417,6 @@
       "fileHash": "sha256-ab25cb77ff663b28cc45ed8792a5c9844a37bb32de73919466c437a5c2de551b",
       "firstSeen": "2026-12-26T05:48:30Z",
       "restarts": 2
-    },
-    {
-      "plugin": "mycimaprovider",
-      "sourceId": "rearabi",
-      "version": 3,
-      "fileHash": "sha256-9f60e9c323d36a8cc86db3a5d588991b562d6af20117a617ec60d19c1da8b446",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
     },
     {
       "plugin": "netcinez",
@@ -637,10 +437,10 @@
     {
       "plugin": "netnaija-box",
       "sourceId": "raghav",
-      "version": 10,
-      "fileHash": "sha256-c79ef89d35aaf4bd27868d61969ddfffbceef90a2ef1040883baf2ba00483102",
-      "firstSeen": "2026-12-27T05:39:48Z",
-      "restarts": 0
+      "version": 11,
+      "fileHash": "sha256-2fe1985526629f88bb7bc4132105d37e4c4737ca7ee2e195d304b34b29694c16",
+      "firstSeen": "2026-12-28T06:20:04Z",
+      "restarts": 1
     },
     {
       "plugin": "obejrzyjto",
@@ -739,44 +539,12 @@
       "restarts": 1
     },
     {
-      "plugin": "reanime",
-      "sourceId": "raghav",
-      "version": 15,
-      "fileHash": "sha256-fccd7bd1b29dce8d8c9a325ea19bccf66af6d8e72fe51ebb4893d911f6b9aadc",
-      "firstSeen": "2026-12-24T22:02:03Z",
-      "restarts": 0
-    },
-    {
-      "plugin": "replaymatch",
-      "sourceId": "rearabi",
-      "version": 4,
-      "fileHash": "sha256-61427b517db172d63aef953b3c3a6e4389404724d682fabe32cece0d60047407",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
       "plugin": "ringz",
       "sourceId": "phisher",
       "version": 13,
       "fileHash": "sha256-1e76b215e6398ba45bcf65fa104e233d920503899fd09726a52920fca76b87cc",
       "firstSeen": "2026-12-26T05:48:30Z",
       "restarts": 2
-    },
-    {
-      "plugin": "shahid4u",
-      "sourceId": "rearabi",
-      "version": 5,
-      "fileHash": "sha256-0afb04c4aa15a73d77578397fefb1d6af842b8afbe99f962a63f305a2c2778a9",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
-      "plugin": "shahidwbas",
-      "sourceId": "rearabi",
-      "version": 2,
-      "fileHash": "sha256-07da67cd795d17b5b8189cfdfb544b429563260c6182397ccdb2244f193a622d",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
     },
     {
       "plugin": "showbox",
@@ -789,10 +557,10 @@
     {
       "plugin": "streamplay",
       "sourceId": "phisher",
-      "version": 778,
-      "fileHash": "sha256-ba0a8045ea4172579081ad0cdfb3498e137854e88254acc1195d37cf268b9a68",
-      "firstSeen": "2026-12-26T05:48:30Z",
-      "restarts": 2
+      "version": 779,
+      "fileHash": "sha256-661cfe6eae8fc2ccf552630ae3d5cf6eb4825161ff77f35bba5f6727f5d07c7b",
+      "firstSeen": "2026-12-28T06:20:04Z",
+      "restarts": 3
     },
     {
       "plugin": "stremioaddon",
@@ -817,14 +585,6 @@
       "fileHash": "sha256-7ce1b5e39288b872e26dd9a69195406b1f1831229a3e2aa6b3a1a6dc8ff4786a",
       "firstSeen": "2026-12-26T05:48:30Z",
       "restarts": 2
-    },
-    {
-      "plugin": "syria-live",
-      "sourceId": "rearabi",
-      "version": 4,
-      "fileHash": "sha256-8fac8b28666c1bdfd69338b78c7c9fe4c0759042b65cb9ba99103b3f4a1c20e8",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
     },
     {
       "plugin": "toonhub",
@@ -859,14 +619,6 @@
       "restarts": 3
     },
     {
-      "plugin": "topcinema",
-      "sourceId": "rearabi",
-      "version": 2,
-      "fileHash": "sha256-df67b3c8f47a04bcf892d54bc794507ee0998a46d710d0c4046a2c2bf7e456a2",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
       "plugin": "topstreamfilm",
       "sourceId": "phisher",
       "version": 10,
@@ -883,36 +635,12 @@
       "restarts": 2
     },
     {
-      "plugin": "tuktukcima",
-      "sourceId": "rearabi",
-      "version": 3,
-      "fileHash": "sha256-2ed068ac49c7f2c7d524f9732b151aaff2472caf9379d19ac2b61d47a2d845f6",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
-      "plugin": "tuniflexblog",
-      "sourceId": "rearabi",
-      "version": 4,
-      "fileHash": "sha256-ef58a260d9e8e4f3871aaa19b746f8f4c62e314b5a6d498905137e39d03ccdde",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
-      "plugin": "tuniflix",
-      "sourceId": "rearabi",
-      "version": 2,
-      "fileHash": "sha256-3e662928ff7f2dbd2c50f8050fc59caad288bad8112921b9a20639a59d9a4c6a",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
       "plugin": "uhdmoviesprovider",
       "sourceId": "phisher",
-      "version": 56,
-      "fileHash": "sha256-50c52e1296676bc1187cbc7f63ddd6cdadec85eae3ae02157997cfc04235a8a6",
-      "firstSeen": "2026-12-26T05:48:30Z",
-      "restarts": 2
+      "version": 57,
+      "fileHash": "sha256-bfea40b51a36f5001c07fd3a58250e7454a053e01e702c69d83d859b26783a3c",
+      "firstSeen": "2026-12-28T06:20:04Z",
+      "restarts": 3
     },
     {
       "plugin": "ultima",
@@ -923,44 +651,12 @@
       "restarts": 3
     },
     {
-      "plugin": "viu",
-      "sourceId": "rearabi",
-      "version": 3,
-      "fileHash": "sha256-ab223dbefa4c24d3fa002e74f2343ed4b6b9941355570b4879d636fb6f88e96e",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
-      "plugin": "wecima",
-      "sourceId": "rearabi",
-      "version": 4,
-      "fileHash": "sha256-89a52544b366ba42e53cd85ce5e8ecff604e9775dcb6531c160558b1c6178ad7",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
-      "plugin": "witanime",
-      "sourceId": "rearabi",
-      "version": 4,
-      "fileHash": "sha256-eff5c5c9b9fabbbd3935ef4238393ec4619ae1b21d206dd6350cb3faefe43be0",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
-    },
-    {
       "plugin": "xdmovies",
       "sourceId": "phisher",
-      "version": 43,
-      "fileHash": "sha256-96161f864fe46667490b9d68801119d860cba5be20dc2f397fe871e58eb29c20",
-      "firstSeen": "2026-12-26T05:48:30Z",
-      "restarts": 2
-    },
-    {
-      "plugin": "yacintv",
-      "sourceId": "rearabi",
-      "version": 6,
-      "fileHash": "sha256-f25c1ba468fb7b8889a6df4bfef817ebb229653dc18739b47fcbff3f0baa1aec",
-      "firstSeen": "2026-12-24T22:14:52Z",
-      "restarts": 0
+      "version": 44,
+      "fileHash": "sha256-8f2415981f44a79f11817f849c77a4a9d68470efe6a0c17ba518e2dc78c44492",
+      "firstSeen": "2026-12-28T06:20:04Z",
+      "restarts": 3
     },
     {
       "plugin": "yts",
@@ -981,10 +677,10 @@
     {
       "plugin": "zinkmovies",
       "sourceId": "phisher",
-      "version": 28,
-      "fileHash": "sha256-05ec9e139dbf58b05e6f815ee7814506b6da7556249b2f5f988232b97f50a269",
-      "firstSeen": "2026-12-26T05:48:30Z",
-      "restarts": 2
+      "version": 29,
+      "fileHash": "sha256-fa70498507753cae09227ccf2f9cbba083acffed9107cec52410de8aed98e414",
+      "firstSeen": "2026-12-28T06:20:04Z",
+      "restarts": 3
     }
   ]
 }
