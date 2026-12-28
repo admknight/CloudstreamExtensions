@@ -5,10 +5,12 @@
 Publishers in `trusted_upstream_policy.json` can update plugins that are already in the catalog without a manual review. Each new version first waits 48 hours (`waitingHours`, minimum 24).
 
 - The clock starts when the daily build first sees the version. It is stored in `upgrade-waiting.json` on the `builds` branch.
-- The version must stay the publisher's current release, with the same SHA-256, for the whole period. A newer version or changed file restarts the clock. A withdrawn version is dropped.
+- Every version has its own clock. The build publishes the newest version that has finished waiting, even when the publisher already has a newer one, so a plugin updated every day stays about two days behind instead of getting stuck.
+- An older version is fetched from the publisher commit where the build first saw it, and its listing and SHA-256 must match what was recorded. If that file is gone, the version is skipped.
+- A version is dropped when the publisher goes back to a lower version or changes its file. A version that was replaced because it was faulty can still be published if nobody withdraws it. Use the undo below for that.
 - The catalog is built once a day, so a version usually goes live two to three days after release.
 - One build releases at most 75 of these updates. The rest follow in the next build.
-- The build summary lists every update that is waiting. A plugin whose `restarts` number keeps growing is released more often than every two days and may need a manual review.
+- The build summary lists every update that is waiting.
 
 Updates approved by hand in `trusted_binary_approvals.json` do not wait.
 
