@@ -852,16 +852,16 @@
     "fileHash": "sha256-7cbeadeb3ca9f5e810adefee4152e0f633bbb5dfcc65c9f2e6b704ff6d444d2d"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Animenosub.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/Animenosub.cs3",
     "status": 1,
-    "version": 11,
+    "version": 17,
     "name": "[Anime] Animenosub",
     "internalName": "Animenosub",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "Anime and Movies",
-    "fileSize": 46247,
+    "fileSize": 318409,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -869,9 +869,9 @@
       "Anime",
       "Cartoon"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=animenosub.to&sz=%size%",
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Animenosub.png",
     "apiVersion": 1,
-    "fileHash": "sha256-edc573cc978f8e444080f51e39df9809c486d50e73b60ddf2d5a844d03a2e33a"
+    "fileHash": "sha256-f0c3f28961343df5524e11a80b2f1e96ada3a5743eb63553a514d2cc4df3f2f8"
   },
   {
     "iconUrl": "https://animeon.club/assets/images/short-logo.png",
@@ -6484,16 +6484,16 @@
     "fileHash": "sha256-699544b1db14f2eb5e2bec9612a9c0ec9edde55c63ca140472bd27f9c55a60b5"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/510c9a6d2553797c01821409d98d81167f9a63e2/MovieBox.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/65194c536e5cfc74305a6d749ea3a9a587893032/MovieBox.cs3",
     "status": 1,
-    "version": 14,
+    "version": 15,
     "name": "[Indian] MovieBox",
     "internalName": "MovieBox",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "MovieBox Native - Pure API Provider with Crypto Bypass",
-    "fileSize": 92218,
+    "fileSize": 129050,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "hi",
     "tvTypes": [
@@ -6503,14 +6503,14 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/main/Icons/IMG-20260920-WA0000.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-a9ccf2d9bcf5cd69ad43c7cb7aaa6d405d1d8946a97a48958a7b77247e5222a5"
+    "fileHash": "sha256-895bbae7ff6ed785c5c9b14a312a91a47f5fa61d46e050c09557ae553fe86d32"
   },
   {
     "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProvider/icon.png",
-    "fileHash": "sha256-278fd9c744f70f0940a7f204cea7a366922c8682a04d8d9d759d7a288167cb35",
+    "fileHash": "sha256-27e7db37323d93cf5207b71c5ed93ce1814e138dc6dcd9bc72aa52772aa27bb4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "fileSize": 94089,
+    "fileSize": 96452,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -6520,18 +6520,18 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 57,
+    "version": 58,
     "internalName": "MovieBoxProvider",
     "description": "Multi Language Movies and Series Provider",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/MovieBoxProvider.cs3",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/423e3925d1ce681cd5292967f6836fc4e81a911c/MovieBoxProvider.cs3",
     "name": "[Indian] MovieBoxProvider"
   },
   {
     "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProviderIN/icon.png",
-    "fileHash": "sha256-3a2c5f787b485f035c551e1deb40f0b04e22221c121783cb145ef5f967089217",
+    "fileHash": "sha256-fa3d0c934fe4b982079a505752178d4800b6a8da533e9ea717bf9890752cc7a1",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "fileSize": 91776,
+    "fileSize": 94001,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -6541,18 +6541,18 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 59,
+    "version": 60,
     "internalName": "MovieBoxProviderIN",
     "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/MovieBoxProviderIN.cs3",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/423e3925d1ce681cd5292967f6836fc4e81a911c/MovieBoxProviderIN.cs3",
     "name": "[Indian] MovieBoxProviderIN"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/movielinkbd.webp",
-    "fileHash": "sha256-0aed7f8078304190bf60d0b41870188230131e1bcce9b4ecb8dfe3983d4fcb64",
+    "fileHash": "sha256-a160fa55c9e12848527a7f96ce1e39de8bd1c6acf82d80b94d88c5f4340c9c5d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "fileSize": 64686,
+    "fileSize": 64843,
     "status": 1,
     "language": "bn",
     "authors": [
@@ -6564,10 +6564,10 @@
       "AnimeMovie",
       "AsianDrama"
     ],
-    "version": 29,
+    "version": 30,
     "internalName": "MovieLinkBDProvider",
     "description": "MovieLinkBD - Largest Movie Download Site in Bangladesh",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/3f0db866e7a72999c4e50cc9305cb944b15ad631/MovieLinkBDProvider.cs3",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/423e3925d1ce681cd5292967f6836fc4e81a911c/MovieLinkBDProvider.cs3",
     "name": "[Indian] MovieLinkBDProvider"
   },
   {
@@ -6992,16 +6992,16 @@
     "fileHash": "sha256-27320e91111d0a371614373dcd747baee5c4d3c5c4a6202de93c45cf9e44d576"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/5a286a8f8f569a5a2a5aaf522eaa9575c329f157/NetNaija.cs3",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/d0522f2a96987c42c52f646a7759fad82e1aa470/NetNaija.cs3",
     "status": 1,
-    "version": 23,
+    "version": 25,
     "name": "[Movies] NetNaija",
     "internalName": "NetNaija",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "NetNaija - Watch Movies, TV Series, Anime, bollywood, Korean & Hollywood. HD streaming with multi-language.",
-    "fileSize": 102028,
+    "fileSize": 113647,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -7013,7 +7013,7 @@
     ],
     "iconUrl": "https://cdn.aptoide.com/imgs/9/7/c/97c80794a7f0fc0b43ea49090343c49d_icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-97d38b409dad111f1afc2df805550e31a2292b406a0385a11201a11b6d621c2b"
+    "fileHash": "sha256-c1c57f05038a626b22d1d1fbf577b5cb2b037d85107fdea9ad606ecc920f4a65"
   },
   {
     "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/NetNaija-box.cs3",
@@ -8165,16 +8165,16 @@
     "name": "[Live] RadioIndiaProvider"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/522420cd5d724cb8839324ab8102079066050edf/RaghavAnime.cs3",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/d0522f2a96987c42c52f646a7759fad82e1aa470/RaghavAnime.cs3",
     "status": 1,
-    "version": 101,
+    "version": 106,
     "name": "[Anime] RaghavAnime",
     "internalName": "RaghavAnime",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources",
-    "fileSize": 661560,
+    "fileSize": 681888,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -8184,19 +8184,19 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-3190ebfb5a0a6d1da68af28ed1d333a57a249ed1e384926189c52f1ee0c4848a"
+    "fileHash": "sha256-985ff0d171dbbf98dbafd8fa536b5e904ec9c27a9d68e5017265ef7a44672995"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/522420cd5d724cb8839324ab8102079066050edf/RaghavAnimeKitsu.cs3",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/d0522f2a96987c42c52f646a7759fad82e1aa470/RaghavAnimeKitsu.cs3",
     "status": 1,
-    "version": 52,
+    "version": 57,
     "name": "[Anime] RaghavAnimeKitsu",
     "internalName": "RaghavAnimeKitsu",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources - Kitsu Catalog",
-    "fileSize": 648468,
+    "fileSize": 672921,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -8206,7 +8206,7 @@
     ],
     "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
     "apiVersion": 1,
-    "fileHash": "sha256-5a2cfd258a845e8220b0700eb33a944c3f8792b5e365d38420f24407cf82c102"
+    "fileHash": "sha256-d1e0b91d9c6d2be034a58093268062fa59a41f9267a1467f74014dac97f40212"
   },
   {
     "fileHash": "sha256-6bb6c79530d87c81f4cb72c6f120f4fad7ac8b71152e7f2d99dbf7c5494310df",
@@ -9718,16 +9718,16 @@
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/ToonHub.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/ToonHub.cs3",
     "status": 1,
-    "version": 12,
+    "version": 14,
     "name": "[Indian] ToonHub",
     "internalName": "ToonHub",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "ToonHub4u Multi Language",
-    "fileSize": 54108,
+    "fileSize": 292398,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "hi",
     "tvTypes": [
@@ -9735,9 +9735,9 @@
       "Anime",
       "Cartoon"
     ],
-    "iconUrl": "https://toonhub4u.co/wp-content/uploads/2024/02/Untitled.png",
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/ToonHub.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-902e21305c01cd167f532a23f555dc5dbf006dd3ef67d151dda6567098e9c011"
+    "fileHash": "sha256-7cafcfca191c7abba7fb1b2035d9e3f07121ae9d09d0d6aff6ce4b51f45da458"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/df22be3649918e410e2bf67869f7edd4ee98584a/Toonstream.cs3",
@@ -9764,44 +9764,44 @@
     "fileHash": "sha256-2977a1b7921e4bfafb5be40850e27deafb0a90267ff54f77a33c9b2780ac6dcc"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/ToonTales.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/ToonTales.cs3",
     "status": 1,
-    "version": 5,
-    "name": "[Indian] ToonTales",
+    "version": 7,
+    "name": "[Movies] ToonTales",
     "internalName": "ToonTales",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "ToonTales",
-    "fileSize": 38318,
+    "fileSize": 192134,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "language": "hi",
+    "language": "en",
     "tvTypes": [
       "Cartoon"
     ],
-    "iconUrl": "https://www.toontales.net/wp-content/themes/toontales/images/logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/ToonTales.png",
     "apiVersion": 1,
-    "fileHash": "sha256-e5069bacbfed40c3810aa7411762e30df0c801da19b7990fef26ef5189336f01"
+    "fileHash": "sha256-3b3bf48306bc2dd52dac8e097799539cddf55666b73e050db6ccfedf368dbc86"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Topcartoons.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/Topcartoons.cs3",
     "status": 1,
-    "version": 5,
+    "version": 7,
     "name": "[Indian] Topcartoons",
     "internalName": "Topcartoons",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "Top Cartoon",
-    "fileSize": 38446,
+    "fileSize": 187982,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "hi",
     "tvTypes": [
       "Cartoon"
     ],
-    "iconUrl": "https://www.topcartoons.tv/wp-content/uploads/logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Topcartoons.png",
     "apiVersion": 1,
-    "fileHash": "sha256-f0764ff345cc118ab692ec06e251ad94b9e1beb17965be1320e7bfac607fbf30"
+    "fileHash": "sha256-4c07680c14a2cd0bdd4872099649b01c799a6ad88d61d5ec60c678c9e619fd65"
   },
   {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Topcinema.cs3",
@@ -10319,24 +10319,24 @@
     "fileHash": "sha256-5e6b8c57720a397a827d95ef4ea57e7a00489a1023ba57766aa607197700adeb"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Ultima.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/Ultima.cs3",
     "status": 2,
-    "version": 65,
+    "version": 80,
     "name": "[Other] Ultima",
     "internalName": "Ultima",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "description": "The ultimate All-in-One home screen to access all of your extensions at one place (You need to select/deselect sections in Ultima's settings to load other extensions on home screen)",
-    "fileSize": 220369,
+    "description": "The ultimate all-in-one home screen: mix sections from all your extensions, smart rows (Trending Everywhere, Fresh, Surprise Me), unified ranked search, section health, cloud sync and watch party",
+    "fileSize": 662280,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
       "All"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/Ultima.jpg",
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Ultima.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-6aadef047bfd5de338a77b2a6a8fdb519ee460a50b6079038d808683d4ded7e9"
+    "fileHash": "sha256-66306332bae9a3d1fd5cd1090e84f7657e2c6acfad91fc73558b8ac5edff983f"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/UltimaBeta.png",
