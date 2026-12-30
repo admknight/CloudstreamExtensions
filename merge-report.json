@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29 07:01:23 UTC",
+  "generatedAt": "2026-12-30 06:16:14 UTC",
   "maintainer": "Adam Knight",
   "shortcode": "admknight",
   "candidateStatus": "READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW",
@@ -36,7 +36,7 @@
       "includedCount": 79,
       "packageFailed": 0,
       "duplicateSkipped": 7,
-      "integrityExceptions": 92,
+      "integrityExceptions": 97,
       "deferredUnverified": 1
     },
     {
@@ -133,8 +133,8 @@
       "rawCount": 31,
       "includedCount": 15,
       "packageFailed": 0,
-      "duplicateSkipped": 5,
-      "integrityExceptions": 26,
+      "duplicateSkipped": 6,
+      "integrityExceptions": 25,
       "deferredUnverified": 0
     },
     {
@@ -200,11 +200,11 @@
       "index": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/plugins.json",
       "priority": 20,
       "ok": true,
-      "rawCount": 39,
+      "rawCount": 44,
       "includedCount": 34,
       "packageFailed": 0,
       "duplicateSkipped": 0,
-      "integrityExceptions": 39,
+      "integrityExceptions": 44,
       "deferredUnverified": 0
     },
     {
@@ -218,7 +218,7 @@
       "includedCount": 10,
       "packageFailed": 0,
       "duplicateSkipped": 8,
-      "integrityExceptions": 35,
+      "integrityExceptions": 36,
       "deferredUnverified": 1
     },
     {
@@ -260,7 +260,7 @@
       "includedCount": 26,
       "packageFailed": 0,
       "duplicateSkipped": 3,
-      "integrityExceptions": 34,
+      "integrityExceptions": 37,
       "deferredUnverified": 3
     },
     {
@@ -301,8 +301,8 @@
       "rawCount": 34,
       "includedCount": 30,
       "packageFailed": 0,
-      "duplicateSkipped": 2,
-      "integrityExceptions": 32,
+      "duplicateSkipped": 1,
+      "integrityExceptions": 33,
       "deferredUnverified": 0
     },
     {
@@ -316,7 +316,7 @@
       "includedCount": 36,
       "packageFailed": 0,
       "duplicateSkipped": 1,
-      "integrityExceptions": 46,
+      "integrityExceptions": 49,
       "deferredUnverified": 0
     },
     {
@@ -545,21 +545,21 @@
   "previousPlugins": 543,
   "uniquePlugins": 543,
   "packageHealth": {
-    "reachable": 650,
+    "reachable": 655,
     "failed": 0
   },
   "integrityHealth": {
-    "candidateChecked": 650,
-    "candidateAccepted": 132,
-    "immutableOldRetained": 400,
-    "pinnedPreviousRecovered": 400,
+    "candidateChecked": 655,
+    "candidateAccepted": 120,
+    "immutableOldRetained": 412,
+    "pinnedPreviousRecovered": 412,
     "unverifiedPreviousCarried": 11,
     "quarantinedNotInProposal": 0,
-    "changedOrFailedCandidates": 518,
+    "changedOrFailedCandidates": 535,
     "sizeOnlyLegacyCandidateAccepted": 0,
     "previewPolicy": "compatibility",
     "releaseEligibleWithWarnings": true,
-    "identicalToPublished": 321
+    "identicalToPublished": 307
   },
   "duplicates": [
     {
@@ -1165,7 +1165,7 @@
     {
       "plugin": "JustPlay",
       "selectedSource": "raghav repo",
-      "selectedVersion": 67,
+      "selectedVersion": 69,
       "skippedSource": "MegaRepo Verified Immutable Recovery",
       "skippedVersion": 12,
       "reason": "lower version"
@@ -1509,10 +1509,10 @@
     {
       "plugin": "PpvProvider",
       "selectedSource": "Storm-ext Fork by redblacker8",
-      "selectedVersion": 4,
+      "selectedVersion": 6,
       "skippedSource": "CNC Repo (All Language)",
       "skippedVersion": 4,
-      "reason": "lower source priority"
+      "reason": "lower version"
     },
     {
       "plugin": "PrinceOfPersia",
@@ -1620,11 +1620,11 @@
     },
     {
       "plugin": "Sokuja",
-      "selectedSource": "Nonton Indo",
+      "selectedSource": "cs-karma",
       "selectedVersion": 4,
-      "skippedSource": "cs-karma",
-      "skippedVersion": 3,
-      "reason": "lower version"
+      "skippedSource": "Nonton Indo",
+      "skippedVersion": 4,
+      "reason": "lower source priority"
     },
     {
       "plugin": "StreamHubOne",
@@ -2527,7 +2527,7 @@
     {
       "plugin": "JustPlay",
       "selectedSource": "raghav repo",
-      "selectedVersion": 67,
+      "selectedVersion": 69,
       "skippedSource": "MegaRepo Verified Immutable Recovery",
       "skippedVersion": 12,
       "reason": "lower version"
@@ -2871,10 +2871,10 @@
     {
       "plugin": "PpvProvider",
       "selectedSource": "Storm-ext Fork by redblacker8",
-      "selectedVersion": 4,
+      "selectedVersion": 6,
       "skippedSource": "CNC Repo (All Language)",
       "skippedVersion": 4,
-      "reason": "lower source priority"
+      "reason": "lower version"
     },
     {
       "plugin": "PrinceOfPersia",
@@ -2982,11 +2982,11 @@
     },
     {
       "plugin": "Sokuja",
-      "selectedSource": "Nonton Indo",
+      "selectedSource": "cs-karma",
       "selectedVersion": 4,
-      "skippedSource": "cs-karma",
-      "skippedVersion": 3,
-      "reason": "lower version"
+      "skippedSource": "Nonton Indo",
+      "skippedVersion": 4,
+      "reason": "lower source priority"
     },
     {
       "plugin": "StreamHubOne",
@@ -3288,183 +3288,14 @@
   "failedPlugins": [],
   "changes": {
     "added": 0,
-    "updated": 12,
-    "unchanged": 531,
+    "updated": 0,
+    "unchanged": 543,
     "removed": 0
   },
   "changeDetails": {
     "added": [],
     "recovered": [],
-    "updated": [
-      {
-        "plugin": "Animenosub",
-        "name": "Animenosub",
-        "version": 17,
-        "sourceId": "phisher",
-        "sourceName": "Phisher Repo",
-        "category": "Anime",
-        "fromVersion": 11,
-        "toVersion": 17,
-        "fromSourceId": "phisher",
-        "fromSource": "Phisher Repo",
-        "toSourceId": "phisher",
-        "toSource": "Phisher Repo"
-      },
-      {
-        "plugin": "MovieBox",
-        "name": "MovieBox",
-        "version": 15,
-        "sourceId": "desi",
-        "sourceName": "Desi Extensions",
-        "category": "Indian",
-        "fromVersion": 14,
-        "toVersion": 15,
-        "fromSourceId": "desi",
-        "fromSource": "Desi Extensions",
-        "toSourceId": "desi",
-        "toSource": "Desi Extensions"
-      },
-      {
-        "plugin": "MovieBoxProvider",
-        "name": "MovieBoxProvider",
-        "version": 58,
-        "sourceId": "cnc",
-        "sourceName": "CNC Repo (All Language)",
-        "category": "Indian",
-        "fromVersion": 57,
-        "toVersion": 58,
-        "fromSourceId": "cnc",
-        "fromSource": "CNC Repo (All Language)",
-        "toSourceId": "cnc",
-        "toSource": "CNC Repo (All Language)"
-      },
-      {
-        "plugin": "MovieBoxProviderIN",
-        "name": "MovieBoxProviderIN",
-        "version": 60,
-        "sourceId": "cnc",
-        "sourceName": "CNC Repo (All Language)",
-        "category": "Indian",
-        "fromVersion": 59,
-        "toVersion": 60,
-        "fromSourceId": "cnc",
-        "fromSource": "CNC Repo (All Language)",
-        "toSourceId": "cnc",
-        "toSource": "CNC Repo (All Language)"
-      },
-      {
-        "plugin": "MovieLinkBDProvider",
-        "name": "MovieLinkBDProvider",
-        "version": 30,
-        "sourceId": "cnc",
-        "sourceName": "CNC Repo (All Language)",
-        "category": "Indian",
-        "fromVersion": 29,
-        "toVersion": 30,
-        "fromSourceId": "cnc",
-        "fromSource": "CNC Repo (All Language)",
-        "toSourceId": "cnc",
-        "toSource": "CNC Repo (All Language)"
-      },
-      {
-        "plugin": "NetNaija",
-        "name": "NetNaija",
-        "version": 25,
-        "sourceId": "raghav",
-        "sourceName": "raghav repo",
-        "category": "Movies",
-        "fromVersion": 23,
-        "toVersion": 25,
-        "fromSourceId": "raghav",
-        "fromSource": "raghav repo",
-        "toSourceId": "raghav",
-        "toSource": "raghav repo"
-      },
-      {
-        "plugin": "RaghavAnime",
-        "name": "RaghavAnime",
-        "version": 106,
-        "sourceId": "raghav",
-        "sourceName": "raghav repo",
-        "category": "Anime",
-        "fromVersion": 101,
-        "toVersion": 106,
-        "fromSourceId": "raghav",
-        "fromSource": "raghav repo",
-        "toSourceId": "raghav",
-        "toSource": "raghav repo"
-      },
-      {
-        "plugin": "RaghavAnimeKitsu",
-        "name": "RaghavAnimeKitsu",
-        "version": 57,
-        "sourceId": "raghav",
-        "sourceName": "raghav repo",
-        "category": "Anime",
-        "fromVersion": 52,
-        "toVersion": 57,
-        "fromSourceId": "raghav",
-        "fromSource": "raghav repo",
-        "toSourceId": "raghav",
-        "toSource": "raghav repo"
-      },
-      {
-        "plugin": "ToonHub",
-        "name": "ToonHub",
-        "version": 14,
-        "sourceId": "phisher",
-        "sourceName": "Phisher Repo",
-        "category": "Indian",
-        "fromVersion": 12,
-        "toVersion": 14,
-        "fromSourceId": "phisher",
-        "fromSource": "Phisher Repo",
-        "toSourceId": "phisher",
-        "toSource": "Phisher Repo"
-      },
-      {
-        "plugin": "ToonTales",
-        "name": "ToonTales",
-        "version": 7,
-        "sourceId": "phisher",
-        "sourceName": "Phisher Repo",
-        "category": "Movies",
-        "fromVersion": 5,
-        "toVersion": 7,
-        "fromSourceId": "phisher",
-        "fromSource": "Phisher Repo",
-        "toSourceId": "phisher",
-        "toSource": "Phisher Repo"
-      },
-      {
-        "plugin": "Topcartoons",
-        "name": "Topcartoons",
-        "version": 7,
-        "sourceId": "phisher",
-        "sourceName": "Phisher Repo",
-        "category": "Indian",
-        "fromVersion": 5,
-        "toVersion": 7,
-        "fromSourceId": "phisher",
-        "fromSource": "Phisher Repo",
-        "toSourceId": "phisher",
-        "toSource": "Phisher Repo"
-      },
-      {
-        "plugin": "Ultima",
-        "name": "Ultima",
-        "version": 80,
-        "sourceId": "phisher",
-        "sourceName": "Phisher Repo",
-        "category": "Other",
-        "fromVersion": 65,
-        "toVersion": 80,
-        "fromSourceId": "phisher",
-        "fromSource": "Phisher Repo",
-        "toSourceId": "phisher",
-        "toSource": "Phisher Repo"
-      }
-    ],
+    "updated": [],
     "removed": []
   },
   "sourceChanges": {
@@ -3778,13 +3609,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/AllCalidadProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 35828,
-      "observedActualSHA256": "sha256-028b67fbde0b861ca085ee4f8c46d1afac3488a415a1cfacac4e0f70f0c02196",
+      "observedActualSize": 38781,
+      "observedActualSHA256": "sha256-772f822264bd5228f92f5bc2ee73871a854aaa221cd6255b21536da5ab5e6bdb",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/AllCalidadProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "allmovielandprovider",
@@ -3863,8 +3694,8 @@
       "previousUrl": null,
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 68186,
-      "observedActualSHA256": "sha256-8055e1d1d9a22cfadee8d84d23af4e33f8357954082475b26275fa0c34928469",
+      "observedActualSize": 68600,
+      "observedActualSHA256": "sha256-a892c32faa87e23e1a33136d2729b9022790d80008561b102c6cc78b825c3c30",
       "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
       "fallbackVerified": false,
       "fallbackPin": null,
@@ -4135,13 +3966,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/AnimeAV1Provider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 23304,
-      "observedActualSHA256": "sha256-4d79bd112e751539c1c403a4dca2948d64c9ea95c3227bd38efb1277b9adb9fa",
+      "observedActualSize": 29199,
+      "observedActualSHA256": "sha256-117b1ef195dd1fe78c1d986c9aa73691ba9a9d751f80ed6e9d65be5ece5c5614",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/AnimeAV1Provider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "animecloud",
@@ -4305,13 +4136,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/AnimeJlProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 43053,
-      "observedActualSHA256": "sha256-592d84b2bdbdafba34fb857e03bfe0ade642a8737078c038a835d2ea2b35727e",
+      "observedActualSize": 47922,
+      "observedActualSHA256": "sha256-547d544dc3c9e3e1c393e2942ba8127c05ab29c561247fe5af4175bec60fddbf",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/AnimeJlProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "animekhor",
@@ -4327,6 +4158,23 @@
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/df22be3649918e410e2bf67869f7edd4ee98584a/Animekhor.cs3",
+      "fallbackThroughRecoveryLock": true,
+      "identicalToPublished": true
+    },
+    {
+      "plugin": "animenosub",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "phisher",
+      "previousSourceId": "phisher",
+      "candidateUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/Animenosub.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 318409,
+      "observedActualSHA256": "sha256-f0c3f28961343df5524e11a80b2f1e96ada3a5743eb63553a514d2cc4df3f2f8",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/Animenosub.cs3",
       "fallbackThroughRecoveryLock": true,
       "identicalToPublished": true
     },
@@ -4883,13 +4731,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/AreaDocumentalProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 18228,
-      "observedActualSHA256": "sha256-0c31c535498641013a249c134238c98efe1d397ebfedc9806a65b2612c5e9bae",
+      "observedActualSize": 23516,
+      "observedActualSHA256": "sha256-7f78d5da64eec98059b8c7fb2aa1a9ca42aa8514b18e43274b5c13c63d48ff0a",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/AreaDocumentalProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "arrowtv",
@@ -5377,12 +5225,12 @@
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
       "observedActualSize": 16309,
-      "observedActualSHA256": "sha256-ae542c02c9b45c1e057dac197deb1e774291d4288f2dd01bffb9a4960def05e3",
+      "observedActualSHA256": "sha256-c1b4d47c5a54b7aa0d2c7e171e58cd38780be79f238d6da8ef91a10dfa8f2ded",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/CablevisionHdProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "calciostreaming",
@@ -5784,13 +5632,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/CineHdPlusProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 20411,
-      "observedActualSHA256": "sha256-e7a231430b3ee1d5114da4452c7be9cb4b3608f3760501ce7d957f7229580c0a",
+      "observedActualSize": 24145,
+      "observedActualSHA256": "sha256-9bf77a107e5a0cb0bf2809e1035a1fa55dcf42b223a13504fd42cc6adc827c8d",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/CineHdPlusProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "cinemacity",
@@ -6090,8 +5938,8 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/CuevanaProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 26773,
-      "observedActualSHA256": "sha256-816c2e996715d2cb0918938acfbf3bee7105458c9e9ffe4febd7e7cbdb6fc73a",
+      "observedActualSize": 30326,
+      "observedActualSHA256": "sha256-e15d28cec4f6709f30983a28c01adb9f2412cc02df95e25a4adece6a868d4196",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/CuevanaProvider.cs3",
@@ -6328,13 +6176,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/DocumaniaTVProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 19129,
-      "observedActualSHA256": "sha256-07ce02d7ff6e334d3529cfb0296b352c084d19519d3ea41116a9fa227fbc9c38",
+      "observedActualSize": 24390,
+      "observedActualSHA256": "sha256-038fdc96fbca0016aca1c5c7974a7ff055adff6d494726fe2b58e3179607158e",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/DocumaniaTVProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "documentaryarea",
@@ -6413,13 +6261,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/DoramasFlixProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 40433,
-      "observedActualSHA256": "sha256-32fa90051611770ab71e9e84ae51fb99df2123cefcf0c791ac9505207a87a80b",
+      "observedActualSize": 34496,
+      "observedActualSHA256": "sha256-bf2a4b9d537aea66e3deb281078f58946b3289a7caab8a5eaab07e8442c3e40e",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/DoramasFlixProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "doramaslatinox",
@@ -6447,13 +6295,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/DoramasYTProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 19929,
-      "observedActualSHA256": "sha256-7b2d374c6459dae63025dca3b5b591b7289e0e7875fb293a735cb047abe382c0",
+      "observedActualSize": 25280,
+      "observedActualSHA256": "sha256-8a37c175d58bf5ace828c311cdda717758b2b15b56e943c169b511add130157e",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/DoramasYTProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "doramyworldprovider",
@@ -6702,13 +6550,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/EntrepeliculasyseriesProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 47814,
-      "observedActualSHA256": "sha256-efb67f3386115729599e7f02eff22be6ffce35f7549bd063b7e1b3c464008b3a",
+      "observedActualSize": 80386,
+      "observedActualSHA256": "sha256-3fbf514e799641295002e8b9ad8eedde7c93604dd3edf63ebb35a4b85245d336",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/EntrepeliculasyseriesProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "eporner",
@@ -6753,13 +6601,13 @@
       "previousUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/Esheaq.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 17200,
-      "observedActualSHA256": "sha256-0ddf05a22da91a821ca43d9723a2ef081237ec4f2aac274952d66ea69c5c9bed",
+      "observedActualSize": 17196,
+      "observedActualSHA256": "sha256-387001daf7577d52a76ee648d70a6a4b6798cedd8f63bd5ddda3631c3dbc0890",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/Esheaq.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "familypornhd",
@@ -7102,6 +6950,23 @@
       "identicalToPublished": true
     },
     {
+      "plugin": "gnulahdprovider",
+      "disposition": "withheld_new",
+      "candidateSourceId": "storm-redblacker8",
+      "previousSourceId": null,
+      "candidateUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/GnulaHDProvider.cs3",
+      "previousUrl": null,
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 28876,
+      "observedActualSHA256": "sha256-b1c739c4fa95fad1fabc915e489368641cebea08ce297d7e2003cc9c2d2c588a",
+      "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
+      "fallbackVerified": false,
+      "fallbackPin": null,
+      "fallbackThroughRecoveryLock": false,
+      "identicalToPublished": false
+    },
+    {
       "plugin": "goldenaudiobook",
       "disposition": "retained_immutable_previous",
       "candidateSourceId": "cnc",
@@ -7280,13 +7145,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/HDFullProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 32702,
-      "observedActualSHA256": "sha256-f104e67b3fbdbe65bb9751462ebdfd2e1ae9d27129d0df78143cedc037a32b3d",
+      "observedActualSize": 36434,
+      "observedActualSHA256": "sha256-f94451ad4e5f4afd849e96ead9a3c9990ff61eeb5866f33dafc2e020c7c209e8",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/HDFullProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "hdhub4u",
@@ -7926,8 +7791,8 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/JKAnimeProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 35872,
-      "observedActualSHA256": "sha256-d144cfec5c1b59ef006e25c08cad4df0d2226262ef2e675241406e2fe8e0f86c",
+      "observedActualSize": 40812,
+      "observedActualSHA256": "sha256-cd1ca6daf1169c4208d5c249ed06e665e18d8d8a4d4b20e920171d92f09d9078",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/JKAnimeProvider.cs3",
@@ -7994,8 +7859,8 @@
       "previousUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/bbd6dcf1318d7c76bbf8c853ec120b857dd7df22/JustPlay.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 760235,
-      "observedActualSHA256": "sha256-cb8a4001b848e953f3a017147db51915d8bddf6b81f62c65a9439632feda6c73",
+      "observedActualSize": 770604,
+      "observedActualSHA256": "sha256-8d07cf6322bddf25027c97876e36513aaec7d58127468e119363631d5e27da37",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/bbd6dcf1318d7c76bbf8c853ec120b857dd7df22/JustPlay.cs3",
@@ -8283,13 +8148,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/LACartoonsProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 20647,
-      "observedActualSHA256": "sha256-8ba9f23e1d2d34685fdc59e10dd318e8e5baf91d74b66a2311a4e0bec7fd3410",
+      "observedActualSize": 26094,
+      "observedActualSHA256": "sha256-21e864833d5afad39a356f09474d9b53edaa8207805fb2d0dba5e6b197362daf",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/LACartoonsProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "lamovieprovider",
@@ -8300,13 +8165,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/LaMovieProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 26641,
-      "observedActualSHA256": "sha256-0e52d7aa601c44915e5d5e321bd858c5264e1c7a61a00271163dafd38afd31fd",
+      "observedActualSize": 30273,
+      "observedActualSHA256": "sha256-71ad13affbeda134c82c13a0f394884b4a74f68e9a52a6a0d2d24b6ed621e87e",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/LaMovieProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "larozatv",
@@ -8351,13 +8216,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/LatAnimeProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 14206,
-      "observedActualSHA256": "sha256-b200d1ac06a03c94f9420fc4d14917a60810543bb3774ae2acb4d12b4cd6e3f4",
+      "observedActualSize": 19755,
+      "observedActualSHA256": "sha256-8b9e50945fe07c22159ef6f1fc087ba942d299087056305c8f8d3a7713489c0c",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/LatAnimeProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "layarasia",
@@ -8725,13 +8590,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/MonoschinosProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 15633,
-      "observedActualSHA256": "sha256-ea0037523c46a7f738e55495344eeaca1e4aa000b04b35f5409586e64f9085d3",
+      "observedActualSize": 21174,
+      "observedActualSHA256": "sha256-08d7ab15f1a085ab83da22b73409aeaa33ab38de905c6b4cba36cf92fefed44e",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/MonoschinosProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "motchill",
@@ -8766,6 +8631,74 @@
       "fallbackPin": null,
       "fallbackThroughRecoveryLock": false,
       "identicalToPublished": false
+    },
+    {
+      "plugin": "moviebox",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "desi",
+      "previousSourceId": "desi",
+      "candidateUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/MovieBox.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/65194c536e5cfc74305a6d749ea3a9a587893032/MovieBox.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 129050,
+      "observedActualSHA256": "sha256-895bbae7ff6ed785c5c9b14a312a91a47f5fa61d46e050c09557ae553fe86d32",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/Faisal0786/Desi/65194c536e5cfc74305a6d749ea3a9a587893032/MovieBox.cs3",
+      "fallbackThroughRecoveryLock": true,
+      "identicalToPublished": true
+    },
+    {
+      "plugin": "movieboxprovider",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "cnc",
+      "previousSourceId": "cnc",
+      "candidateUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProvider.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/423e3925d1ce681cd5292967f6836fc4e81a911c/MovieBoxProvider.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 96452,
+      "observedActualSHA256": "sha256-27e7db37323d93cf5207b71c5ed93ce1814e138dc6dcd9bc72aa52772aa27bb4",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/423e3925d1ce681cd5292967f6836fc4e81a911c/MovieBoxProvider.cs3",
+      "fallbackThroughRecoveryLock": true,
+      "identicalToPublished": true
+    },
+    {
+      "plugin": "movieboxproviderin",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "cnc",
+      "previousSourceId": "cnc",
+      "candidateUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProviderIN.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/423e3925d1ce681cd5292967f6836fc4e81a911c/MovieBoxProviderIN.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 94001,
+      "observedActualSHA256": "sha256-fa3d0c934fe4b982079a505752178d4800b6a8da533e9ea717bf9890752cc7a1",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/423e3925d1ce681cd5292967f6836fc4e81a911c/MovieBoxProviderIN.cs3",
+      "fallbackThroughRecoveryLock": true,
+      "identicalToPublished": true
+    },
+    {
+      "plugin": "movielinkbdprovider",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "cnc",
+      "previousSourceId": "cnc",
+      "candidateUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieLinkBDProvider.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/423e3925d1ce681cd5292967f6836fc4e81a911c/MovieLinkBDProvider.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 64843,
+      "observedActualSHA256": "sha256-a160fa55c9e12848527a7f96ce1e39de8bd1c6acf82d80b94d88c5f4340c9c5d",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/423e3925d1ce681cd5292967f6836fc4e81a911c/MovieLinkBDProvider.cs3",
+      "fallbackThroughRecoveryLock": true,
+      "identicalToPublished": true
     },
     {
       "plugin": "movienestbd",
@@ -8997,13 +8930,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/MundoDonghuaProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 20753,
-      "observedActualSHA256": "sha256-17dd920fbc049242df2e754f54e4026833d4308b9a5b65ef1ab803e78f6d1471",
+      "observedActualSize": 26834,
+      "observedActualSHA256": "sha256-7a7cc522da1ff88fac3f0df318404540afab8c8d79fd5e4d5c3d88e8e1c6b1c5",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/MundoDonghuaProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "mycimaprovider",
@@ -9138,6 +9071,23 @@
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/Sushan64/NetMirror-Extension/0567861c340e5627e4d758bb1778305805868345/Netmirror.cs3",
+      "fallbackThroughRecoveryLock": true,
+      "identicalToPublished": true
+    },
+    {
+      "plugin": "netnaija",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "raghav",
+      "previousSourceId": "raghav",
+      "candidateUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/d0522f2a96987c42c52f646a7759fad82e1aa470/NetNaija.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 113647,
+      "observedActualSHA256": "sha256-c1c57f05038a626b22d1d1fbf577b5cb2b037d85107fdea9ad606ecc920f4a65",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/d0522f2a96987c42c52f646a7759fad82e1aa470/NetNaija.cs3",
       "fallbackThroughRecoveryLock": true,
       "identicalToPublished": true
     },
@@ -9524,13 +9474,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/PeliculasFlixProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 31798,
-      "observedActualSHA256": "sha256-725c49cf82dd80040b0d0781b69197ebd1ac26863a7eb6d8f0174e7da0fcad72",
+      "observedActualSize": 36822,
+      "observedActualSHA256": "sha256-2bce2411d0d5f282bce682d4dfca14bdada573937e5ce2a07c11849c34094791",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/PeliculasFlixProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "pelispediaprovider",
@@ -9541,13 +9491,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/PelispediaProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 16622,
-      "observedActualSHA256": "sha256-35e2f293ec7c6482fa0c9f8c1420ce38c1719f4f3b744884fb5bdd6ad83b4fd7",
+      "observedActualSize": 22207,
+      "observedActualSHA256": "sha256-3e6d1348d79561761d2f1a5c0f481176250baf37be96cf2012965625e4d9c8a6",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/PelispediaProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "pelisplus4kprovider",
@@ -9575,13 +9525,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/PelisplusHDProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 46271,
-      "observedActualSHA256": "sha256-18a05edae96a0c371168f6110c5886eed8a8e6a708fd2ee7193b393957a5f227",
+      "observedActualSize": 78882,
+      "observedActualSHA256": "sha256-9ef9abf64833c1fc0922e7483359da29f6b93d9d3a965521051f4ae69c70c488",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/PelisplusHDProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "pencurimovie",
@@ -9941,6 +9891,23 @@
       "identicalToPublished": true
     },
     {
+      "plugin": "poseidonhd2provider",
+      "disposition": "withheld_new",
+      "candidateSourceId": "storm-redblacker8",
+      "previousSourceId": null,
+      "candidateUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/PoseidonHD2Provider.cs3",
+      "previousUrl": null,
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 70035,
+      "observedActualSHA256": "sha256-473fdbc484bc693015170fbb7ef420424a8977fcc81e9fe5ddc31b2c25a55fe9",
+      "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
+      "fallbackVerified": false,
+      "fallbackPin": null,
+      "fallbackThroughRecoveryLock": false,
+      "identicalToPublished": false
+    },
+    {
       "plugin": "ppvprovider",
       "disposition": "withheld_new",
       "candidateSourceId": "storm-redblacker8",
@@ -9949,8 +9916,8 @@
       "previousUrl": null,
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 36383,
-      "observedActualSHA256": "sha256-38b442afc200f1fe5503ee30fccd7e2da43c0235dfc15bd3b01f086e80ddeaf0",
+      "observedActualSize": 38521,
+      "observedActualSHA256": "sha256-134a3b0f97a4fa11f170340eb19b04b8c18bf34296277fcb896b1feea94d7e8c",
       "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
       "fallbackVerified": false,
       "fallbackPin": null,
@@ -10039,6 +10006,40 @@
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/f629c7ce2f09e1643ac4149a793c20c0901c6f91/RadioIndiaProvider.cs3",
+      "fallbackThroughRecoveryLock": true,
+      "identicalToPublished": true
+    },
+    {
+      "plugin": "raghavanime",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "raghav",
+      "previousSourceId": "raghav",
+      "candidateUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/d0522f2a96987c42c52f646a7759fad82e1aa470/RaghavAnime.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 681888,
+      "observedActualSHA256": "sha256-985ff0d171dbbf98dbafd8fa536b5e904ec9c27a9d68e5017265ef7a44672995",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/d0522f2a96987c42c52f646a7759fad82e1aa470/RaghavAnime.cs3",
+      "fallbackThroughRecoveryLock": true,
+      "identicalToPublished": true
+    },
+    {
+      "plugin": "raghavanimekitsu",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "raghav",
+      "previousSourceId": "raghav",
+      "candidateUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/d0522f2a96987c42c52f646a7759fad82e1aa470/RaghavAnimeKitsu.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 672921,
+      "observedActualSHA256": "sha256-d1e0b91d9c6d2be034a58093268062fa59a41f9267a1467f74014dac97f40212",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/d0522f2a96987c42c52f646a7759fad82e1aa470/RaghavAnimeKitsu.cs3",
       "fallbackThroughRecoveryLock": true,
       "identicalToPublished": true
     },
@@ -10162,6 +10163,23 @@
       "identicalToPublished": true
     },
     {
+      "plugin": "retrotveprovider",
+      "disposition": "withheld_new",
+      "candidateSourceId": "storm-redblacker8",
+      "previousSourceId": null,
+      "candidateUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/RetroTVEProvider.cs3",
+      "previousUrl": null,
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 34652,
+      "observedActualSHA256": "sha256-9b6fccf813df810c541053aa9c3f3003030e6331753d7f009c8b08a6ce82aec3",
+      "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
+      "fallbackVerified": false,
+      "fallbackPin": null,
+      "fallbackThroughRecoveryLock": false,
+      "identicalToPublished": false
+    },
+    {
       "plugin": "reydonghuaprovider",
       "disposition": "retained_immutable_previous",
       "candidateSourceId": "storm-redblacker8",
@@ -10228,6 +10246,23 @@
       "fallbackPin": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/f629c7ce2f09e1643ac4149a793c20c0901c6f91/Rtally.cs3",
       "fallbackThroughRecoveryLock": true,
       "identicalToPublished": true
+    },
+    {
+      "plugin": "rtvcplayprovider",
+      "disposition": "withheld_new",
+      "candidateSourceId": "storm-redblacker8",
+      "previousSourceId": null,
+      "candidateUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/RTVCPlayProvider.cs3",
+      "previousUrl": null,
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 31523,
+      "observedActualSHA256": "sha256-87657320591622e82ef8161b5743baef84110d7bb6cbf8799f7581ef084b6d71",
+      "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
+      "fallbackVerified": false,
+      "fallbackPin": null,
+      "fallbackThroughRecoveryLock": false,
+      "identicalToPublished": false
     },
     {
       "plugin": "samehadakuprovider",
@@ -10323,13 +10358,30 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/SeriesflixProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 22188,
-      "observedActualSHA256": "sha256-428df2a66a46f8da8aed8446b294236ec037a896e4ab7800873c8466698692fd",
+      "observedActualSize": 25157,
+      "observedActualSHA256": "sha256-f9d841f149db1450cc5f5909afbb1c134ea1a6894f751cab3a518b7d66ba4cdf",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/SeriesflixProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
+    },
+    {
+      "plugin": "serieskaoprovider",
+      "disposition": "withheld_new",
+      "candidateSourceId": "storm-redblacker8",
+      "previousSourceId": null,
+      "candidateUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/SeriesKaoProvider.cs3",
+      "previousUrl": null,
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 78787,
+      "observedActualSHA256": "sha256-667cea9661f638be3c59e34957cdba7e405ad76393655328fbed8fe0a2f8bc93",
+      "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
+      "fallbackVerified": false,
+      "fallbackPin": null,
+      "fallbackThroughRecoveryLock": false,
+      "identicalToPublished": false
     },
     {
       "plugin": "seriesmetroprovider",
@@ -10340,13 +10392,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/SeriesMetroProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 17193,
-      "observedActualSHA256": "sha256-ab0489586f5aa1d4d114ac26288705909965894bc90d765f1f09b16b8a21fdc7",
+      "observedActualSize": 22659,
+      "observedActualSHA256": "sha256-1ec69301621456fcd785c31fceff206d5f790fa236c1bf49bddc7624fb7df364",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/SeriesMetroProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "sextb",
@@ -10487,19 +10539,19 @@
     {
       "plugin": "sokuja",
       "disposition": "retained_immutable_previous",
-      "candidateSourceId": "nontonindo",
+      "candidateSourceId": "cs-karma",
       "previousSourceId": "nontonindo",
-      "candidateUrl": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/Sokuja.cs3",
+      "candidateUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Sokuja.cs3",
       "previousUrl": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/650c5059fb79afd8c0cf256ba6efcecdbf909c36/Sokuja.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 25242,
-      "observedActualSHA256": "sha256-61b025aed7446405d8dd06edfbc88a3b949f93f095735f2b7b4c03df878af813",
+      "observedActualSize": 20314,
+      "observedActualSHA256": "sha256-c29286a731be61d5eaedda0df6d5cba97a2087ca3ffa8f670aa278c89632c59b",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/650c5059fb79afd8c0cf256ba6efcecdbf909c36/Sokuja.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "sololatinoprovider",
@@ -10510,13 +10562,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/SoloLatinoProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 58778,
-      "observedActualSHA256": "sha256-5569ad9f5b81d6587cb0e4d00fe034a3ebf9e541d080b3efc2cba5166190082b",
+      "observedActualSize": 97127,
+      "observedActualSHA256": "sha256-7f4bf8e43164cb19d5a2c64d1c4f28980d2d3a29ac9302d1cb7644680d13ce77",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/SoloLatinoProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "sonylivprovider",
@@ -10578,8 +10630,8 @@
       "previousUrl": null,
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 60111,
-      "observedActualSHA256": "sha256-ea36bb395ca4a9ca1dbe577cc00c1f178f5f6e31d642b39b883fc749c8bdfc56",
+      "observedActualSize": 62016,
+      "observedActualSHA256": "sha256-c88e80c34a700d0adf7c5e0677c847e3b14ac561e7a96758f7c4c03222b688bf",
       "fallbackAssessment": "no independently verified immutable previous artifact; no previous entry or provenance",
       "fallbackVerified": false,
       "fallbackPin": null,
@@ -10646,13 +10698,13 @@
       "previousUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/Streamed.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 33987,
-      "observedActualSHA256": "sha256-95e760b2bc6fb879495782aeb31b50bcbd1497a0ec433c143e7465fad9d32973",
+      "observedActualSize": 42167,
+      "observedActualSHA256": "sha256-da044b57fac35eb72ab7a1aa6133ee6640a39a43d1949b432f86ba498d2ab03b",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/Streamed.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "streamflixprovider",
@@ -10714,8 +10766,8 @@
       "previousUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/StreamPlay.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 2592645,
-      "observedActualSHA256": "sha256-661cfe6eae8fc2ccf552630ae3d5cf6eb4825161ff77f35bba5f6727f5d07c7b",
+      "observedActualSize": 2596949,
+      "observedActualSHA256": "sha256-80a747f8584cc6a75ffa2143d8b2b4169daca98907cfa1b1935665d3321ad81b",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/StreamPlay.cs3",
@@ -11156,13 +11208,13 @@
       "previousUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/TioAnimeProvider.cs3",
       "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
       "observedVerification": "hash_verified",
-      "observedActualSize": 19203,
-      "observedActualSHA256": "sha256-db7a9111e1fcef5f8ec69d17e3ffee2f6df558edb7ad09bbc6842174dd12eca4",
+      "observedActualSize": 24522,
+      "observedActualSHA256": "sha256-c4bc03c3e744e84bedb89222ae7f7ea3d2428de8fbd7fd5da714152bef50e8ce",
       "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
       "fallbackVerified": true,
       "fallbackPin": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/TioAnimeProvider.cs3",
       "fallbackThroughRecoveryLock": true,
-      "identicalToPublished": true
+      "identicalToPublished": false
     },
     {
       "plugin": "tokusatsuindo",
@@ -11197,6 +11249,23 @@
       "fallbackPin": "https://raw.githubusercontent.com/phisher98/CXXX/9ed02f794ba7a0981e5f9038fe308c70b156a232/TollyPro.cs3",
       "fallbackThroughRecoveryLock": true,
       "identicalToPublished": false
+    },
+    {
+      "plugin": "toonhub",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "phisher",
+      "previousSourceId": "phisher",
+      "candidateUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonHub.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/ToonHub.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 292398,
+      "observedActualSHA256": "sha256-7cafcfca191c7abba7fb1b2035d9e3f07121ae9d09d0d6aff6ce4b51f45da458",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/ToonHub.cs3",
+      "fallbackThroughRecoveryLock": true,
+      "identicalToPublished": true
     },
     {
       "plugin": "toonix",
@@ -11250,6 +11319,23 @@
       "identicalToPublished": true
     },
     {
+      "plugin": "toontales",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "phisher",
+      "previousSourceId": "phisher",
+      "candidateUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonTales.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/ToonTales.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 192134,
+      "observedActualSHA256": "sha256-3b3bf48306bc2dd52dac8e097799539cddf55666b73e050db6ccfedf368dbc86",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/ToonTales.cs3",
+      "fallbackThroughRecoveryLock": true,
+      "identicalToPublished": true
+    },
+    {
       "plugin": "toonworldforall",
       "disposition": "withheld_new",
       "candidateSourceId": "desi",
@@ -11265,6 +11351,23 @@
       "fallbackPin": null,
       "fallbackThroughRecoveryLock": false,
       "identicalToPublished": false
+    },
+    {
+      "plugin": "topcartoons",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "phisher",
+      "previousSourceId": "phisher",
+      "candidateUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Topcartoons.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/Topcartoons.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 187982,
+      "observedActualSHA256": "sha256-4c07680c14a2cd0bdd4872099649b01c799a6ad88d61d5ec60c678c9e619fd65",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/Topcartoons.cs3",
+      "fallbackThroughRecoveryLock": true,
+      "identicalToPublished": true
     },
     {
       "plugin": "topcinema",
@@ -11588,6 +11691,23 @@
       "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/UHDmoviesProvider.cs3",
       "fallbackThroughRecoveryLock": true,
       "identicalToPublished": false
+    },
+    {
+      "plugin": "ultima",
+      "disposition": "retained_immutable_previous",
+      "candidateSourceId": "phisher",
+      "previousSourceId": "phisher",
+      "candidateUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Ultima.cs3",
+      "previousUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/Ultima.cs3",
+      "candidateReason": "new or changed binary metadata has no previously trusted digest or exact reviewed approval",
+      "observedVerification": "hash_verified",
+      "observedActualSize": 662280,
+      "observedActualSHA256": "sha256-66306332bae9a3d1fd5cd1090e84f7657e2c6acfad91fc73558b8ac5edff983f",
+      "fallbackAssessment": "byte-identical previous release reverified at immutable commit",
+      "fallbackVerified": true,
+      "fallbackPin": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/Ultima.cs3",
+      "fallbackThroughRecoveryLock": true,
+      "identicalToPublished": true
     },
     {
       "plugin": "uncut99",
@@ -12449,195 +12569,14 @@
       "fallbackAssessment": "candidate removal requires explicit review"
     }
   ],
-  "originalSourceReportDigest": "d135d6f0c098a223e4e4322eccd6b081525e6160b8bfc89518be577c0b161015",
+  "originalSourceReportDigest": "15e8b722bf034431b6501fe6521890bb1910990bbd588835867ba997441e8659",
   "inputSnapshotDigests": {
-    "candidate": "07b030ce49de6a2d5804481bec3e27faa7c30792157d2b2d7becffc1a9058c16",
-    "previous": "11aa089e100cfa1e90733bdd432825473c1e300478f24d96d016753348c46117",
-    "candidateProvenance": "6df0c0c1cee1a20829edc5e2a415ce3845e1d702fffd0e00ed4aa47befdde32e",
-    "previousProvenance": "167b9500011d36331e934efffc4a82b82d996d0af2c742c1233ebaa5e0d7f15e"
+    "candidate": "39adbd465a74cd05ec39e0417f60965f1299d469221f687f3458dccd5b7be28a",
+    "previous": "1d3ad09e2334c29fadbcd9a6a85afc129934cef12aea3abdd0380cc819401f00",
+    "candidateProvenance": "30b8e734409b463b9dab09e4035e3545d7b1dbfb6e657566422a60ff441b3830",
+    "previousProvenance": "97f3526cf9e1efc916663662e2cf4c6a7334b255cc237763d0329af495b557b6"
   },
-  "trustedPolicyUpgrades": [
-    {
-      "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "animenosub",
-      "sourceId": "phisher",
-      "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
-      "originalUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Animenosub.cs3",
-      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/Animenosub.cs3",
-      "version": 17,
-      "fileSize": 318409,
-      "fileHash": "sha256-f0c3f28961343df5524e11a80b2f1e96ada3a5743eb63553a514d2cc4df3f2f8",
-      "immutableCommit": "55ba351dd9f7e678a06028b2f12a891338a022dc",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/plugins.json",
-      "pinnedIndexVerified": true,
-      "separateBytesVerified": true
-    },
-    {
-      "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "moviebox",
-      "sourceId": "desi",
-      "sourceRepository": "https://github.com/Faisal0786/Desi",
-      "originalUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/builds/MovieBox.cs3",
-      "url": "https://raw.githubusercontent.com/Faisal0786/Desi/65194c536e5cfc74305a6d749ea3a9a587893032/MovieBox.cs3",
-      "version": 15,
-      "fileSize": 129050,
-      "fileHash": "sha256-895bbae7ff6ed785c5c9b14a312a91a47f5fa61d46e050c09557ae553fe86d32",
-      "immutableCommit": "65194c536e5cfc74305a6d749ea3a9a587893032",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/Faisal0786/Desi/65194c536e5cfc74305a6d749ea3a9a587893032/plugins.json",
-      "pinnedIndexVerified": true,
-      "separateBytesVerified": true
-    },
-    {
-      "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "movieboxprovider",
-      "sourceId": "cnc",
-      "sourceRepository": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-      "originalUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProvider.cs3",
-      "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/423e3925d1ce681cd5292967f6836fc4e81a911c/MovieBoxProvider.cs3",
-      "version": 58,
-      "fileSize": 96452,
-      "fileHash": "sha256-27e7db37323d93cf5207b71c5ed93ce1814e138dc6dcd9bc72aa52772aa27bb4",
-      "immutableCommit": "423e3925d1ce681cd5292967f6836fc4e81a911c",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/423e3925d1ce681cd5292967f6836fc4e81a911c/plugins.json",
-      "pinnedIndexVerified": true,
-      "separateBytesVerified": true
-    },
-    {
-      "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "movieboxproviderin",
-      "sourceId": "cnc",
-      "sourceRepository": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-      "originalUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProviderIN.cs3",
-      "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/423e3925d1ce681cd5292967f6836fc4e81a911c/MovieBoxProviderIN.cs3",
-      "version": 60,
-      "fileSize": 94001,
-      "fileHash": "sha256-fa3d0c934fe4b982079a505752178d4800b6a8da533e9ea717bf9890752cc7a1",
-      "immutableCommit": "423e3925d1ce681cd5292967f6836fc4e81a911c",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/423e3925d1ce681cd5292967f6836fc4e81a911c/plugins.json",
-      "pinnedIndexVerified": true,
-      "separateBytesVerified": true
-    },
-    {
-      "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "movielinkbdprovider",
-      "sourceId": "cnc",
-      "sourceRepository": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-      "originalUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieLinkBDProvider.cs3",
-      "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/423e3925d1ce681cd5292967f6836fc4e81a911c/MovieLinkBDProvider.cs3",
-      "version": 30,
-      "fileSize": 64843,
-      "fileHash": "sha256-a160fa55c9e12848527a7f96ce1e39de8bd1c6acf82d80b94d88c5f4340c9c5d",
-      "immutableCommit": "423e3925d1ce681cd5292967f6836fc4e81a911c",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/423e3925d1ce681cd5292967f6836fc4e81a911c/plugins.json",
-      "pinnedIndexVerified": true,
-      "separateBytesVerified": true
-    },
-    {
-      "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "netnaija",
-      "sourceId": "raghav",
-      "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
-      "originalUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/NetNaija.cs3",
-      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/d0522f2a96987c42c52f646a7759fad82e1aa470/NetNaija.cs3",
-      "version": 25,
-      "fileSize": 113647,
-      "fileHash": "sha256-c1c57f05038a626b22d1d1fbf577b5cb2b037d85107fdea9ad606ecc920f4a65",
-      "immutableCommit": "d0522f2a96987c42c52f646a7759fad82e1aa470",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/d0522f2a96987c42c52f646a7759fad82e1aa470/plugins.json",
-      "pinnedIndexVerified": true,
-      "separateBytesVerified": true
-    },
-    {
-      "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "raghavanime",
-      "sourceId": "raghav",
-      "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
-      "originalUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnime.cs3",
-      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/d0522f2a96987c42c52f646a7759fad82e1aa470/RaghavAnime.cs3",
-      "version": 106,
-      "fileSize": 681888,
-      "fileHash": "sha256-985ff0d171dbbf98dbafd8fa536b5e904ec9c27a9d68e5017265ef7a44672995",
-      "immutableCommit": "d0522f2a96987c42c52f646a7759fad82e1aa470",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/d0522f2a96987c42c52f646a7759fad82e1aa470/plugins.json",
-      "pinnedIndexVerified": true,
-      "separateBytesVerified": true
-    },
-    {
-      "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "raghavanimekitsu",
-      "sourceId": "raghav",
-      "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
-      "originalUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/RaghavAnimeKitsu.cs3",
-      "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/d0522f2a96987c42c52f646a7759fad82e1aa470/RaghavAnimeKitsu.cs3",
-      "version": 57,
-      "fileSize": 672921,
-      "fileHash": "sha256-d1e0b91d9c6d2be034a58093268062fa59a41f9267a1467f74014dac97f40212",
-      "immutableCommit": "d0522f2a96987c42c52f646a7759fad82e1aa470",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/d0522f2a96987c42c52f646a7759fad82e1aa470/plugins.json",
-      "pinnedIndexVerified": true,
-      "separateBytesVerified": true
-    },
-    {
-      "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "toonhub",
-      "sourceId": "phisher",
-      "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
-      "originalUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonHub.cs3",
-      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/ToonHub.cs3",
-      "version": 14,
-      "fileSize": 292398,
-      "fileHash": "sha256-7cafcfca191c7abba7fb1b2035d9e3f07121ae9d09d0d6aff6ce4b51f45da458",
-      "immutableCommit": "55ba351dd9f7e678a06028b2f12a891338a022dc",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/plugins.json",
-      "pinnedIndexVerified": true,
-      "separateBytesVerified": true
-    },
-    {
-      "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "toontales",
-      "sourceId": "phisher",
-      "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
-      "originalUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/ToonTales.cs3",
-      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/ToonTales.cs3",
-      "version": 7,
-      "fileSize": 192134,
-      "fileHash": "sha256-3b3bf48306bc2dd52dac8e097799539cddf55666b73e050db6ccfedf368dbc86",
-      "immutableCommit": "55ba351dd9f7e678a06028b2f12a891338a022dc",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/plugins.json",
-      "pinnedIndexVerified": true,
-      "separateBytesVerified": true
-    },
-    {
-      "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "topcartoons",
-      "sourceId": "phisher",
-      "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
-      "originalUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Topcartoons.cs3",
-      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/Topcartoons.cs3",
-      "version": 7,
-      "fileSize": 187982,
-      "fileHash": "sha256-4c07680c14a2cd0bdd4872099649b01c799a6ad88d61d5ec60c678c9e619fd65",
-      "immutableCommit": "55ba351dd9f7e678a06028b2f12a891338a022dc",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/plugins.json",
-      "pinnedIndexVerified": true,
-      "separateBytesVerified": true
-    },
-    {
-      "authorizationKind": "trusted_upstream_policy_v1",
-      "plugin": "ultima",
-      "sourceId": "phisher",
-      "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
-      "originalUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Ultima.cs3",
-      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/Ultima.cs3",
-      "version": 80,
-      "fileSize": 662280,
-      "fileHash": "sha256-66306332bae9a3d1fd5cd1090e84f7657e2c6acfad91fc73558b8ac5edff983f",
-      "immutableCommit": "55ba351dd9f7e678a06028b2f12a891338a022dc",
-      "pinnedIndexUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/plugins.json",
-      "pinnedIndexVerified": true,
-      "separateBytesVerified": true
-    }
-  ],
+  "trustedPolicyUpgrades": [],
   "releaseEligible": true,
   "publicationMethod": "guarded_per_plugin_compatibility",
   "candidateStatusDisclaimer": "A deferred mutable URL does NOT guarantee the old bytes remain available. Unverified metadata is held from the previous release only. Publication never approves a different binary on this basis."

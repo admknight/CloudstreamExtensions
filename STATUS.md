@@ -1,19 +1,19 @@
 # Production Aggregation Status
 
-Generated: **2026-12-29 07:01:23 UTC**
+Generated: **2026-12-30 06:16:14 UTC**
 
 Candidate status: **READY - GUARDED, 11 UPSTREAM UPDATES DEFERRED FOR REVIEW**
 
 | Available | Package failures | Active sources | Failed sources | Added | Updated | Removed |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 543 | 0 | 37 | 0 | 0 | 12 | 0 |
+| 543 | 0 | 37 | 0 | 0 | 0 | 0 |
 
 ## Integrity status — separate from package reachability
 
-- **650 candidate packages** inspected for declared length and SHA-256 when present.
-- **132 candidates** accepted under the published trust rules.
+- **655 candidate packages** inspected for declared length and SHA-256 when present.
+- **120 candidates** accepted under the published trust rules.
 - **11 existing plugin entries** retained with old metadata because newer upstream candidates were rejected.
-- **400 package URLs** kept on verified, commit-pinned files. For **321** of them, the source currently lists the same file.
+- **412 package URLs** kept on verified, commit-pinned files. For **307** of them, the source currently lists the same file.
 - **0 unchanged legacy entries** have size-only checks without an authenticated SHA-256.
 
 Unverified deferred plugin URLs are still mutable upstream links. Keeping an old manifest entry does **not** freeze the bytes it serves, and does not approve a changed binary. Unresolved incidents remain open for upstream correction and independent release verification.
@@ -29,19 +29,19 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | [ReCloudStream Official Extensions](https://github.com/recloudstream/extensions) | ✅ OK | 5 | 5 | 0 | 0 |
 | [Redowan CloudStream](https://github.com/redowan99/Redowan-CloudStream) | ✅ OK | 15 | 14 | 0 | 3 |
 | [Vietnamese CloudStream Index](https://github.com/t23-02/cloudstream) | ✅ OK | 16 | 0 | 0 | 14 |
-| [Nonton Indo](https://github.com/ExtremeBoyGG/nonton-indo) | ✅ OK | 31 | 15 | 0 | 5 |
+| [Nonton Indo](https://github.com/ExtremeBoyGG/nonton-indo) | ✅ OK | 31 | 15 | 0 | 6 |
 | [Re-3arabi](https://github.com/Abodabodd/re-3arabi) | ✅ OK | 47 | 37 | 0 | 3 |
 | [TheAlyss Repo](https://github.com/TheAlyss/cloudstream-AlyssRepo) | ✅ OK | 4 | 2 | 0 | 1 |
 | [CakesTwix UK/UA](https://github.com/CakesTwix/cloudstream-extensions-uk) | ✅ OK | 22 | 21 | 0 | 0 |
 | [CloudX-V2](https://github.com/Asm0d3usX/CloudX-V2) | ✅ OK | 18 | 0 | 0 | 18 |
-| [Storm-ext Fork by redblacker8](https://github.com/redblacker8/storm-ext) | ✅ OK | 39 | 34 | 0 | 0 |
+| [Storm-ext Fork by redblacker8](https://github.com/redblacker8/storm-ext) | ✅ OK | 44 | 34 | 0 | 0 |
 | [Desi Extensions](https://github.com/Faisal0786/Desi) | ✅ OK | 44 | 10 | 0 | 8 |
 | [FLUMMOX Repo](https://github.com/FlummoxGamer/FLUMMOX-Repo) | ✅ OK | 2 | 2 | 0 | 0 |
 | [Ayu CloudStream Games](https://github.com/errorcode26/Ayu-CloudStream-Games) | ✅ OK | 21 | 0 | 0 | 21 |
 | [raghav repo](https://github.com/KSHITIJ8473/raghav) | ✅ OK | 40 | 26 | 0 | 3 |
 | [DieGon Repository](https://github.com/DieGon7771/ItaliaInStreaming) | ✅ OK | 25 | 17 | 0 | 2 |
 | [Reflex Repo](https://github.com/Reflex755/ReflexRepo) | ✅ OK | 2 | 2 | 0 | 0 |
-| [cs-karma](https://github.com/Kraptor123/cs-Karma) | ✅ OK | 34 | 30 | 0 | 2 |
+| [cs-karma](https://github.com/Kraptor123/cs-Karma) | ✅ OK | 34 | 30 | 0 | 1 |
 | [CNC Repo (All Language)](https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension) | ✅ OK | 50 | 36 | 0 | 1 |
 | [Turkish Providers Repository \| @KekikAkademi](https://github.com/maarrem/cs-Kekik) | ✅ OK | 43 | 0 | 0 | 43 |
 | [CXXX](https://github.com/phisher98/CXXX) | ✅ OK | 87 | 66 | 0 | 4 |
@@ -110,7 +110,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 39 | **[Anime] Animejara** | 4 | mx | Anime, AnimeMovie | cs-karma | Unchanged |
 | 40 | **[Anime] AnimeJlProvider** | 5 | mx | Anime | Storm-ext Fork by redblacker8 | Unchanged |
 | 41 | **[Asian] Animekhor** | 18 | zh | AnimeMovie, Anime | Phisher Repo | Unchanged |
-| 42 | **[Anime] Animenosub** | 17 | en | AnimeMovie, Anime, Cartoon | Phisher Repo | Updated (verified by candidate policy) |
+| 42 | **[Anime] Animenosub** | 17 | en | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
 | 43 | **[Anime] AnimeONProvider** | 51 | uk | Anime, AnimeMovie, OVA | CakesTwix UK/UA | Unchanged |
 | 44 | **[Anime] AnimePahe** | 66 | en | AnimeMovie, Anime, OVA | Phisher Repo | Unchanged |
 | 45 | **[Arabic] Animerco** | 4 | ar | TvSeries, Movie | Re-3arabi | Unchanged |
@@ -380,10 +380,10 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 309 | **[Indian] MLSBDProvider** | 37 | bn | Movie, TvSeries, AnimeMovie, AsianDrama | CNC Repo (All Language) | Unchanged |
 | 310 | **[Anime] MonoschinosProvider** | 9 | mx | Anime, AnimeMovie, OVA | Storm-ext Fork by redblacker8 | Unchanged |
 | 311 | **[Other] MonPlayerProvider** | 9 |  | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 312 | **[Indian] MovieBox** | 15 | hi | Movie, TvSeries, Anime | Desi Extensions | Updated (verified by candidate policy) |
-| 313 | **[Indian] MovieBoxProvider** | 58 | ta | Movie, TvSeries | CNC Repo (All Language) | Updated (verified by candidate policy) |
-| 314 | **[Indian] MovieBoxProviderIN** | 60 | ta | Movie, TvSeries | CNC Repo (All Language) | Updated (verified by candidate policy) |
-| 315 | **[Indian] MovieLinkBDProvider** | 30 | bn | Movie, TvSeries, AnimeMovie, AsianDrama | CNC Repo (All Language) | Updated (verified by candidate policy) |
+| 312 | **[Indian] MovieBox** | 15 | hi | Movie, TvSeries, Anime | Desi Extensions | Unchanged |
+| 313 | **[Indian] MovieBoxProvider** | 58 | ta | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
+| 314 | **[Indian] MovieBoxProviderIN** | 60 | ta | Movie, TvSeries | CNC Repo (All Language) | Unchanged |
+| 315 | **[Indian] MovieLinkBDProvider** | 30 | bn | Movie, TvSeries, AnimeMovie, AsianDrama | CNC Repo (All Language) | Unchanged |
 | 316 | **[Indian] Movies4u** | 18 | hi | Movie, TvSeries | Phisher Repo | Unchanged |
 | 317 | **[Indian] MoviesDrive** | 33 | hi | TvSeries, Movie, AsianDrama, Anime | CSX | Unchanged |
 | 318 | **[Movies] Moviesmod** | 33 |  | TvSeries, Movie, AsianDrama, Anime | CSX | Unchanged |
@@ -404,7 +404,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 333 | **[Movies] NetflixMirrorProvider** | 44 |  | Movie, TvSeries, AsianDrama, Anime | MegaRepo Verified Immutable Recovery | Unchanged |
 | 334 | **[Indian] Netmirror** | 47 | hi | Movie, TvSeries | NetMirror Extension | Unchanged |
 | 335 | **[Indian] NetMovie** | 1 | hi | Movie, TvSeries, Anime | MegaRepo Verified Immutable Recovery | Unchanged |
-| 336 | **[Movies] NetNaija** | 25 | en | Movie, TvSeries, Anime, AnimeMovie, OVA | raghav repo | Updated (verified by candidate policy) |
+| 336 | **[Movies] NetNaija** | 25 | en | Movie, TvSeries, Anime, AnimeMovie, OVA | raghav repo | Unchanged |
 | 337 | **[Live] NetNaija-box** | 8 | en | Movie, TvSeries, Live | raghav repo | Unchanged |
 | 338 | **[Asian] Ngefilm** | 1 | id | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 339 | **[Asian] Nimegami** | 2 | id | AnimeMovie, OVA, Anime | Nonton Indo | Unchanged |
@@ -461,8 +461,8 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 390 | **[Asian] Pusatmovie** | 1 | id | Movie, TvSeries | MegaRepo Verified Immutable Recovery | Unchanged |
 | 391 | **[Live] QuickIPTV** | 9 | en | Live | Phisher Repo | Unchanged |
 | 392 | **[Live] RadioIndiaProvider** | 35 | ta | Live | CNC Repo (All Language) | Unchanged |
-| 393 | **[Anime] RaghavAnime** | 106 | en | Anime, AnimeMovie, OVA | raghav repo | Updated (verified by candidate policy) |
-| 394 | **[Anime] RaghavAnimeKitsu** | 57 | en | Anime, AnimeMovie, OVA | raghav repo | Updated (verified by candidate policy) |
+| 393 | **[Anime] RaghavAnime** | 106 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
+| 394 | **[Anime] RaghavAnimeKitsu** | 57 | en | Anime, AnimeMovie, OVA | raghav repo | Unchanged |
 | 395 | **[Tools] RandomEpisode** | 1 | en | Others | RandomEpisode (reviewed publisher pin) | Unchanged |
 | 396 | **[Indian] RareAnimesIndia** | 12 | hi | Anime, Cartoon, TvSeries, Movie | raghav repo | Unchanged |
 | 397 | **[Movies] RareFilmm** | 15 | en | Movie | CloudStreamHub Recovery Builds | Unchanged |
@@ -535,10 +535,10 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 464 | **[Movies] TLCtr** | 19 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 465 | **[Adult] TollyPro** | 26 | hi | NSFW | CXXX | Unchanged |
 | 466 | **[Other] TombRaider** | 1 | en | Others | MegaRepo Verified Immutable Recovery | Unchanged |
-| 467 | **[Indian] ToonHub** | 14 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Updated (verified by candidate policy) |
+| 467 | **[Indian] ToonHub** | 14 | hi | AnimeMovie, Anime, Cartoon | Phisher Repo | Unchanged |
 | 468 | **[Indian] Toonstream** | 16 | hi | AnimeMovie, Anime, Cartoon, TvSeries, Movie | Phisher Repo | Unchanged |
-| 469 | **[Movies] ToonTales** | 7 | en | Cartoon | Phisher Repo | Updated (verified by candidate policy) |
-| 470 | **[Indian] Topcartoons** | 7 | hi | Cartoon | Phisher Repo | Updated (verified by candidate policy) |
+| 469 | **[Movies] ToonTales** | 7 | en | Cartoon | Phisher Repo | Unchanged |
+| 470 | **[Indian] Topcartoons** | 7 | hi | Cartoon | Phisher Repo | Unchanged |
 | 471 | **[Arabic] TopCinema** | 2 | ar | Movie, tvTypes | Re-3arabi | Unchanged |
 | 472 | **[Movies] Topstreamfilm** | 10 | de | Movie, TvSeries | Phisher Repo | Unchanged |
 | 473 | **[Movies] TorraStream** | 107 | en | Movie, Torrent, AsianDrama, TvSeries, Anime | Phisher Repo | Unchanged |
@@ -563,7 +563,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | 492 | **[Movies] UFDubProvider** | 15 | uk | Anime, AnimeMovie, AsianDrama, Cartoon, TvSeries, Movie | CakesTwix UK/UA | Unchanged |
 | 493 | **[Movies] UgurFilm** | 13 | tr | Movie | MegaRepo Verified Immutable Recovery | Unchanged |
 | 494 | **[Movies] UHDmoviesProvider** | 41 | en | Movie, TvSeries | Phisher Repo | Unchanged |
-| 495 | **[Other] Ultima** | 80 | en | All | Phisher Repo | Updated (verified by candidate policy) |
+| 495 | **[Other] Ultima** | 80 | en | All | Phisher Repo | Unchanged |
 | 496 | **[Other] UltimaBeta** | 7 | en | All | MegaRepo Verified Immutable Recovery | Unchanged |
 | 497 | **[Adult] Uncut99** | 2 | hi | NSFW | CXXX | Unchanged |
 | 498 | **[Adult] UncutMaza** | 8 | hi | NSFW | CXXX | Unchanged |
@@ -692,7 +692,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | IPTVProvider | MegaRepo Verified Immutable Recovery v9 | Tearrs Vietnamese Extension v9 (lower source priority) |
 | JackieChan | MegaRepo Verified Immutable Recovery v4 | Ayu CloudStream Games v4 (lower source priority) |
 | JetFilmizle | MegaRepo Verified Immutable Recovery v41 | Turkish Providers Repository \| @KekikAkademi v41 (lower source priority) |
-| JustPlay | raghav repo v67 | MegaRepo Verified Immutable Recovery v12 (lower version) |
+| JustPlay | raghav repo v69 | MegaRepo Verified Immutable Recovery v12 (lower version) |
 | Kalite18 | MegaRepo Verified Immutable Recovery v2 | Turkish Providers Repository \| @KekikAkademi v2 (lower source priority) |
 | Kawanfilm | MegaRepo Verified Immutable Recovery v1 | CloudX-V2 v1 (lower source priority) |
 | KKPhimProvider | MegaRepo Verified Immutable Recovery v10 | Vietnamese CloudStream Index v10 (lower source priority) |
@@ -735,7 +735,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | PhimTuoiThoProvider | MegaRepo Verified Immutable Recovery v5 | Vietnamese CloudStream Index v5 (lower source priority) |
 | Pokemon | MegaRepo Verified Immutable Recovery v1 | Ayu CloudStream Games v1 (lower source priority) |
 | PornoAnne | MegaRepo Verified Immutable Recovery v3 | Turkish Providers Repository \| @KekikAkademi v3 (lower source priority) |
-| PpvProvider | Storm-ext Fork by redblacker8 v4 | CNC Repo (All Language) v4 (lower source priority) |
+| PpvProvider | Storm-ext Fork by redblacker8 v6 | CNC Repo (All Language) v4 (lower version) |
 | PrinceOfPersia | MegaRepo Verified Immutable Recovery v10 | Ayu CloudStream Games v10 (lower source priority) |
 | Pusatmovie | MegaRepo Verified Immutable Recovery v1 | CloudX-V2 v1 (lower source priority) |
 | RareFilmm | CloudStreamHub Recovery Builds v20 | Turkish Providers Repository \| @KekikAkademi v3 (lower version) |
@@ -749,7 +749,7 @@ Unverified deferred plugin URLs are still mutable upstream links. Keeping an old
 | SezonlukDizi | MegaRepo Verified Immutable Recovery v6 | Turkish Providers Repository \| @KekikAkademi v6 (lower source priority) |
 | SinemaCX | MegaRepo Verified Immutable Recovery v18 | Turkish Providers Repository \| @KekikAkademi v18 (lower source priority) |
 | SkymoviesHD | MegaRepo Verified Immutable Recovery v1 | Cinephile v1 (lower source priority) |
-| Sokuja | Nonton Indo v4 | cs-karma v3 (lower version) |
+| Sokuja | cs-karma v4 | Nonton Indo v4 (lower source priority) |
 | StreamHubOne | Desi Extensions v109 | MegaRepo Verified Immutable Recovery v63 (lower version) |
 | StreamingCommunity | DieGon Repository v54 | doGior's Had Enough v35 (lower version) |
 | StremioProvider | MegaRepo Verified Immutable Recovery v7 | Tearrs Vietnamese Extension v7 (lower source priority) |
