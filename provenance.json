@@ -537,7 +537,7 @@
     "publishedName": "[Indian] AnimeDekhoProvider",
     "category": "Indian",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 71,
+    "selectedVersion": 80,
     "sourceId": "phisher",
     "sourceName": "Phisher Repo",
     "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
@@ -546,7 +546,7 @@
       "Phisher98"
     ],
     "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/AnimeDekhoProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/009a8b2a636419849f0e72556433a52d7b35dc35/AnimeDekhoProvider.cs3"
   },
   {
     "plugin": "Animedubhindi",
@@ -554,7 +554,7 @@
     "publishedName": "[Indian] Animedubhindi",
     "category": "Indian",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 9,
+    "selectedVersion": 18,
     "sourceId": "phisher",
     "sourceName": "Phisher Repo",
     "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
@@ -563,7 +563,7 @@
       "Phisher98"
     ],
     "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Animedubhindi.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/009a8b2a636419849f0e72556433a52d7b35dc35/Animedubhindi.cs3"
   },
   {
     "plugin": "AnimeflvProvider",
@@ -1988,7 +1988,7 @@
     "publishedName": "[Indian] Cinefreak",
     "category": "Indian",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 18,
+    "selectedVersion": 46,
     "sourceId": "phisher",
     "sourceName": "Phisher Repo",
     "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
@@ -1997,7 +1997,7 @@
       "Phisher98"
     ],
     "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Cinefreak.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/Cinefreak.cs3"
   },
   {
     "plugin": "CineHdPlusProvider",
@@ -2141,7 +2141,7 @@
     "publishedName": "[Indian] CNC Verse",
     "category": "Indian",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 117,
+    "selectedVersion": 118,
     "sourceId": "cnc",
     "sourceName": "CNC Repo (All Language)",
     "sourceRepository": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
@@ -2150,7 +2150,7 @@
       "NivinCNC"
     ],
     "originalRepositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "packageUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/3f0db866e7a72999c4e50cc9305cb944b15ad631/CNC%20Verse.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/423e3925d1ce681cd5292967f6836fc4e81a911c/CNC%20Verse.cs3"
   },
   {
     "plugin": "CNC Verse Mobile",
@@ -2158,7 +2158,7 @@
     "publishedName": "[Indian] CNC Verse Mobile",
     "category": "Indian",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 15,
+    "selectedVersion": 16,
     "sourceId": "cnc",
     "sourceName": "CNC Repo (All Language)",
     "sourceRepository": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
@@ -2167,7 +2167,7 @@
       "NivinCNC"
     ],
     "originalRepositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "packageUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/3f0db866e7a72999c4e50cc9305cb944b15ad631/CNC%20Verse%20Mobile.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/423e3925d1ce681cd5292967f6836fc4e81a911c/CNC%20Verse%20Mobile.cs3"
   },
   {
     "plugin": "CoaninetProvider",
@@ -2367,7 +2367,7 @@
     "publishedName": "[Indian] Desicinemas",
     "category": "Indian",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 19,
+    "selectedVersion": 23,
     "sourceId": "phisher",
     "sourceName": "Phisher Repo",
     "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
@@ -2376,7 +2376,7 @@
       "Phisher98"
     ],
     "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Desicinemas.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/Desicinemas.cs3"
   },
   {
     "plugin": "DesiSerialsProvider",
@@ -2811,7 +2811,7 @@
     "publishedName": "[Indian] DudeFilms",
     "category": "Indian",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 13,
+    "selectedVersion": 22,
     "sourceId": "phisher",
     "sourceName": "Phisher Repo",
     "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
@@ -2820,7 +2820,7 @@
       "Phisher98"
     ],
     "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/DudeFilms.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/DudeFilms.cs3"
   },
   {
     "plugin": "Dutamovie",
@@ -3223,7 +3223,7 @@
     "publishedName": "[Movies] FourKHDHub",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 41,
+    "selectedVersion": 53,
     "sourceId": "phisher",
     "sourceName": "Phisher Repo",
     "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
@@ -3232,7 +3232,7 @@
       "Phisher98"
     ],
     "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/FourKHDHub.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/FourKHDHub.cs3"
   },
   {
     "plugin": "FranceTV",
@@ -3673,7 +3673,7 @@
     "publishedName": "[Indian] HDhub4u",
     "category": "Indian",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 57,
+    "selectedVersion": 69,
     "sourceId": "phisher",
     "sourceName": "Phisher Repo",
     "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
@@ -3682,7 +3682,7 @@
       "Phisher98"
     ],
     "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/HDhub4u.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/HDhub4u.cs3"
   },
   {
     "plugin": "Hdmovie2",
@@ -4630,7 +4630,7 @@
     "publishedName": "[Movies] KisskhProvider",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 31,
+    "selectedVersion": 32,
     "sourceId": "phisher",
     "sourceName": "Phisher Repo",
     "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
@@ -4639,7 +4639,7 @@
       "Phisher98,Hexated,Peerless"
     ],
     "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/df22be3649918e410e2bf67869f7edd4ee98584a/KisskhProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/KisskhProvider.cs3"
   },
   {
     "plugin": "KKPhimProvider",
@@ -5396,7 +5396,7 @@
     "publishedName": "[Indian] Movies4u",
     "category": "Indian",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 18,
+    "selectedVersion": 31,
     "sourceId": "phisher",
     "sourceName": "Phisher Repo",
     "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
@@ -5405,7 +5405,7 @@
       "Phisher98"
     ],
     "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Movies4u.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/Movies4u.cs3"
   },
   {
     "plugin": "MoviesDrive",
@@ -5754,7 +5754,7 @@
     "publishedName": "[Live] NetNaija-box",
     "category": "Live",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 8,
+    "selectedVersion": 11,
     "sourceId": "raghav",
     "sourceName": "raghav repo",
     "sourceRepository": "https://github.com/KSHITIJ8473/raghav",
@@ -5763,7 +5763,7 @@
       "raghav"
     ],
     "originalRepositoryUrl": "https://github.com/KSHITIJ8473/raghav",
-    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/NetNaija-box.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/d0522f2a96987c42c52f646a7759fad82e1aa470/NetNaija-box.cs3"
   },
   {
     "plugin": "Ngefilm",
@@ -7460,7 +7460,7 @@
     "publishedName": "[Movies] StreamPlay",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 687,
+    "selectedVersion": 779,
     "sourceId": "phisher",
     "sourceName": "Phisher Repo",
     "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
@@ -7470,7 +7470,7 @@
       "Hexated"
     ],
     "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/StreamPlay.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/009a8b2a636419849f0e72556433a52d7b35dc35/StreamPlay.cs3"
   },
   {
     "plugin": "Stremio",
@@ -8057,7 +8057,7 @@
     "publishedName": "[Movies] Topstreamfilm",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 10,
+    "selectedVersion": 14,
     "sourceId": "phisher",
     "sourceName": "Phisher Repo",
     "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
@@ -8066,7 +8066,7 @@
       "Phisher"
     ],
     "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/df22be3649918e410e2bf67869f7edd4ee98584a/Topstreamfilm.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/Topstreamfilm.cs3"
   },
   {
     "plugin": "TorraStream",
@@ -8432,7 +8432,7 @@
     "publishedName": "[Movies] UHDmoviesProvider",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 41,
+    "selectedVersion": 57,
     "sourceId": "phisher",
     "sourceName": "Phisher Repo",
     "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
@@ -8441,7 +8441,7 @@
       "Phisher98"
     ],
     "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/UHDmoviesProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/UHDmoviesProvider.cs3"
   },
   {
     "plugin": "Ultima",
@@ -8859,7 +8859,7 @@
     "publishedName": "[Movies] XDMovies",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 26,
+    "selectedVersion": 44,
     "sourceId": "phisher",
     "sourceName": "Phisher Repo",
     "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
@@ -8868,7 +8868,7 @@
       "Phisher98"
     ],
     "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/XDMovies.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/XDMovies.cs3"
   },
   {
     "plugin": "Xhamster",
@@ -9267,7 +9267,7 @@
     "publishedName": "[Indian] Zinkmovies",
     "category": "Indian",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 12,
+    "selectedVersion": 29,
     "sourceId": "phisher",
     "sourceName": "Phisher Repo",
     "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
@@ -9276,6 +9276,6 @@
       "Phisher98"
     ],
     "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Zinkmovies.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/Zinkmovies.cs3"
   }
 ]

@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798611378,
+ "generatedAt": 1798697640,
  "repositories": {
   "abodabodd/re-3arabi": {
    "packages": {
@@ -621,7 +621,7 @@
      "weeks": 1
     }
    },
-   "stars": 189
+   "stars": 191
   },
   "cranberrysoup/aniyomicompatextension": {
    "packages": {
@@ -847,16 +847,16 @@
      "weeks": 1
     },
     "cloudstreamhub": {
-     "last": 1796908676,
-     "weeks": 6
+     "last": 1798668893,
+     "weeks": 7
     },
     "core": {
-     "last": 1796908676,
-     "weeks": 6
+     "last": 1798668893,
+     "weeks": 7
     },
     "diziizle": {
-     "last": 1791973359,
-     "weeks": 1
+     "last": 1798668893,
+     "weeks": 2
     },
     "dizilla": {
      "last": 1789579533,
@@ -1500,8 +1500,8 @@
    "packages": {},
    "source": {
     "anichan": {
-     "last": 1789245222,
-     "weeks": 2
+     "last": 1798693299,
+     "weeks": 3
     },
     "anidap": {
      "last": 1789927119,
@@ -1516,8 +1516,8 @@
      "weeks": 2
     },
     "anilight": {
-     "last": 1794515593,
-     "weeks": 1
+     "last": 1798693299,
+     "weeks": 3
     },
     "animeinweb": {
      "last": 1796683007,
@@ -1588,8 +1588,8 @@
      "weeks": 3
     },
     "gotaku": {
-     "last": 1793821521,
-     "weeks": 4
+     "last": 1798692764,
+     "weeks": 5
     },
     "hdghartv": {
      "last": 1788846245,
@@ -1604,7 +1604,7 @@
      "weeks": 3
     },
     "justplay": {
-     "last": 1798579038,
+     "last": 1798660678,
      "weeks": 12
     },
     "kdesa": {
@@ -1620,8 +1620,8 @@
      "weeks": 2
     },
     "livetgtv + m3u player": {
-     "last": 1794556728,
-     "weeks": 1
+     "last": 1798641216,
+     "weeks": 2
     },
     "livetvprovider": {
      "last": 1795189800,
@@ -1632,8 +1632,8 @@
      "weeks": 2
     },
     "movy": {
-     "last": 1797888406,
-     "weeks": 2
+     "last": 1798660678,
+     "weeks": 3
     },
     "multimovies": {
      "last": 1797962075,
@@ -1668,20 +1668,20 @@
      "weeks": 1
     },
     "raghavanime": {
-     "last": 1798287752,
-     "weeks": 15
+     "last": 1798693299,
+     "weeks": 16
     },
     "raghavanimekitsu": {
-     "last": 1798287752,
-     "weeks": 13
+     "last": 1798693299,
+     "weeks": 14
     },
     "rareanimesindia": {
      "last": 1795088111,
      "weeks": 4
     },
     "reanime": {
-     "last": 1798137574,
-     "weeks": 5
+     "last": 1798692764,
+     "weeks": 6
     },
     "replayzone": {
      "last": 1792437619,
@@ -1723,12 +1723,16 @@
      "last": 1795534475,
      "weeks": 3
     },
+    "xanime": {
+     "last": 1798693299,
+     "weeks": 1
+    },
     "yupflix": {
      "last": 1785500551,
      "weeks": 1
     }
    },
-   "stars": 22
+   "stars": 23
   },
   "maarrem/cs-kekik": {
    "stars": 94
@@ -1853,7 +1857,7 @@
      "weeks": 3
     }
    },
-   "stars": 527
+   "stars": 528
   },
   "nuyuls79/streamplay-movie": {
    "packages": {},
@@ -1940,11 +1944,11 @@
      "weeks": 2
     },
     "animedekhoprovider": {
-     "last": 1798465568,
+     "last": 1798623719,
      "weeks": 4
     },
     "animedubhindi": {
-     "last": 1798466478,
+     "last": 1798623719,
      "weeks": 2
     },
     "animekhor": {
@@ -1984,8 +1988,8 @@
      "weeks": 2
     },
     "anivortex": {
-     "last": 1789013678,
-     "weeks": 2
+     "last": 1798623719,
+     "weeks": 3
     },
     "aniworld": {
      "last": 1796154394,
@@ -1996,8 +2000,8 @@
      "weeks": 4
     },
     "bapphim": {
-     "last": 1797942547,
-     "weeks": 1
+     "last": 1798623516,
+     "weeks": 2
     },
     "blogdepelis": {
      "last": 1797943340,
@@ -2128,8 +2132,8 @@
      "weeks": 1
     },
     "movieboxprovider": {
-     "last": 1798205562,
-     "weeks": 10
+     "last": 1798696814,
+     "weeks": 11
     },
     "movienestbd": {
      "last": 1795464376,
@@ -2208,12 +2212,12 @@
      "weeks": 2
     },
     "streamplay": {
-     "last": 1798543314,
-     "weeks": 24
+     "last": 1798697157,
+     "weeks": 25
     },
     "submaster": {
-     "last": 1798514361,
-     "weeks": 1
+     "last": 1798682642,
+     "weeks": 2
     },
     "superstream": {
      "last": 1790341615,
@@ -2236,7 +2240,7 @@
      "weeks": 1
     },
     "toonhub": {
-     "last": 1798293461,
+     "last": 1798623719,
      "weeks": 1
     },
     "toonstream": {
@@ -2669,7 +2673,7 @@
     },
     "sololatinoprovider": {
      "last": 1798576033,
-     "weeks": 7
+     "weeks": 6
     },
     "sportsbiteprovider": {
      "last": 1794367280,

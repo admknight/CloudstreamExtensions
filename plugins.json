@@ -644,16 +644,16 @@
     "fileHash": "sha256-b2b8ec207987c93dc94cd28b5c333c9fef950aa5646489c492e6bb80838522da"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/AnimeDekhoProvider.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/009a8b2a636419849f0e72556433a52d7b35dc35/AnimeDekhoProvider.cs3",
     "status": 1,
-    "version": 71,
+    "version": 80,
     "name": "[Indian] AnimeDekhoProvider",
     "internalName": "AnimeDekhoProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "Includes AnimeDekho,OnePace(DUB,SUB) and HindiSubAnime",
-    "fileSize": 116521,
+    "fileSize": 360261,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "hi",
     "tvTypes": [
@@ -661,21 +661,21 @@
       "Anime",
       "Cartoon"
     ],
-    "iconUrl": "https://animedekho.app/wp-content/uploads/2023/07/AnimeDekho-Logo-300x-1.png",
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/AnimeDekhoProvider.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d6951b87ae180bcb0ce5ab7a5459cc8f84c55a54fc23dcd332188cd34b4da3b3"
+    "fileHash": "sha256-62ab28388fa5c695899329f10444846920d8f0661ebfdf14f01a03092d6dab4d"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Animedubhindi.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/009a8b2a636419849f0e72556433a52d7b35dc35/Animedubhindi.cs3",
     "status": 1,
-    "version": 9,
+    "version": 18,
     "name": "[Indian] Animedubhindi",
     "internalName": "Animedubhindi",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "Anime in Multi Lang",
-    "fileSize": 86532,
+    "fileSize": 277173,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "hi",
     "tvTypes": [
@@ -683,9 +683,9 @@
       "Anime",
       "Cartoon"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=animedubhindi.cc&sz=%size%",
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Animedubhindi.png",
     "apiVersion": 1,
-    "fileHash": "sha256-6de8eba6875e3ed914c94d8acafe787c3a80bd7575724d10d664734736e9baab"
+    "fileHash": "sha256-17fd1221984b0a1c09fccc3042667c3586792a6563eb3eb8d8d2a093f879c7b4"
   },
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/AnimeflvProvider.cs3",
@@ -2455,16 +2455,16 @@
     "jarHash": "sha256-399eb05b247296144e0880f22cdf45edb1f59f16739a2e428b40797aad77bf41"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Cinefreak.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/Cinefreak.cs3",
     "status": 1,
-    "version": 18,
+    "version": 46,
     "name": "[Indian] Cinefreak",
     "internalName": "Cinefreak",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "Bangla/Hindi Movies/Series",
-    "fileSize": 128468,
+    "fileSize": 440227,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "bn",
     "tvTypes": [
@@ -2472,9 +2472,9 @@
       "TvSeries",
       "Anime"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/cinefreak.png",
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/cinefreak.png",
     "apiVersion": 1,
-    "fileHash": "sha256-139ace8b702d215dd6085ccb082f774ac3cf6d99fb0420c286998ab8431f8df3"
+    "fileHash": "sha256-a193237dfa81c46d1f2f62a35ace725f863a242d4cb50fcc8f2351855609012c"
   },
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/CineHdPlusProvider.cs3",
@@ -2653,10 +2653,10 @@
   },
   {
     "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CNC%20Verse/icon.png",
-    "fileHash": "sha256-7163e5cf6c0653b796af364045e86fcb075ec2d532dca502aeba1d9040aae7e6",
+    "fileHash": "sha256-954863ccc22af37b8210fd29720170426d6d07099cbd814e8d2362b76cad8590",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "fileSize": 95033,
+    "fileSize": 96703,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -2666,18 +2666,18 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 117,
+    "version": 118,
     "internalName": "CNC Verse",
     "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/3f0db866e7a72999c4e50cc9305cb944b15ad631/CNC%20Verse.cs3",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/423e3925d1ce681cd5292967f6836fc4e81a911c/CNC%20Verse.cs3",
     "name": "[Indian] CNC Verse"
   },
   {
     "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CNC%20Verse%20Mobile/logo.jpeg",
-    "fileHash": "sha256-7a68bbe1c984cd73b2c52867a8dba5ca2d67f87861c399e8f67a7908c85cbad0",
+    "fileHash": "sha256-5409a2e739b28a5d03a681435a7259621899c871b4aa744997019efc95f98791",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
-    "fileSize": 100194,
+    "fileSize": 102035,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -2687,10 +2687,10 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 15,
+    "version": 16,
     "internalName": "CNC Verse Mobile",
     "description": "NetMirror Mobile API",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/3f0db866e7a72999c4e50cc9305cb944b15ad631/CNC%20Verse%20Mobile.cs3",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/423e3925d1ce681cd5292967f6836fc4e81a911c/CNC%20Verse%20Mobile.cs3",
     "name": "[Indian] CNC Verse Mobile"
   },
   {
@@ -2919,25 +2919,25 @@
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Desicinemas.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/Desicinemas.cs3",
     "status": 1,
-    "version": 19,
+    "version": 23,
     "name": "[Indian] Desicinemas",
     "internalName": "Desicinemas",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "Contains BollyZone",
-    "fileSize": 71186,
+    "fileSize": 224328,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "hi",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://desicinemas.to&size=%size%",
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Desicinemas.png",
     "apiVersion": 1,
-    "fileHash": "sha256-af11ff05f1d3691b0a3271bd91041b47fab5bb36bec2ee961c10c7b4f88615d7"
+    "fileHash": "sha256-4c9c3d038ab66eab3c88dcb08bce237965cd8c11f29d96d6f07493ea3f60f4ba"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=desi-serials.to&sz=%size%",
@@ -3452,25 +3452,25 @@
     "fileHash": "sha256-da0ee98dff970cd82ae55f2a1d0e3247f2888cac3bc962f2965778931f74bf51"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/DudeFilms.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/DudeFilms.cs3",
     "status": 1,
-    "version": 13,
+    "version": 22,
     "name": "[Indian] DudeFilms",
     "internalName": "DudeFilms",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "Watch Movies & TvSeries (Multi-Lang)",
-    "fileSize": 102719,
+    "fileSize": 271545,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "hi",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/dudefilms.png",
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/dudefilms.png",
     "apiVersion": 1,
-    "fileHash": "sha256-0faf7002c7be58a406a6d3d7d826389ee64d24e987bc8ae21496d15edae34019"
+    "fileHash": "sha256-654ff2b43a75d7456b5f683c1db25628f79e9a61513ab9a0b3882fa1c50d1a99"
   },
   {
     "iconUrl": "https://i.ibb.co.com/SwTXWck9/dutamovie.png",
@@ -3950,25 +3950,25 @@
     "fileHash": "sha256-4bd17710924bea32c9db205a8774fe7e86cc087231818a336afcc05795ff25d0"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/FourKHDHub.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/FourKHDHub.cs3",
     "status": 1,
-    "version": 41,
+    "version": 53,
     "name": "[Movies] FourKHDHub",
     "internalName": "FourKHDHub",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "4K Movies Extension by HDHUB4U",
-    "fileSize": 99054,
+    "fileSize": 299112,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/4KHDHUB-Bright-Logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/4KHDHUB-Bright-Logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-8b6b1189b27ef61b4d2e6ee87af446980ad0d43f386294dc9ecd44a360bab9ed"
+    "fileHash": "sha256-fa7de19eeeecfacb4bcfb824d9b5837c4452945854d2854936910c349a17e7cd"
   },
   {
     "apiVersion": 1,
@@ -4486,15 +4486,15 @@
     "fileHash": "sha256-f104e67b3fbdbe65bb9751462ebdfd2e1ae9d27129d0df78143cedc037a32b3d"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/HDhub4u.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/HDhub4u.cs3",
     "status": 1,
-    "version": 57,
+    "version": 69,
     "name": "[Indian] HDhub4u",
     "internalName": "HDhub4u",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 115559,
+    "fileSize": 315742,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "hi",
     "tvTypes": [
@@ -4502,9 +4502,9 @@
       "TvSeries",
       "Anime"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/HDHUB.png",
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/HDHUB.png",
     "apiVersion": 1,
-    "fileHash": "sha256-a572744692fb558723f03f19229851171a29de67d2cc30523588d6697bd61d67"
+    "fileHash": "sha256-565574e89980c10a6bc854c03c4cc5f66e97814980e9d2ada97464d8a8f5e5be"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/df22be3649918e410e2bf67869f7edd4ee98584a/Hdmovie2.cs3",
@@ -5643,15 +5643,15 @@
     "fileHash": "sha256-8b34a684dfdec534d2bfca1a747ac3babdeeda183cdadbde49e67e62244da7c7"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/df22be3649918e410e2bf67869f7edd4ee98584a/KisskhProvider.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/KisskhProvider.cs3",
     "status": 1,
-    "version": 31,
+    "version": 32,
     "name": "[Movies] KisskhProvider",
     "internalName": "KisskhProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 217894,
+    "fileSize": 217946,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -5662,7 +5662,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/KisskhProvider.png",
     "apiVersion": 1,
-    "fileHash": "sha256-0d67d9332e851268caa8eee70c3539bad2949e91d43e460f39fcd5ddf5422a0e"
+    "fileHash": "sha256-d525d5a61ad892e0fa56b96ff8b805edeace9178d38cb7b8d5f8db3834b800d5"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=kkphim.vip&sz=%size%",
@@ -6571,25 +6571,25 @@
     "name": "[Indian] MovieLinkBDProvider"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Movies4u.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/Movies4u.cs3",
     "status": 1,
-    "version": 18,
+    "version": 31,
     "name": "[Indian] Movies4u",
     "internalName": "Movies4u",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "Movies4u",
-    "fileSize": 122194,
+    "fileSize": 306747,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "hi",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/movies4u.png",
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/movies4u.png",
     "apiVersion": 1,
-    "fileHash": "sha256-2aed6bc10334c66fb69172cad84fa03443fcbf1d4ed0ceaca71ed90f66d3e72a"
+    "fileHash": "sha256-7f377f7dd50e91a935f33648cf6040ced46eda9cbcb30f9b6e7d0cefb2c7031e"
   },
   {
     "url": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/923c5c05a07ea2fb70ae25530d068bf1fbd4da9f/MoviesDrive.cs3",
@@ -7016,16 +7016,16 @@
     "fileHash": "sha256-c1c57f05038a626b22d1d1fbf577b5cb2b037d85107fdea9ad606ecc920f4a65"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/ef62bbcc6dff8702551223f73c8f59439f49101f/NetNaija-box.cs3",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/d0522f2a96987c42c52f646a7759fad82e1aa470/NetNaija-box.cs3",
     "status": 1,
-    "version": 8,
+    "version": 11,
     "name": "[Live] NetNaija-box",
     "internalName": "NetNaija-box",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "NetNaija-box - Multi Language Movies, Series and Live Sports. HD streaming with multiple dubs and subtitles.",
-    "fileSize": 157459,
+    "fileSize": 159297,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -7033,9 +7033,9 @@
       "TvSeries",
       "Live"
     ],
-    "iconUrl": "https://netnaija.film/favicon.ico",
+    "iconUrl": "https://cdn.aptoide.com/imgs/9/7/c/97c80794a7f0fc0b43ea49090343c49d_icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-b489cdcfbd52a9fa0fcf440d3d44e3d3fdb38ccab9766f95b8118fb4e1b2e822"
+    "fileHash": "sha256-2fe1985526629f88bb7bc4132105d37e4c4737ca7ee2e195d304b34b29694c16"
   },
   {
     "iconUrl": "https://i.ibb.co.com/3yVG0DbY/ngefilm.png",
@@ -9101,16 +9101,16 @@
     "fileHash": "sha256-d4fe36878fdab17cfc621443fe89166b445ed4e6b62c382a64df0e8c3c0822e7"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/StreamPlay.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/009a8b2a636419849f0e72556433a52d7b35dc35/StreamPlay.cs3",
     "status": 1,
-    "version": 687,
+    "version": 779,
     "name": "[Movies] StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "description": "#1 best extention based on MultiAPI",
-    "fileSize": 1957398,
+    "description": "#1 best extension based on MultiAPI",
+    "fileSize": 2592645,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -9121,9 +9121,9 @@
       "Cartoon",
       "AnimeMovie"
     ],
-    "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Streamplay.png",
     "apiVersion": 1,
-    "fileHash": "sha256-fc779f9c8e07afba3cca8a9c63c58cd3c40b514cbb4369b6115ad466bf3eca00"
+    "fileHash": "sha256-661cfe6eae8fc2ccf552630ae3d5cf6eb4825161ff77f35bba5f6727f5d07c7b"
   },
   {
     "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/96e785d74114510f7197853fdd1bae2071a88db5/Stremio.cs3",
@@ -9824,16 +9824,16 @@
     "fileHash": "sha256-df67b3c8f47a04bcf892d54bc794507ee0998a46d710d0c4046a2c2bf7e456a2"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/df22be3649918e410e2bf67869f7edd4ee98584a/Topstreamfilm.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/Topstreamfilm.cs3",
     "status": 1,
-    "version": 10,
+    "version": 14,
     "name": "[Movies] Topstreamfilm",
     "internalName": "Topstreamfilm",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "Filme  and Serien (German)",
-    "fileSize": 190356,
+    "fileSize": 205576,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "de",
     "tvTypes": [
@@ -9842,7 +9842,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Topstreamfilm.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-df0faa04d58363fd78e801e1639049159c6a2b3cfb735c3f58932a3c7c591a2c"
+    "fileHash": "sha256-143d523a73189e989045f6af89082d478c30a6b3e8e2ef6e26c179192d45ba72"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/df22be3649918e410e2bf67869f7edd4ee98584a/TorraStream.cs3",
@@ -10298,25 +10298,25 @@
     "fileHash": "sha256-606e1c37ec8bffafb49ef7a4c7a635c5417a8112ab716786cb2e111a7d055cb0"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/UHDmoviesProvider.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/UHDmoviesProvider.cs3",
     "status": 1,
-    "version": 41,
+    "version": 57,
     "name": "[Movies] UHDmoviesProvider",
     "internalName": "UHDmoviesProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "Indian Multi-language 4K Provider",
-    "fileSize": 85336,
+    "fileSize": 297026,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/UHDmoviesProvider/icon.png",
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/UHDmoviesProvider.png",
     "apiVersion": 1,
-    "fileHash": "sha256-5e6b8c57720a397a827d95ef4ea57e7a00489a1023ba57766aa607197700adeb"
+    "fileHash": "sha256-bfea40b51a36f5001c07fd3a58250e7454a053e01e702c69d83d859b26783a3c"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/55ba351dd9f7e678a06028b2f12a891338a022dc/Ultima.cs3",
@@ -10814,16 +10814,16 @@
     "fileHash": "sha256-48facdbf628acb6832dbdb43ba93490cfcb0b742d870f462d81ae499b1680a3e"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/XDMovies.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/XDMovies.cs3",
     "status": 1,
-    "version": 26,
+    "version": 44,
     "name": "[Movies] XDMovies",
     "internalName": "XDMovies",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "Watch Latest Movies",
-    "fileSize": 171074,
+    "fileSize": 371567,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -10834,9 +10834,9 @@
       "Cartoon",
       "AnimeMovie"
     ],
-    "iconUrl": "https://top.xdmovies.wtf/assets/logo1.png",
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/XDMovies.png",
     "apiVersion": 1,
-    "fileHash": "sha256-166766f6243b4713f9ff65377c1631d08a4f3a77667a15e27af1916fc20beae5"
+    "fileHash": "sha256-8f2415981f44a79f11817f849c77a4a9d68470efe6a0c17ba518e2dc78c44492"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://vi.xhspot.com&sz=256",
@@ -11311,15 +11311,15 @@
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/3b67c552158a9dc0f898069974a3a9838743bd64/Zinkmovies.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/Zinkmovies.cs3",
     "status": 1,
-    "version": 12,
+    "version": 29,
     "name": "[Indian] Zinkmovies",
     "internalName": "Zinkmovies",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 141761,
+    "fileSize": 350196,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "hi",
     "tvTypes": [
@@ -11327,8 +11327,8 @@
       "TvSeries",
       "Anime"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/zing.jpg",
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/zing.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-332b93ea2883df4299e14de5579a4c39ce189896c3d52b2ca88e6fafbfa405d2"
+    "fileHash": "sha256-fa70498507753cae09227ccf2f9cbba083acffed9107cec52410de8aed98e414"
   }
 ]
