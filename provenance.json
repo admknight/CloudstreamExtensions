@@ -124,7 +124,7 @@
     "publishedName": "[Movies] AllCalidadProvider",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 4,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -133,7 +133,7 @@
       "redblacker8"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/AllCalidadProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/AllCalidadProvider.cs3"
   },
   {
     "plugin": "AllMovieLandProvider",
@@ -484,7 +484,7 @@
     "publishedName": "[Anime] AnimeAV1Provider",
     "category": "Anime",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 3,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -493,7 +493,7 @@
       "PiterWeb"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/AnimeAV1Provider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/AnimeAV1Provider.cs3"
   },
   {
     "plugin": "AnimeciX",
@@ -673,7 +673,7 @@
     "publishedName": "[Anime] AnimeJlProvider",
     "category": "Anime",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 5,
+    "selectedVersion": 7,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -682,7 +682,7 @@
       "redblacker8"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/AnimeJlProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/AnimeJlProvider.cs3"
   },
   {
     "plugin": "Animekhor",
@@ -1236,7 +1236,7 @@
     "publishedName": "[Movies] AreaDocumentalProvider",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 1,
+    "selectedVersion": 3,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -1245,7 +1245,7 @@
       "redblacker8"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/AreaDocumentalProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/AreaDocumentalProvider.cs3"
   },
   {
     "plugin": "AriaOfSorrow",
@@ -2005,7 +2005,7 @@
     "publishedName": "[Movies] CineHdPlusProvider",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 4,
+    "selectedVersion": 6,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -2014,7 +2014,7 @@
       "redblacker8"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/CineHdPlusProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/CineHdPlusProvider.cs3"
   },
   {
     "plugin": "Cinemacity",
@@ -2282,7 +2282,7 @@
     "publishedName": "[Movies] CuevanaProvider",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 15,
+    "selectedVersion": 17,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -2291,7 +2291,7 @@
       "Stormunblessed"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/CuevanaProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/CuevanaProvider.cs3"
   },
   {
     "plugin": "DailymotionProvider",
@@ -2573,7 +2573,7 @@
     "publishedName": "[Movies] DocumaniaTVProvider",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 2,
+    "selectedVersion": 5,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -2582,7 +2582,7 @@
       "redblacker8"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/DocumaniaTVProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/DocumaniaTVProvider.cs3"
   },
   {
     "plugin": "DocumentaryArea",
@@ -2692,7 +2692,7 @@
     "publishedName": "[Asian] DoramasFlixProvider",
     "category": "Asian",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 8,
+    "selectedVersion": 10,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -2701,7 +2701,7 @@
       "Stormunblessed"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/DoramasFlixProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/DoramasFlixProvider.cs3"
   },
   {
     "plugin": "DoramasLatinoX",
@@ -2726,7 +2726,7 @@
     "publishedName": "[Asian] DoramasYTProvider",
     "category": "Asian",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 7,
+    "selectedVersion": 9,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -2735,7 +2735,7 @@
       "Stormunblessed"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/DoramasYTProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/DoramasYTProvider.cs3"
   },
   {
     "plugin": "DoramyWorldProvider",
@@ -2931,16 +2931,17 @@
     "publishedName": "[Movies] EntrepeliculasyseriesProvider",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 12,
+    "selectedVersion": 14,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
     "sourceIndex": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/plugins.json",
     "originalAuthors": [
-      "Stormunblessed"
+      "Stormunblessed",
+      "T4sabio"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/EntrepeliculasyseriesProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/EntrepeliculasyseriesProvider.cs3"
   },
   {
     "plugin": "Eporner",
@@ -2982,7 +2983,7 @@
     "publishedName": "[Arabic] Esheaq",
     "category": "Arabic",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 27,
+    "selectedVersion": 28,
     "sourceId": "cs-karma",
     "sourceName": "cs-karma",
     "sourceRepository": "https://github.com/Kraptor123/cs-Karma",
@@ -2991,7 +2992,7 @@
       "kraptor"
     ],
     "originalRepositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
-    "packageUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/Esheaq.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/811dc8c5df616cb109dde1d8e3d979855c98c28c/Esheaq.cs3"
   },
   {
     "plugin": "Faselhd",
@@ -3656,7 +3657,7 @@
     "publishedName": "[Movies] HDFullProvider",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 5,
+    "selectedVersion": 7,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -3665,7 +3666,7 @@
       "redblacker8"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/HDFullProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/HDFullProvider.cs3"
   },
   {
     "plugin": "HDhub4u",
@@ -4424,7 +4425,7 @@
     "publishedName": "[Anime] JKAnimeProvider",
     "category": "Anime",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 9,
+    "selectedVersion": 12,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -4433,7 +4434,7 @@
       "Stormunblessed"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/JKAnimeProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/JKAnimeProvider.cs3"
   },
   {
     "plugin": "JPFilms",
@@ -4817,16 +4818,17 @@
     "publishedName": "[Movies] LACartoonsProvider",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 6,
+    "selectedVersion": 9,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
     "sourceIndex": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/plugins.json",
     "originalAuthors": [
-      "Stormunblessed"
+      "Stormunblessed",
+      "T4sabio"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/LACartoonsProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/LACartoonsProvider.cs3"
   },
   {
     "plugin": "LaMovieProvider",
@@ -4834,7 +4836,7 @@
     "publishedName": "[Movies] LaMovieProvider",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 2,
+    "selectedVersion": 4,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -4843,7 +4845,7 @@
       "redblacker8"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/LaMovieProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/LaMovieProvider.cs3"
   },
   {
     "plugin": "Latanime",
@@ -4868,7 +4870,7 @@
     "publishedName": "[Anime] LatAnimeProvider",
     "category": "Anime",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 5,
+    "selectedVersion": 7,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -4877,7 +4879,7 @@
       "redblacker8"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/LatAnimeProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/LatAnimeProvider.cs3"
   },
   {
     "plugin": "LayarKaca",
@@ -5294,7 +5296,7 @@
     "publishedName": "[Anime] MonoschinosProvider",
     "category": "Anime",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 9,
+    "selectedVersion": 11,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -5303,7 +5305,7 @@
       "Stormunblessed"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/MonoschinosProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/MonoschinosProvider.cs3"
   },
   {
     "plugin": "MonPlayerProvider",
@@ -5549,7 +5551,7 @@
     "publishedName": "[Anime] MundoDonghuaProvider",
     "category": "Anime",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 4,
+    "selectedVersion": 6,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -5558,7 +5560,7 @@
       "Stormunblessed"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/MundoDonghuaProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/MundoDonghuaProvider.cs3"
   },
   {
     "plugin": "MyCimaProvider",
@@ -6179,7 +6181,7 @@
     "publishedName": "[Movies] PeliculasFlixProvider",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 3,
+    "selectedVersion": 5,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -6188,7 +6190,7 @@
       "Stormunblessed"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/PeliculasFlixProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/PeliculasFlixProvider.cs3"
   },
   {
     "plugin": "PelispediaProvider",
@@ -6196,7 +6198,7 @@
     "publishedName": "[Movies] PelispediaProvider",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 7,
+    "selectedVersion": 9,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -6205,7 +6207,7 @@
       "Stormunblessed"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/PelispediaProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/PelispediaProvider.cs3"
   },
   {
     "plugin": "Pelisplus4KProvider",
@@ -6230,16 +6232,17 @@
     "publishedName": "[Movies] PelisplusHDProvider",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 14,
+    "selectedVersion": 15,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
     "sourceIndex": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/plugins.json",
     "originalAuthors": [
-      "Stormunblessed"
+      "Stormunblessed",
+      "T4sabio"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/PelisplusHDProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/PelisplusHDProvider.cs3"
   },
   {
     "plugin": "Pencurimovie",
@@ -7067,7 +7070,7 @@
     "publishedName": "[Movies] SeriesflixProvider",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 4,
+    "selectedVersion": 7,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -7076,7 +7079,7 @@
       "Stormunblessed"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/SeriesflixProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/SeriesflixProvider.cs3"
   },
   {
     "plugin": "SeriesMetroProvider",
@@ -7084,7 +7087,7 @@
     "publishedName": "[Movies] SeriesMetroProvider",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 4,
+    "selectedVersion": 6,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -7093,7 +7096,7 @@
       "Stormunblessed"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/SeriesMetroProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/SeriesMetroProvider.cs3"
   },
   {
     "plugin": "SeriousSam",
@@ -7323,16 +7326,17 @@
     "publishedName": "[Movies] SoloLatinoProvider",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 12,
+    "selectedVersion": 15,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
     "sourceIndex": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/plugins.json",
     "originalAuthors": [
-      "redblacker8"
+      "redblacker8",
+      "T4sabio"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/SoloLatinoProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/SoloLatinoProvider.cs3"
   },
   {
     "plugin": "spankbang",
@@ -7391,7 +7395,7 @@
     "publishedName": "[Live] Streamed",
     "category": "Live",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 31,
+    "selectedVersion": 33,
     "sourceId": "cs-karma",
     "sourceName": "cs-karma",
     "sourceRepository": "https://github.com/Kraptor123/cs-Karma",
@@ -7400,7 +7404,7 @@
       "kraptor"
     ],
     "originalRepositoryUrl": "https://github.com/Kraptor123/Cs-Karma",
-    "packageUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/Streamed.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/811dc8c5df616cb109dde1d8e3d979855c98c28c/Streamed.cs3"
   },
   {
     "plugin": "StreamFlixProvider",
@@ -7460,7 +7464,7 @@
     "publishedName": "[Movies] StreamPlay",
     "category": "Movies",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 779,
+    "selectedVersion": 780,
     "sourceId": "phisher",
     "sourceName": "Phisher Repo",
     "sourceRepository": "https://github.com/phisher98/cloudstream-extensions-phisher",
@@ -7470,7 +7474,7 @@
       "Hexated"
     ],
     "originalRepositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/009a8b2a636419849f0e72556433a52d7b35dc35/StreamPlay.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/ffc1c25dee6541ac1b2872d04ed3760485d9314f/StreamPlay.cs3"
   },
   {
     "plugin": "Stremio",
@@ -7904,7 +7908,7 @@
     "publishedName": "[Anime] TioAnimeProvider",
     "category": "Anime",
     "maintainer": "Adam Knight (Maintainer)",
-    "selectedVersion": 4,
+    "selectedVersion": 6,
     "sourceId": "storm-redblacker8",
     "sourceName": "Storm-ext Fork by redblacker8",
     "sourceRepository": "https://github.com/redblacker8/storm-ext",
@@ -7913,7 +7917,7 @@
       "Stormunblessed"
     ],
     "originalRepositoryUrl": "https://github.com/redblacker8/storm-ext",
-    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/TioAnimeProvider.cs3"
+    "packageUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/TioAnimeProvider.cs3"
   },
   {
     "plugin": "TLCtr",

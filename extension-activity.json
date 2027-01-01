@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798697640,
+ "generatedAt": 1798786093,
  "repositories": {
   "abodabodd/re-3arabi": {
    "packages": {
@@ -178,7 +178,7 @@
      "weeks": 1
     }
    },
-   "stars": 122
+   "stars": 123
   },
   "ahandro1/cloudstream-random-episode-plugin": {
    "packages": {
@@ -471,7 +471,7 @@
      "weeks": 5
     },
     "kinoking": {
-     "last": 1798459531,
+     "last": 1798708641,
      "weeks": 4
     },
     "megakino": {
@@ -511,7 +511,7 @@
      "weeks": 2
     }
    },
-   "stars": 62
+   "stars": 63
   },
   "cakestwix/cloudstream-extensions-uk": {
    "packages": {},
@@ -584,10 +584,6 @@
      "last": 1796234314,
      "weeks": 5
     },
-    "teleportalprovider": {
-     "last": 1768241497,
-     "weeks": 1
-    },
     "uaflixprovider": {
      "last": 1796242423,
      "weeks": 13
@@ -598,7 +594,7 @@
     },
     "uakinoprovider": {
      "last": 1796893995,
-     "weeks": 12
+     "weeks": 11
     },
     "uaserialprovider": {
      "last": 1781641477,
@@ -621,7 +617,7 @@
      "weeks": 1
     }
    },
-   "stars": 191
+   "stars": 194
   },
   "cranberrysoup/aniyomicompatextension": {
    "packages": {
@@ -808,7 +804,7 @@
      "weeks": 3
     }
    },
-   "stars": 91
+   "stars": 90
   },
   "emre-kahveci/cloudstreamhub": {
    "packages": {
@@ -1278,7 +1274,7 @@
      "weeks": 2
     }
    },
-   "stars": 6
+   "stars": 7
   },
   "gian-fr/italianprovider": {
    "stars": 16
@@ -1494,7 +1490,7 @@
      "weeks": 3
     }
    },
-   "stars": 57
+   "stars": 58
   },
   "kshitij8473/raghav": {
    "packages": {},
@@ -1857,7 +1853,7 @@
      "weeks": 3
     }
    },
-   "stars": 528
+   "stars": 532
   },
   "nuyuls79/streamplay-movie": {
    "packages": {},
@@ -1930,6 +1926,10 @@
     "anidb": {
      "last": 1790663414,
      "weeks": 4
+    },
+    "anidream": {
+     "last": 1798700797,
+     "weeks": 1
     },
     "anikage": {
      "last": 1788886538,
@@ -2132,7 +2132,7 @@
      "weeks": 1
     },
     "movieboxprovider": {
-     "last": 1798696814,
+     "last": 1798716373,
      "weeks": 11
     },
     "movienestbd": {
@@ -2144,12 +2144,16 @@
      "weeks": 1
     },
     "movies4u": {
-     "last": 1796870938,
-     "weeks": 4
+     "last": 1798721190,
+     "weeks": 5
+    },
+    "moviesdrive": {
+     "last": 1798721190,
+     "weeks": 1
     },
     "moviesmod": {
-     "last": 1795887711,
-     "weeks": 1
+     "last": 1798721190,
+     "weeks": 2
     },
     "mplayerprovider": {
      "last": 1795239499,
@@ -2208,15 +2212,15 @@
      "weeks": 1
     },
     "streamboost": {
-     "last": 1798358857,
-     "weeks": 2
+     "last": 1798711030,
+     "weeks": 3
     },
     "streamplay": {
-     "last": 1798697157,
+     "last": 1798780730,
      "weeks": 25
     },
     "submaster": {
-     "last": 1798682642,
+     "last": 1798711030,
      "weeks": 2
     },
     "superstream": {
@@ -2272,8 +2276,8 @@
      "weeks": 9
     },
     "vegamovies": {
-     "last": 1795887711,
-     "weeks": 1
+     "last": 1798721190,
+     "weeks": 2
     },
     "vistaar": {
      "last": 1797161230,
@@ -2300,12 +2304,12 @@
      "weeks": 1
     },
     "zinkmovies": {
-     "last": 1789057908,
-     "weeks": 3
+     "last": 1798721190,
+     "weeks": 4
     }
    },
    "source": {},
-   "stars": 590
+   "stars": 591
   },
   "phisher98/cxxx": {
    "packages": {},
@@ -2561,7 +2565,7 @@
     },
     "cuevanaprovider": {
      "last": 1795774482,
-     "weeks": 4
+     "weeks": 3
     },
     "deportvprovider": {
      "last": 1794367280,
@@ -2684,7 +2688,7 @@
      "weeks": 2
     }
    },
-   "stars": 31
+   "stars": 32
   },
   "redowan99/redowan-cloudstream": {
    "packages": {},
@@ -2895,7 +2899,7 @@
      "weeks": 1
     }
    },
-   "stars": 168
+   "stars": 170
   },
   "sushan64/netmirror-extension": {
    "packages": {
@@ -3070,12 +3074,12 @@
    "weeks": 4
   },
   "animedekhoprovider": {
-   "last": 1791434588,
-   "weeks": 5
+   "last": 1798697645,
+   "weeks": 6
   },
   "animedubhindi": {
-   "last": 1791071478,
-   "weeks": 3
+   "last": 1798697645,
+   "weeks": 4
   },
   "animeflvioprovider": {
    "last": 1791071478,
@@ -3274,8 +3278,8 @@
    "weeks": 2
   },
   "cinefreak": {
-   "last": 1791347544,
-   "weeks": 4
+   "last": 1798697645,
+   "weeks": 5
   },
   "cinemacity": {
    "last": 1798438837,
@@ -3302,12 +3306,12 @@
    "weeks": 2
   },
   "cnc verse": {
-   "last": 1797078206,
-   "weeks": 2
+   "last": 1798697645,
+   "weeks": 3
   },
   "cnc verse mobile": {
-   "last": 1797078206,
-   "weeks": 2
+   "last": 1798697645,
+   "weeks": 3
   },
   "coaninetprovider": {
    "last": 1797078206,
@@ -3342,8 +3346,8 @@
    "weeks": 1
   },
   "desicinemas": {
-   "last": 1791071478,
-   "weeks": 3
+   "last": 1798697645,
+   "weeks": 4
   },
   "desiserialsprovider": {
    "last": 1795637089,
@@ -3382,8 +3386,8 @@
    "weeks": 2
   },
   "dudefilms": {
-   "last": 1791071478,
-   "weeks": 3
+   "last": 1798697645,
+   "weeks": 4
   },
   "egydead": {
    "last": 1798350080,
@@ -3442,8 +3446,8 @@
    "weeks": 2
   },
   "fourkhdhub": {
-   "last": 1791071478,
-   "weeks": 3
+   "last": 1798697645,
+   "weeks": 4
   },
   "fullraces": {
    "last": 1791915185,
@@ -3482,8 +3486,8 @@
    "weeks": 2
   },
   "hdhub4u": {
-   "last": 1791135437,
-   "weeks": 4
+   "last": 1798697645,
+   "weeks": 5
   },
   "hdmovie2": {
    "last": 1798438837,
@@ -3594,8 +3598,8 @@
    "weeks": 2
   },
   "kisskhprovider": {
-   "last": 1798438837,
-   "weeks": 3
+   "last": 1798697645,
+   "weeks": 4
   },
   "klontvprovider": {
    "last": 1795637089,
@@ -3710,8 +3714,8 @@
    "weeks": 2
   },
   "movies4u": {
-   "last": 1791506836,
-   "weeks": 5
+   "last": 1798697645,
+   "weeks": 6
   },
   "moviesdrive": {
    "last": 1783049809,
@@ -3770,8 +3774,8 @@
    "weeks": 3
   },
   "netnaija-box": {
-   "last": 1795637089,
-   "weeks": 1
+   "last": 1798697645,
+   "weeks": 2
   },
   "nginxprovider": {
    "last": 1780432576,
@@ -4010,8 +4014,8 @@
    "weeks": 1
   },
   "streamplay": {
-   "last": 1791506836,
-   "weeks": 3
+   "last": 1798697645,
+   "weeks": 4
   },
   "stremioaddon": {
    "last": 1798438837,
@@ -4118,8 +4122,8 @@
    "weeks": 1
   },
   "topstreamfilm": {
-   "last": 1798438837,
-   "weeks": 4
+   "last": 1798697645,
+   "weeks": 5
   },
   "torrastream": {
    "last": 1798438837,
@@ -4166,8 +4170,8 @@
    "weeks": 2
   },
   "uhdmoviesprovider": {
-   "last": 1791071478,
-   "weeks": 3
+   "last": 1798697645,
+   "weeks": 4
   },
   "ultima": {
    "last": 1798527695,
@@ -4213,6 +4217,10 @@
    "last": 1795637089,
    "weeks": 1
   },
+  "xdmovies": {
+   "last": 1798697645,
+   "weeks": 1
+  },
   "xonprovider": {
    "last": 1795637089,
    "weeks": 1
@@ -4246,8 +4254,8 @@
    "weeks": 1
   },
   "zinkmovies": {
-   "last": 1791071478,
-   "weeks": 2
+   "last": 1798697645,
+   "weeks": 3
   }
  }
 }

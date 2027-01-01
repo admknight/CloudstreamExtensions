@@ -143,16 +143,16 @@
     "fileHash": "sha256-50f9777349cb0a40cd1cb60bca18efd1b3d82191f375810d4670ed79ba728843"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/AllCalidadProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/AllCalidadProvider.cs3",
     "status": 1,
-    "version": 1,
+    "version": 4,
     "name": "[Movies] AllCalidadProvider",
     "internalName": "AllCalidadProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "Películas, series y animes online en HD.",
-    "fileSize": 35828,
+    "fileSize": 38781,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "mx",
     "tvTypes": [
@@ -162,7 +162,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=allcalidad.re&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-028b67fbde0b861ca085ee4f8c46d1afac3488a415a1cfacac4e0f70f0c02196"
+    "fileHash": "sha256-772f822264bd5228f92f5bc2ee73871a854aaa221cd6255b21536da5ab5e6bdb"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/df22be3649918e410e2bf67869f7edd4ee98584a/AllMovieLandProvider.cs3",
@@ -584,15 +584,15 @@
     "fileHash": "sha256-a8e988d8adb733b6ae7297715ec7c051b95de79727c68594fcf5fa8dbf0ed31b"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/AnimeAV1Provider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/AnimeAV1Provider.cs3",
     "status": 1,
-    "version": 1,
+    "version": 3,
     "name": "[Anime] AnimeAV1Provider",
     "internalName": "AnimeAV1Provider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 23304,
+    "fileSize": 29199,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "mx",
     "tvTypes": [
@@ -601,7 +601,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=animeav1.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-4d79bd112e751539c1c403a4dca2948d64c9ea95c3227bd38efb1277b9adb9fa"
+    "fileHash": "sha256-117b1ef195dd1fe78c1d986c9aa73691ba9a9d751f80ed6e9d65be5ece5c5614"
   },
   {
     "iconUrl": "https://anm.cx/favicon.ico",
@@ -812,15 +812,15 @@
     "fileHash": "sha256-54f4e096c14cd8715976b1ac96823973d19685d1fd39df6252674964e5f48bc8"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/AnimeJlProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/AnimeJlProvider.cs3",
     "status": 1,
-    "version": 5,
+    "version": 7,
     "name": "[Anime] AnimeJlProvider",
     "internalName": "AnimeJlProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 43053,
+    "fileSize": 47922,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "mx",
     "tvTypes": [
@@ -828,7 +828,7 @@
     ],
     "iconUrl": "https://www.anime-jl.net/favicon.ico",
     "apiVersion": 1,
-    "fileHash": "sha256-592d84b2bdbdafba34fb857e03bfe0ade642a8737078c038a835d2ea2b35727e"
+    "fileHash": "sha256-547d544dc3c9e3e1c393e2942ba8127c05ab29c561247fe5af4175bec60fddbf"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/df22be3649918e410e2bf67869f7edd4ee98584a/Animekhor.cs3",
@@ -1517,15 +1517,15 @@
     "name": "[Live] ARD"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/AreaDocumentalProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/AreaDocumentalProvider.cs3",
     "status": 1,
-    "version": 1,
+    "version": 3,
     "name": "[Movies] AreaDocumentalProvider",
     "internalName": "AreaDocumentalProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 18228,
+    "fileSize": 23516,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -1534,7 +1534,7 @@
     ],
     "iconUrl": "https://www.area-documental.com/Favicons/favicon-96x96.png",
     "apiVersion": 1,
-    "fileHash": "sha256-0c31c535498641013a249c134238c98efe1d397ebfedc9806a65b2612c5e9bae"
+    "fileHash": "sha256-7f78d5da64eec98059b8c7fb2aa1a9ca42aa8514b18e43274b5c13c63d48ff0a"
   },
   {
     "name": "[Other] AriaOfSorrow",
@@ -2477,15 +2477,15 @@
     "fileHash": "sha256-a193237dfa81c46d1f2f62a35ace725f863a242d4cb50fcc8f2351855609012c"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/CineHdPlusProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/CineHdPlusProvider.cs3",
     "status": 1,
-    "version": 4,
+    "version": 6,
     "name": "[Movies] CineHdPlusProvider",
     "internalName": "CineHdPlusProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 20411,
+    "fileSize": 24145,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "mx",
     "tvTypes": [
@@ -2494,7 +2494,7 @@
     ],
     "iconUrl": "https://cinehdplus.org/wp-content/uploads/2021/11/favicon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-e7a231430b3ee1d5114da4452c7be9cb4b3608f3760501ce7d957f7229580c0a"
+    "fileHash": "sha256-9bf77a107e5a0cb0bf2809e1035a1fa55dcf42b223a13504fd42cc6adc827c8d"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/df22be3649918e410e2bf67869f7edd4ee98584a/Cinemacity.cs3",
@@ -2816,16 +2816,16 @@
     "name": "[Live] CricifyProvider"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/CuevanaProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/CuevanaProvider.cs3",
     "status": 1,
-    "version": 15,
+    "version": 17,
     "name": "[Movies] CuevanaProvider",
     "internalName": "CuevanaProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "La clasica pagina de peliculas y series.",
-    "fileSize": 26602,
+    "fileSize": 30326,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "mx",
     "tvTypes": [
@@ -2834,7 +2834,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=cuevana3.me&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-3b3c01ac4d04e34b7beed5969c1d6ad964b9bc957c3f892b9094d373974f17fc"
+    "fileHash": "sha256-e15d28cec4f6709f30983a28c01adb9f2412cc02df95e25a4adece6a868d4196"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.dailymotion.com&sz=%size%",
@@ -3162,15 +3162,15 @@
     "fileHash": "sha256-63b4f919fb1b4ebaf89b959b71919b12c87af57e36d951c9bfa6be0ad53d91af"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/DocumaniaTVProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/DocumaniaTVProvider.cs3",
     "status": 1,
-    "version": 2,
+    "version": 5,
     "name": "[Movies] DocumaniaTVProvider",
     "internalName": "DocumaniaTVProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 19129,
+    "fileSize": 24390,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "es",
     "tvTypes": [
@@ -3179,7 +3179,7 @@
     ],
     "iconUrl": "https://www.documaniatv.com/hotlink-ok/favicon-96x96.png",
     "apiVersion": 1,
-    "fileHash": "sha256-07ce02d7ff6e334d3529cfb0296b352c084d19519d3ea41116a9fa227fbc9c38"
+    "fileHash": "sha256-038fdc96fbca0016aca1c5c7974a7ff055adff6d494726fe2b58e3179607158e"
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/025e2bbe489fd125f476786a1c4e9e5c23002473/DocumentaryArea.cs3",
@@ -3305,15 +3305,15 @@
     "fileHash": "sha256-a167068a550a64f2871d926eba393d417b2adb6a9f7c2d123c779131ee9e33da"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/DoramasFlixProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/DoramasFlixProvider.cs3",
     "status": 1,
-    "version": 8,
+    "version": 10,
     "name": "[Asian] DoramasFlixProvider",
     "internalName": "DoramasFlixProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 40433,
+    "fileSize": 34496,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "mx",
     "tvTypes": [
@@ -3321,7 +3321,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=doramasflix.co&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-32fa90051611770ab71e9e84ae51fb99df2123cefcf0c791ac9505207a87a80b"
+    "fileHash": "sha256-bf2a4b9d537aea66e3deb281078f58946b3289a7caab8a5eaab07e8442c3e40e"
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/DoramasLatinoX.cs3",
@@ -3344,15 +3344,15 @@
     "fileHash": "sha256-84ae369f19bebf68f018c82bd8c89da75c98f091313ac0d4ed0157bb2d0a35c3"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/DoramasYTProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/DoramasYTProvider.cs3",
     "status": 1,
-    "version": 7,
+    "version": 9,
     "name": "[Asian] DoramasYTProvider",
     "internalName": "DoramasYTProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 19929,
+    "fileSize": 25280,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "mx",
     "tvTypes": [
@@ -3360,7 +3360,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=doramasyt.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-7b2d374c6459dae63025dca3b5b591b7289e0e7875fb293a735cb047abe382c0"
+    "fileHash": "sha256-8a37c175d58bf5ace828c311cdda717758b2b15b56e943c169b511add130157e"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=doramy.world&sz=%size%",
@@ -3603,15 +3603,15 @@
     "name": "[Movies] EneyidaProvider"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/EntrepeliculasyseriesProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/EntrepeliculasyseriesProvider.cs3",
     "status": 1,
-    "version": 12,
+    "version": 14,
     "name": "[Movies] EntrepeliculasyseriesProvider",
     "internalName": "EntrepeliculasyseriesProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 47814,
+    "fileSize": 80386,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "mx",
     "tvTypes": [
@@ -3620,7 +3620,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=entrepeliculasyseries.nz&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-efb67f3386115729599e7f02eff22be6ffce35f7549bd063b7e1b3c464008b3a"
+    "fileHash": "sha256-3fbf514e799641295002e8b9ad8eedde7c93604dd3edf63ebb35a4b85245d336"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/CXXX/9ed02f794ba7a0981e5f9038fe308c70b156a232/Eporner.cs3",
@@ -3663,25 +3663,25 @@
     "fileHash": "sha256-bc8d81c7d4c3ee8aa2420fddabf756664b60242fbc10aa508f90e4c0c7d4a216"
   },
   {
-    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/Esheaq.cs3",
+    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/811dc8c5df616cb109dde1d8e3d979855c98c28c/Esheaq.cs3",
     "status": 1,
-    "version": 27,
+    "version": 28,
     "name": "[Arabic] Esheaq",
     "internalName": "Esheaq",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "قصة عشق الأصلي لأحدث المسلسلات التركية والدراما المترجمة علي قصه عشق ، يمكنك من خلال موقع قصة عشق مشاهدة كل جديد في عالم الدراما التركية",
-    "fileSize": 17200,
+    "fileSize": 17196,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "ar",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://esheeeq.my&size=128",
+    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://esheaq.my&size=128",
     "apiVersion": 1,
-    "fileHash": "sha256-0ddf05a22da91a821ca43d9723a2ef081237ec4f2aac274952d66ea69c5c9bed"
+    "fileHash": "sha256-387001daf7577d52a76ee648d70a6a4b6798cedd8f63bd5ddda3631c3dbc0890"
   },
   {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/Faselhd.cs3",
@@ -4466,15 +4466,15 @@
     "fileHash": "sha256-bff876a7263ee73a44a19006e61008bdec90026e7e4f9b4902c27b1f81a77172"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/HDFullProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/HDFullProvider.cs3",
     "status": 1,
-    "version": 5,
+    "version": 7,
     "name": "[Movies] HDFullProvider",
     "internalName": "HDFullProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 32702,
+    "fileSize": 36434,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "es",
     "tvTypes": [
@@ -4483,7 +4483,7 @@
     ],
     "iconUrl": "https://hdfullcdn.cc/favicon.ico",
     "apiVersion": 1,
-    "fileHash": "sha256-f104e67b3fbdbe65bb9751462ebdfd2e1ae9d27129d0df78143cedc037a32b3d"
+    "fileHash": "sha256-f94451ad4e5f4afd849e96ead9a3c9990ff61eeb5866f33dafc2e020c7c209e8"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/244772de95d748614cac1bd9dea7514c6d20afd1/HDhub4u.cs3",
@@ -5388,15 +5388,15 @@
     "fileHash": "sha256-ab99d0e8b68978bb97d9b244a3382319b108a6d673a78bfda2821e852d4e5962"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/JKAnimeProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/JKAnimeProvider.cs3",
     "status": 1,
-    "version": 9,
+    "version": 12,
     "name": "[Anime] JKAnimeProvider",
     "internalName": "JKAnimeProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 35359,
+    "fileSize": 40812,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "mx",
     "tvTypes": [
@@ -5405,7 +5405,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=jkanime.net&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-bb5467379bf01cb23a81e26d430afe1b36ea2ebf7dc56160aa78de574e55f977"
+    "fileHash": "sha256-cd1ca6daf1169c4208d5c249ed06e665e18d8d8a4d4b20e920171d92f09d9078"
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/JPFilms.cs3",
@@ -5874,15 +5874,15 @@
     "name": "[Asian] Kuronime"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/LACartoonsProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/LACartoonsProvider.cs3",
     "status": 1,
-    "version": 6,
+    "version": 9,
     "name": "[Movies] LACartoonsProvider",
     "internalName": "LACartoonsProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 20647,
+    "fileSize": 26094,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "es",
     "tvTypes": [
@@ -5891,18 +5891,18 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=lacartoons.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-8ba9f23e1d2d34685fdc59e10dd318e8e5baf91d74b66a2311a4e0bec7fd3410"
+    "fileHash": "sha256-21e864833d5afad39a356f09474d9b53edaa8207805fb2d0dba5e6b197362daf"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/LaMovieProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/LaMovieProvider.cs3",
     "status": 1,
-    "version": 2,
+    "version": 4,
     "name": "[Movies] LaMovieProvider",
     "internalName": "LaMovieProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 26641,
+    "fileSize": 30273,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "mx",
     "tvTypes": [
@@ -5912,7 +5912,7 @@
     ],
     "iconUrl": "https://lamovie.org/wp-content/uploads/2025/05/cropped-La.movie_-32x32.png",
     "apiVersion": 1,
-    "fileHash": "sha256-0e52d7aa601c44915e5d5e321bd858c5264e1c7a61a00271163dafd38afd31fd"
+    "fileHash": "sha256-71ad13affbeda134c82c13a0f394884b4a74f68e9a52a6a0d2d24b6ed621e87e"
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/025e2bbe489fd125f476786a1c4e9e5c23002473/Latanime.cs3",
@@ -5935,16 +5935,16 @@
     "fileHash": "sha256-e87cee1ce0161273b23a45c73b2de3cea955eb4ddb98cd82c0232313e66751e7"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/LatAnimeProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/LatAnimeProvider.cs3",
     "status": 1,
-    "version": 5,
+    "version": 7,
     "name": "[Anime] LatAnimeProvider",
     "internalName": "LatAnimeProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "Anime en latino y subtitulado.",
-    "fileSize": 14206,
+    "fileSize": 19755,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "mx",
     "tvTypes": [
@@ -5953,7 +5953,7 @@
     ],
     "iconUrl": "https://latanime.org/public/img/logito.png",
     "apiVersion": 1,
-    "fileHash": "sha256-b200d1ac06a03c94f9420fc4d14917a60810543bb3774ae2acb4d12b4cd6e3f4"
+    "fileHash": "sha256-8b9e50945fe07c22159ef6f1fc087ba942d299087056305c8f8d3a7713489c0c"
   },
   {
     "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/9e477510e7a4fde6c1fd4c0d261c3185bfce4b15/LayarKaca.cs3",
@@ -6444,15 +6444,15 @@
     "name": "[Indian] MLSBDProvider"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/MonoschinosProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/MonoschinosProvider.cs3",
     "status": 1,
-    "version": 9,
+    "version": 11,
     "name": "[Anime] MonoschinosProvider",
     "internalName": "MonoschinosProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 15633,
+    "fileSize": 21174,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "mx",
     "tvTypes": [
@@ -6462,7 +6462,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=monoschinos.st&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-ea0037523c46a7f738e55495344eeaca1e4aa000b04b35f5409586e64f9085d3"
+    "fileHash": "sha256-08d7ab15f1a085ab83da22b73409aeaa33ab38de905c6b4cba36cf92fefed44e"
   },
   {
     "iconUrl": "https://monplayer.org/images/favicon.ico",
@@ -6765,15 +6765,15 @@
     "fileHash": "sha256-ab25cb77ff663b28cc45ed8792a5c9844a37bb32de73919466c437a5c2de551b"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/MundoDonghuaProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/MundoDonghuaProvider.cs3",
     "status": 1,
-    "version": 4,
+    "version": 6,
     "name": "[Anime] MundoDonghuaProvider",
     "internalName": "MundoDonghuaProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 20753,
+    "fileSize": 26834,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "es",
     "tvTypes": [
@@ -6783,7 +6783,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=mundodonghua.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-17dd920fbc049242df2e754f54e4026833d4308b9a5b65ef1ab803e78f6d1471"
+    "fileHash": "sha256-7a7cc522da1ff88fac3f0df318404540afab8c8d79fd5e4d5c3d88e8e1c6b1c5"
   },
   {
     "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/499c1276cfdf14891cf9eb249ddf1064066b204d/MyCimaProvider.cs3",
@@ -7537,15 +7537,15 @@
     "fileHash": "sha256-27696fb0b150ddea16036c0a53dd759ec60a89077bc1abfcc1cb5338256f6c9b"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/PeliculasFlixProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/PeliculasFlixProvider.cs3",
     "status": 1,
-    "version": 3,
+    "version": 5,
     "name": "[Movies] PeliculasFlixProvider",
     "internalName": "PeliculasFlixProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 31798,
+    "fileSize": 36822,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "es",
     "tvTypes": [
@@ -7553,18 +7553,18 @@
     ],
     "iconUrl": "https://peliculasflix.co/img/logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-725c49cf82dd80040b0d0781b69197ebd1ac26863a7eb6d8f0174e7da0fcad72"
+    "fileHash": "sha256-2bce2411d0d5f282bce682d4dfca14bdada573937e5ce2a07c11849c34094791"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/PelispediaProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/PelispediaProvider.cs3",
     "status": 1,
-    "version": 7,
+    "version": 9,
     "name": "[Movies] PelispediaProvider",
     "internalName": "PelispediaProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 16622,
+    "fileSize": 22207,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "mx",
     "tvTypes": [
@@ -7573,7 +7573,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=pelispedia.is&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-35e2f293ec7c6482fa0c9f8c1420ce38c1719f4f3b744884fb5bdd6ad83b4fd7"
+    "fileHash": "sha256-3e6d1348d79561761d2f1a5c0f481176250baf37be96cf2012965625e4d9c8a6"
   },
   {
     "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/Pelisplus4KProvider.cs3",
@@ -7598,15 +7598,15 @@
     "fileHash": "sha256-265d435328d26d83fef3c374ea1e4c08b216586a170f2356084a3909c149852e"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/PelisplusHDProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/PelisplusHDProvider.cs3",
     "status": 1,
-    "version": 14,
+    "version": 15,
     "name": "[Movies] PelisplusHDProvider",
     "internalName": "PelisplusHDProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 46271,
+    "fileSize": 78882,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "mx",
     "tvTypes": [
@@ -7615,7 +7615,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=pelisplushd.nu&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-18a05edae96a0c371168f6110c5886eed8a8e6a708fd2ee7193b393957a5f227"
+    "fileHash": "sha256-9ef9abf64833c1fc0922e7483359da29f6b93d9d3a965521051f4ae69c70c488"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/df22be3649918e410e2bf67869f7edd4ee98584a/Pencurimovie.cs3",
@@ -8609,15 +8609,15 @@
     "name": "[Movies] SerialnoProvider"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/SeriesflixProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/SeriesflixProvider.cs3",
     "status": 1,
-    "version": 4,
+    "version": 7,
     "name": "[Movies] SeriesflixProvider",
     "internalName": "SeriesflixProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 22188,
+    "fileSize": 25157,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "es",
     "tvTypes": [
@@ -8626,18 +8626,18 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=seriesflix.video&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-428df2a66a46f8da8aed8446b294236ec037a896e4ab7800873c8466698692fd"
+    "fileHash": "sha256-f9d841f149db1450cc5f5909afbb1c134ea1a6894f751cab3a518b7d66ba4cdf"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/SeriesMetroProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/SeriesMetroProvider.cs3",
     "status": 1,
-    "version": 4,
+    "version": 6,
     "name": "[Movies] SeriesMetroProvider",
     "internalName": "SeriesMetroProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 17193,
+    "fileSize": 22659,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "mx",
     "tvTypes": [
@@ -8646,7 +8646,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=seriesmetro.net&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-ab0489586f5aa1d4d114ac26288705909965894bc90d765f1f09b16b8a21fdc7"
+    "fileHash": "sha256-1ec69301621456fcd785c31fceff206d5f790fa236c1bf49bddc7624fb7df364"
   },
   {
     "name": "[Other] SeriousSam",
@@ -8923,16 +8923,16 @@
     "name": "[Asian] Sokuja"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/SoloLatinoProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/SoloLatinoProvider.cs3",
     "status": 1,
-    "version": 12,
+    "version": 15,
     "name": "[Movies] SoloLatinoProvider",
     "internalName": "SoloLatinoProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "Peliculas, series, animes y cartoons en Español y Español Latio",
-    "fileSize": 58778,
+    "fileSize": 97127,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "mx",
     "tvTypes": [
@@ -8943,7 +8943,7 @@
     ],
     "iconUrl": "https://sololatino.net/wp-content/uploads/2020/10/cropped-logo-final-192x192.png",
     "apiVersion": 1,
-    "fileHash": "sha256-5569ad9f5b81d6587cb0e4d00fe034a3ebf9e541d080b3efc2cba5166190082b"
+    "fileHash": "sha256-7f4bf8e43164cb19d5a2c64d1c4f28980d2d3a29ac9302d1cb7644680d13ce77"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/CXXX/151a151f217ae5747df19f92eab5eabc8615c518/spankbang.cs3",
@@ -9012,16 +9012,16 @@
     "fileHash": "sha256-76081259eddf1dae9a59149374c94484f55dac1175a2d225325163e54808f592"
   },
   {
-    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/38101e13637a32335ddd9b79870248a332d54916/Streamed.cs3",
+    "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/811dc8c5df616cb109dde1d8e3d979855c98c28c/Streamed.cs3",
     "status": 1,
-    "version": 31,
+    "version": 33,
     "name": "[Live] Streamed",
     "internalName": "Streamed",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "description": "Streamed ile Canlı Spor Yayınlarını İzleyebilirsiniz.",
-    "fileSize": 33987,
+    "description": "Watch live sports broadcasts with Streamed.",
+    "fileSize": 42167,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -9029,7 +9029,7 @@
     ],
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://streamed.pk/&size=128",
     "apiVersion": 1,
-    "fileHash": "sha256-95e760b2bc6fb879495782aeb31b50bcbd1497a0ec433c143e7465fad9d32973"
+    "fileHash": "sha256-da044b57fac35eb72ab7a1aa6133ee6640a39a43d1949b432f86ba498d2ab03b"
   },
   {
     "iconUrl": "https://play-lh.googleusercontent.com/7geBQBtW_yN70BU81Oi2SoZvYsj5VoYrI4FmUNdqWQlchtExJb7XE_1BQysGzgJ6mBU",
@@ -9101,16 +9101,16 @@
     "fileHash": "sha256-d4fe36878fdab17cfc621443fe89166b445ed4e6b62c382a64df0e8c3c0822e7"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/009a8b2a636419849f0e72556433a52d7b35dc35/StreamPlay.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/ffc1c25dee6541ac1b2872d04ed3760485d9314f/StreamPlay.cs3",
     "status": 1,
-    "version": 779,
+    "version": 780,
     "name": "[Movies] StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2592645,
+    "fileSize": 2596949,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "en",
     "tvTypes": [
@@ -9123,7 +9123,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Streamplay.png",
     "apiVersion": 1,
-    "fileHash": "sha256-661cfe6eae8fc2ccf552630ae3d5cf6eb4825161ff77f35bba5f6727f5d07c7b"
+    "fileHash": "sha256-80a747f8584cc6a75ffa2143d8b2b4169daca98907cfa1b1935665d3321ad81b"
   },
   {
     "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/96e785d74114510f7197853fdd1bae2071a88db5/Stremio.cs3",
@@ -9638,15 +9638,15 @@
     "fileHash": "sha256-95501d0fcafbf528d8089decf17d9a1535812998619d84efd067c79dd275cca2"
   },
   {
-    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/TioAnimeProvider.cs3",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/9f68f62477219eb8f580ea24b4aba9d997c4b21a/TioAnimeProvider.cs3",
     "status": 1,
-    "version": 4,
+    "version": 6,
     "name": "[Anime] TioAnimeProvider",
     "internalName": "TioAnimeProvider",
     "authors": [
       "Adam Knight (Maintainer)"
     ],
-    "fileSize": 19203,
+    "fileSize": 24522,
     "repositoryUrl": "https://github.com/admknight/CloudstreamExtensions",
     "language": "es",
     "tvTypes": [
@@ -9655,7 +9655,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=tioanime.com&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-db7a9111e1fcef5f8ec69d17e3ffee2f6df558edb7ad09bbc6842174dd12eca4"
+    "fileHash": "sha256-c4bc03c3e744e84bedb89222ae7f7ea3d2428de8fbd7fd5da714152bef50e8ce"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.tlctv.com.tr&sz=%size%",

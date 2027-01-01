@@ -45,26 +45,18 @@
     {
       "plugin": "animedekhoprovider",
       "sourceId": "phisher",
-      "version": 80,
-      "fileHash": "sha256-62ab28388fa5c695899329f10444846920d8f0661ebfdf14f01a03092d6dab4d",
-      "firstSeen": "2026-12-28T17:28:59Z",
-      "commit": "009a8b2a636419849f0e72556433a52d7b35dc35"
-    },
-    {
-      "plugin": "animedekhoprovider",
-      "sourceId": "phisher",
       "version": 81,
       "fileHash": "sha256-5a6b8ea36770b6171ad4ae0fb2ac0059e1d31561aa06887a9c320d547daa867b",
       "firstSeen": "2026-12-31T06:13:34Z",
       "commit": "244772de95d748614cac1bd9dea7514c6d20afd1"
     },
     {
-      "plugin": "animedubhindi",
+      "plugin": "animedekhoprovider",
       "sourceId": "phisher",
-      "version": 18,
-      "fileHash": "sha256-17fd1221984b0a1c09fccc3042667c3586792a6563eb3eb8d8d2a093f879c7b4",
-      "firstSeen": "2026-12-28T17:28:59Z",
-      "commit": "009a8b2a636419849f0e72556433a52d7b35dc35"
+      "version": 82,
+      "fileHash": "sha256-0699ec32d3f94d3d27a06503577d12f33081e78a1386eb77aebfb2bd68ab3310",
+      "firstSeen": "2027-01-01T06:47:48Z",
+      "commit": "ffaae6d66c36af20dfe19513d305472d19c8a5bb"
     },
     {
       "plugin": "animedubhindi",
@@ -73,6 +65,14 @@
       "fileHash": "sha256-999dcbb661db05f8e04da96bb8a5b68b87e4a73b98d63c463fb38a7465eb7975",
       "firstSeen": "2026-12-31T06:13:34Z",
       "commit": "244772de95d748614cac1bd9dea7514c6d20afd1"
+    },
+    {
+      "plugin": "animedubhindi",
+      "sourceId": "phisher",
+      "version": 20,
+      "fileHash": "sha256-6ec1cc57955865901eaad275abe4ff47333880439025d93af01b411b7a7763df",
+      "firstSeen": "2027-01-01T06:47:48Z",
+      "commit": "ffaae6d66c36af20dfe19513d305472d19c8a5bb"
     },
     {
       "plugin": "animeinweb",
@@ -141,10 +141,10 @@
     {
       "plugin": "cinefreak",
       "sourceId": "phisher",
-      "version": 46,
-      "fileHash": "sha256-a193237dfa81c46d1f2f62a35ace725f863a242d4cb50fcc8f2351855609012c",
-      "firstSeen": "2026-12-28T06:20:04Z",
-      "commit": "009a8b2a636419849f0e72556433a52d7b35dc35"
+      "version": 47,
+      "fileHash": "sha256-576270eff60d0a00db0d9521190d4dec95e03b9f3124db10c10fad96aa2a4e33",
+      "firstSeen": "2027-01-01T06:47:48Z",
+      "commit": "ffaae6d66c36af20dfe19513d305472d19c8a5bb"
     },
     {
       "plugin": "cinehdplusprovider",
@@ -153,22 +153,6 @@
       "fileHash": "sha256-9bf77a107e5a0cb0bf2809e1035a1fa55dcf42b223a13504fd42cc6adc827c8d",
       "firstSeen": "2026-12-30T06:15:45Z",
       "commit": "9f68f62477219eb8f580ea24b4aba9d997c4b21a"
-    },
-    {
-      "plugin": "cnc verse",
-      "sourceId": "cnc",
-      "version": 118,
-      "fileHash": "sha256-954863ccc22af37b8210fd29720170426d6d07099cbd814e8d2362b76cad8590",
-      "firstSeen": "2026-12-28T17:28:59Z",
-      "commit": "423e3925d1ce681cd5292967f6836fc4e81a911c"
-    },
-    {
-      "plugin": "cnc verse mobile",
-      "sourceId": "cnc",
-      "version": 16,
-      "fileHash": "sha256-5409a2e739b28a5d03a681435a7259621899c871b4aa744997019efc95f98791",
-      "firstSeen": "2026-12-28T17:28:59Z",
-      "commit": "423e3925d1ce681cd5292967f6836fc4e81a911c"
     },
     {
       "plugin": "cuevanaprovider",
@@ -185,14 +169,6 @@
       "fileHash": "sha256-6a957b713806f40e32dea9cbd28c2923c980f81f3eeb2d71d29f5963d22135fa",
       "firstSeen": "2026-12-31T06:13:34Z",
       "commit": "6dfacb739a582b72ec4d50dabbb92405673a71ad"
-    },
-    {
-      "plugin": "desicinemas",
-      "sourceId": "phisher",
-      "version": 23,
-      "fileHash": "sha256-4c9c3d038ab66eab3c88dcb08bce237965cd8c11f29d96d6f07493ea3f60f4ba",
-      "firstSeen": "2026-12-28T17:28:59Z",
-      "commit": "009a8b2a636419849f0e72556433a52d7b35dc35"
     },
     {
       "plugin": "documaniatvprovider",
@@ -221,10 +197,10 @@
     {
       "plugin": "dudefilms",
       "sourceId": "phisher",
-      "version": 22,
-      "fileHash": "sha256-654ff2b43a75d7456b5f683c1db25628f79e9a61513ab9a0b3882fa1c50d1a99",
-      "firstSeen": "2026-12-28T06:20:04Z",
-      "commit": "009a8b2a636419849f0e72556433a52d7b35dc35"
+      "version": 23,
+      "fileHash": "sha256-ceb87036aa944df44b5ad2535c7e1899308917dc9fcf99c76c068fc7a22efbac",
+      "firstSeen": "2027-01-01T06:47:48Z",
+      "commit": "ffaae6d66c36af20dfe19513d305472d19c8a5bb"
     },
     {
       "plugin": "entrepeliculasyseriesprovider",
@@ -245,10 +221,10 @@
     {
       "plugin": "fourkhdhub",
       "sourceId": "phisher",
-      "version": 53,
-      "fileHash": "sha256-fa7de19eeeecfacb4bcfb824d9b5837c4452945854d2854936910c349a17e7cd",
-      "firstSeen": "2026-12-28T06:20:04Z",
-      "commit": "009a8b2a636419849f0e72556433a52d7b35dc35"
+      "version": 54,
+      "fileHash": "sha256-df77dca055825c7a4cf62340edb7e44746c8d552fc00ce82f54c3669a10b558d",
+      "firstSeen": "2027-01-01T06:47:48Z",
+      "commit": "ffaae6d66c36af20dfe19513d305472d19c8a5bb"
     },
     {
       "plugin": "gotaku",
@@ -269,10 +245,10 @@
     {
       "plugin": "hdhub4u",
       "sourceId": "phisher",
-      "version": 69,
-      "fileHash": "sha256-565574e89980c10a6bc854c03c4cc5f66e97814980e9d2ada97464d8a8f5e5be",
-      "firstSeen": "2026-12-28T06:20:04Z",
-      "commit": "009a8b2a636419849f0e72556433a52d7b35dc35"
+      "version": 70,
+      "fileHash": "sha256-1ec9b791a5274975817fa658ec09174979b452d1bee3701479284fa8d30b3fff",
+      "firstSeen": "2027-01-01T06:47:48Z",
+      "commit": "ffaae6d66c36af20dfe19513d305472d19c8a5bb"
     },
     {
       "plugin": "jkanimeprovider",
@@ -289,14 +265,6 @@
       "fileHash": "sha256-ac9b88aed01f8a3c29c69cf0672f87626f6baf85bfb32054d511f952aadd493d",
       "firstSeen": "2026-12-31T06:13:34Z",
       "commit": "6dfacb739a582b72ec4d50dabbb92405673a71ad"
-    },
-    {
-      "plugin": "kisskhprovider",
-      "sourceId": "phisher",
-      "version": 32,
-      "fileHash": "sha256-d525d5a61ad892e0fa56b96ff8b805edeace9178d38cb7b8d5f8db3834b800d5",
-      "firstSeen": "2026-12-28T17:28:59Z",
-      "commit": "009a8b2a636419849f0e72556433a52d7b35dc35"
     },
     {
       "plugin": "lacartoonsprovider",
@@ -341,10 +309,10 @@
     {
       "plugin": "movies4u",
       "sourceId": "phisher",
-      "version": 31,
-      "fileHash": "sha256-7f377f7dd50e91a935f33648cf6040ced46eda9cbcb30f9b6e7d0cefb2c7031e",
-      "firstSeen": "2026-12-28T06:20:04Z",
-      "commit": "009a8b2a636419849f0e72556433a52d7b35dc35"
+      "version": 33,
+      "fileHash": "sha256-85c2c4f357714425a506d5c6c1e671d0d6dd05311966f2029458a5735f33c52d",
+      "firstSeen": "2027-01-01T06:47:48Z",
+      "commit": "ffaae6d66c36af20dfe19513d305472d19c8a5bb"
     },
     {
       "plugin": "multimovies",
@@ -369,14 +337,6 @@
       "fileHash": "sha256-9a71d4e7f2f4f83b1de43a1c21a4bba4f459259c3f7e9b8891fe2566abb20058",
       "firstSeen": "2026-12-31T06:13:34Z",
       "commit": "6dfacb739a582b72ec4d50dabbb92405673a71ad"
-    },
-    {
-      "plugin": "netnaija-box",
-      "sourceId": "raghav",
-      "version": 11,
-      "fileHash": "sha256-2fe1985526629f88bb7bc4132105d37e4c4737ca7ee2e195d304b34b29694c16",
-      "firstSeen": "2026-12-28T06:20:04Z",
-      "commit": "d0522f2a96987c42c52f646a7759fad82e1aa470"
     },
     {
       "plugin": "netnaija-box",
@@ -485,14 +445,6 @@
     {
       "plugin": "streamplay",
       "sourceId": "phisher",
-      "version": 779,
-      "fileHash": "sha256-661cfe6eae8fc2ccf552630ae3d5cf6eb4825161ff77f35bba5f6727f5d07c7b",
-      "firstSeen": "2026-12-28T06:20:04Z",
-      "commit": "009a8b2a636419849f0e72556433a52d7b35dc35"
-    },
-    {
-      "plugin": "streamplay",
-      "sourceId": "phisher",
       "version": 780,
       "fileHash": "sha256-80a747f8584cc6a75ffa2143d8b2b4169daca98907cfa1b1935665d3321ad81b",
       "firstSeen": "2026-12-30T06:15:45Z",
@@ -505,6 +457,14 @@
       "fileHash": "sha256-3b4bedc2e08f4536d3891534f705614b529bcf06f3e75870d4d095970fc77282",
       "firstSeen": "2026-12-31T06:13:34Z",
       "commit": "244772de95d748614cac1bd9dea7514c6d20afd1"
+    },
+    {
+      "plugin": "streamplay",
+      "sourceId": "phisher",
+      "version": 786,
+      "fileHash": "sha256-b68d90a4ee10cdf4383d0f12785e8c9550e807d3ece8ff957cd458199c9723ec",
+      "firstSeen": "2027-01-01T06:47:48Z",
+      "commit": "ffaae6d66c36af20dfe19513d305472d19c8a5bb"
     },
     {
       "plugin": "themoviesflix",
@@ -531,14 +491,6 @@
       "commit": "244772de95d748614cac1bd9dea7514c6d20afd1"
     },
     {
-      "plugin": "topstreamfilm",
-      "sourceId": "phisher",
-      "version": 14,
-      "fileHash": "sha256-143d523a73189e989045f6af89082d478c30a6b3e8e2ef6e26c179192d45ba72",
-      "firstSeen": "2026-12-28T17:28:59Z",
-      "commit": "009a8b2a636419849f0e72556433a52d7b35dc35"
-    },
-    {
       "plugin": "twodhive",
       "sourceId": "raghav",
       "version": 24,
@@ -549,10 +501,10 @@
     {
       "plugin": "uhdmoviesprovider",
       "sourceId": "phisher",
-      "version": 57,
-      "fileHash": "sha256-bfea40b51a36f5001c07fd3a58250e7454a053e01e702c69d83d859b26783a3c",
-      "firstSeen": "2026-12-28T06:20:04Z",
-      "commit": "009a8b2a636419849f0e72556433a52d7b35dc35"
+      "version": 58,
+      "fileHash": "sha256-774d3614cdaaecc280328b56b3bfb2dd08a63d65b910d039c95c027ac7439a54",
+      "firstSeen": "2027-01-01T06:47:48Z",
+      "commit": "ffaae6d66c36af20dfe19513d305472d19c8a5bb"
     },
     {
       "plugin": "xanime",
@@ -565,18 +517,18 @@
     {
       "plugin": "xdmovies",
       "sourceId": "phisher",
-      "version": 44,
-      "fileHash": "sha256-8f2415981f44a79f11817f849c77a4a9d68470efe6a0c17ba518e2dc78c44492",
-      "firstSeen": "2026-12-28T06:20:04Z",
-      "commit": "009a8b2a636419849f0e72556433a52d7b35dc35"
+      "version": 45,
+      "fileHash": "sha256-e28cb857c1d7b307d806d566b3dcd1e7f31ffbe8bff0b89bd5b4b2273dae2108",
+      "firstSeen": "2027-01-01T06:47:48Z",
+      "commit": "ffaae6d66c36af20dfe19513d305472d19c8a5bb"
     },
     {
       "plugin": "zinkmovies",
       "sourceId": "phisher",
-      "version": 29,
-      "fileHash": "sha256-fa70498507753cae09227ccf2f9cbba083acffed9107cec52410de8aed98e414",
-      "firstSeen": "2026-12-28T06:20:04Z",
-      "commit": "009a8b2a636419849f0e72556433a52d7b35dc35"
+      "version": 31,
+      "fileHash": "sha256-830bbf7b244557fe3bb501e94c799c1b3d3d2cbc67ce03756bf8e3b39696667a",
+      "firstSeen": "2027-01-01T06:47:48Z",
+      "commit": "ffaae6d66c36af20dfe19513d305472d19c8a5bb"
     }
   ]
 }
