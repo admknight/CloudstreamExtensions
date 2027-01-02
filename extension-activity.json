@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798786093,
+ "generatedAt": 1798869814,
  "repositories": {
   "abodabodd/re-3arabi": {
    "packages": {
@@ -158,16 +158,16 @@
      "weeks": 1
     },
     "vodu": {
-     "last": 1794864372,
-     "weeks": 1
+     "last": 1798829949,
+     "weeks": 2
     },
     "wecima": {
      "last": 1794922683,
      "weeks": 1
     },
     "witanime": {
-     "last": 1795992017,
-     "weeks": 3
+     "last": 1798839683,
+     "weeks": 4
     },
     "yacintv": {
      "last": 1796395802,
@@ -409,7 +409,7 @@
      "weeks": 1
     }
    },
-   "stars": 73
+   "stars": 74
   },
   "bnyro/germanproviders": {
    "packages": {},
@@ -511,7 +511,7 @@
      "weeks": 2
     }
    },
-   "stars": 63
+   "stars": 64
   },
   "cakestwix/cloudstream-extensions-uk": {
    "packages": {},
@@ -617,7 +617,7 @@
      "weeks": 1
     }
    },
-   "stars": 194
+   "stars": 195
   },
   "cranberrysoup/aniyomicompatextension": {
    "packages": {
@@ -804,7 +804,7 @@
      "weeks": 3
     }
    },
-   "stars": 90
+   "stars": 91
   },
   "emre-kahveci/cloudstreamhub": {
    "packages": {
@@ -1045,7 +1045,7 @@
      "weeks": 1
     }
    },
-   "stars": 31
+   "stars": 32
   },
   "faisal0786/desi": {
    "packages": {
@@ -1186,8 +1186,8 @@
      "weeks": 1
     },
     "ottsource": {
-     "last": 1796752654,
-     "weeks": 4
+     "last": 1798827061,
+     "weeks": 5
     },
     "reelfren": {
      "last": 1793746611,
@@ -1198,8 +1198,8 @@
      "weeks": 3
     },
     "streamhubone": {
-     "last": 1797900636,
-     "weeks": 14
+     "last": 1798847031,
+     "weeks": 15
     },
     "subdubanime": {
      "last": 1797617490,
@@ -1600,8 +1600,8 @@
      "weeks": 3
     },
     "justplay": {
-     "last": 1798660678,
-     "weeks": 12
+     "last": 1798829610,
+     "weeks": 13
     },
     "kdesa": {
      "last": 1798060778,
@@ -1853,7 +1853,7 @@
      "weeks": 3
     }
    },
-   "stars": 532
+   "stars": 533
   },
   "nuyuls79/streamplay-movie": {
    "packages": {},
@@ -2016,8 +2016,8 @@
      "weeks": 1
     },
     "cinefreak": {
-     "last": 1796378709,
-     "weeks": 7
+     "last": 1798789438,
+     "weeks": 8
     },
     "cinemacity": {
      "last": 1787241727,
@@ -2309,7 +2309,7 @@
     }
    },
    "source": {},
-   "stars": 591
+   "stars": 593
   },
   "phisher98/cxxx": {
    "packages": {},
@@ -2510,7 +2510,7 @@
      "weeks": 1
     }
    },
-   "stars": 166
+   "stars": 167
   },
   "redblacker8/storm-ext": {
    "packages": {},
@@ -2890,7 +2890,7 @@
      "weeks": 7
     }
    },
-   "stars": 152
+   "stars": 154
   },
   "self-similarity/megarepo": {
    "source": {
@@ -2899,7 +2899,7 @@
      "weeks": 1
     }
    },
-   "stars": 170
+   "stars": 172
   },
   "sushan64/netmirror-extension": {
    "packages": {
@@ -2914,7 +2914,7 @@
      "weeks": 11
     }
    },
-   "stars": 83
+   "stars": 84
   },
   "thealyss/cloudstream-alyssrepo": {
    "packages": {
@@ -2997,6 +2997,10 @@
    "last": 1780365885,
    "weeks": 1
   },
+  "allcalidadprovider": {
+   "last": 1798786098,
+   "weeks": 1
+  },
   "allmovielandprovider": {
    "last": 1798438837,
    "weeks": 4
@@ -3069,6 +3073,10 @@
    "last": 1798438837,
    "weeks": 4
   },
+  "animeav1provider": {
+   "last": 1798786098,
+   "weeks": 1
+  },
   "animecloud": {
    "last": 1798438837,
    "weeks": 4
@@ -3098,8 +3106,8 @@
    "weeks": 2
   },
   "animejlprovider": {
-   "last": 1791114260,
-   "weeks": 1
+   "last": 1798786098,
+   "weeks": 2
   },
   "animekhor": {
    "last": 1798438837,
@@ -3193,6 +3201,10 @@
    "last": 1798438837,
    "weeks": 1
   },
+  "areadocumentalprovider": {
+   "last": 1798786098,
+   "weeks": 1
+  },
   "ask4movie": {
    "last": 1780370134,
    "weeks": 1
@@ -3281,6 +3293,10 @@
    "last": 1798697645,
    "weeks": 5
   },
+  "cinehdplusprovider": {
+   "last": 1798786098,
+   "weeks": 1
+  },
   "cinemacity": {
    "last": 1798438837,
    "weeks": 4
@@ -3334,8 +3350,8 @@
    "weeks": 1
   },
   "cuevanaprovider": {
-   "last": 1791114260,
-   "weeks": 1
+   "last": 1798786098,
+   "weeks": 2
   },
   "damitvprovider": {
    "last": 1795637089,
@@ -3357,6 +3373,10 @@
    "last": 1798350080,
    "weeks": 1
   },
+  "documaniatvprovider": {
+   "last": 1798786098,
+   "weeks": 1
+  },
   "donghuastream": {
    "last": 1798438837,
    "weeks": 4
@@ -3370,16 +3390,16 @@
    "weeks": 3
   },
   "doramasflixprovider": {
-   "last": 1791114260,
-   "weeks": 2
+   "last": 1798786098,
+   "weeks": 3
   },
   "doramaslatinox": {
    "last": 1797078206,
    "weeks": 2
   },
   "doramasytprovider": {
-   "last": 1791114260,
-   "weeks": 2
+   "last": 1798786098,
+   "weeks": 3
   },
   "doramyworldprovider": {
    "last": 1797078206,
@@ -3406,8 +3426,8 @@
    "weeks": 1
   },
   "entrepeliculasyseriesprovider": {
-   "last": 1795637089,
-   "weeks": 3
+   "last": 1798786098,
+   "weeks": 4
   },
   "eporner": {
    "last": 1795637089,
@@ -3418,8 +3438,8 @@
    "weeks": 1
   },
   "esheaq": {
-   "last": 1797078206,
-   "weeks": 2
+   "last": 1798786098,
+   "weeks": 3
   },
   "estrenosdoramasprovider": {
    "last": 1791071478,
@@ -3484,6 +3504,10 @@
   "hanime": {
    "last": 1797078206,
    "weeks": 2
+  },
+  "hdfullprovider": {
+   "last": 1798786098,
+   "weeks": 1
   },
   "hdhub4u": {
    "last": 1798697645,
@@ -3562,8 +3586,8 @@
    "weeks": 3
   },
   "jkanimeprovider": {
-   "last": 1791114260,
-   "weeks": 1
+   "last": 1798786098,
+   "weeks": 2
   },
   "jpfilms": {
    "last": 1797078206,
@@ -3622,16 +3646,20 @@
    "weeks": 1
   },
   "lacartoonsprovider": {
-   "last": 1795637089,
-   "weeks": 3
+   "last": 1798786098,
+   "weeks": 4
+  },
+  "lamovieprovider": {
+   "last": 1798786098,
+   "weeks": 1
   },
   "latanime": {
    "last": 1791114260,
    "weeks": 3
   },
   "latanimeprovider": {
-   "last": 1791114260,
-   "weeks": 1
+   "last": 1798786098,
+   "weeks": 2
   },
   "layarkaca": {
    "last": 1798350080,
@@ -3686,8 +3714,8 @@
    "weeks": 2
   },
   "monoschinosprovider": {
-   "last": 1795637089,
-   "weeks": 3
+   "last": 1798786098,
+   "weeks": 4
   },
   "movieblast": {
    "last": 1781756390,
@@ -3750,8 +3778,8 @@
    "weeks": 4
   },
   "mundodonghuaprovider": {
-   "last": 1791114260,
-   "weeks": 1
+   "last": 1798786098,
+   "weeks": 2
   },
   "mycimaprovider": {
    "last": 1798350080,
@@ -3838,12 +3866,12 @@
    "weeks": 1
   },
   "peliculasflixprovider": {
-   "last": 1795637089,
-   "weeks": 2
+   "last": 1798786098,
+   "weeks": 3
   },
   "pelispediaprovider": {
-   "last": 1791114260,
-   "weeks": 2
+   "last": 1798786098,
+   "weeks": 3
   },
   "pelisplus4kprovider": {
    "last": 1791114260,
@@ -3854,8 +3882,8 @@
    "weeks": 1
   },
   "pelisplushdprovider": {
-   "last": 1795637089,
-   "weeks": 4
+   "last": 1798786098,
+   "weeks": 5
   },
   "pelisplussoprovider": {
    "last": 1780432576,
@@ -3946,12 +3974,12 @@
    "weeks": 1
   },
   "seriesflixprovider": {
-   "last": 1791114260,
-   "weeks": 2
+   "last": 1798786098,
+   "weeks": 3
   },
   "seriesmetroprovider": {
-   "last": 1791114260,
-   "weeks": 1
+   "last": 1798786098,
+   "weeks": 2
   },
   "shahid4u": {
    "last": 1798350080,
@@ -3982,8 +4010,8 @@
    "weeks": 1
   },
   "sololatinoprovider": {
-   "last": 1795637089,
-   "weeks": 3
+   "last": 1798786098,
+   "weeks": 4
   },
   "spankbang": {
    "last": 1797078206,
@@ -3998,8 +4026,8 @@
    "weeks": 2
   },
   "streamed": {
-   "last": 1797078206,
-   "weeks": 1
+   "last": 1798786098,
+   "weeks": 2
   },
   "streamflixprovider": {
    "last": 1795637089,
@@ -4014,7 +4042,7 @@
    "weeks": 1
   },
   "streamplay": {
-   "last": 1798697645,
+   "last": 1798786098,
    "weeks": 4
   },
   "stremioaddon": {
@@ -4090,8 +4118,8 @@
    "weeks": 2
   },
   "tioanimeprovider": {
-   "last": 1791114260,
-   "weeks": 1
+   "last": 1798786098,
+   "weeks": 2
   },
   "tokusatsuultimate": {
    "last": 1781756390,
